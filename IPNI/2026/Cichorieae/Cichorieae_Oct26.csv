@@ -1,27 +1,620 @@
-﻿WFOID,IPNID,scientificName,authorship,namePublishedin,Genus,nomenclaturalStatus,originalName,originalNameAuthor
+WFOID,IPNID,scientificName,authorship,namePublishedin,Genus,nomenclaturalStatus,originalName,originalNameAuthor
 wfo-1000095522,urn:lsid:ipni.org:names:77399895-1,Faberia gongshanensis,Y.S.Chen,Phytotaxa 777(2): 149. 2026 [30 Sep 2026] ,Faberia,,,
 wfo-1200127957,urn:lsid:ipni.org:names:77400659-1,Andryala ragusina subsp. macrocephala,(Boiss. ex DC.) Nyman,Consp. Fl. Eur. 438. 1879 ,Andryala,,Asteraceae Andryala macrocephala Boiss. ex DC.,(Boiss. ex DC.)
 wfo-1200142179,urn:lsid:ipni.org:names:77400818-1,Andryala integrifolia subsp. tenuifolia,(Tineo) Thell.,Vierteljahrsschr. Naturf. Ges. Zürich 64: 813. 1919 ,Andryala,,Asteraceae Rothia tenuifolia Tineo,(Tineo)
 wfo-1200142223,urn:lsid:ipni.org:names:77401950-1,Crepis albida subsp. major,(Willk.) Willk.,Prodr. Fl. Hispan. 2: 249. 1865 ,Crepis,,,(Willk.)
+wfo-1200128333,urn:lsid:ipni.org:names:77402942-1,Hieracium brachiatum subsp. gracillimum,Nägeli & Peter,Hierac. Mitt.-Eur. 1: 620. 1885 ,Hieracium,,,
+wfo-1200128334,urn:lsid:ipni.org:names:77402958-1,Hieracium bottnicum subsp. oribates,Brenner ex Norrl.,Suom. Kasvio ed. 5: 685. 1906 ,Hieracium,,,
+wfo-1200128335,urn:lsid:ipni.org:names:77402965-1,Hieracium aestivum subsp. hryniaviense,(Woł.) Zahn,"Pflanzenr. IV, 280(Heft 79): 925. 1922 ",Hieracium,,Asteraceae Hieracium hryniaviense Woł.,(Woł.)
+wfo-1200128336,urn:lsid:ipni.org:names:77402977-1,Hieracium bifidum subsp. nivifauciforme,Müll.Dornst. & Zahn,Syn. Mitteleur. Fl. 12(2): 663. 1934 ,Hieracium,,,
+wfo-1200128337,urn:lsid:ipni.org:names:77402994-1,Hieracium cinerascens subsp. arnicoides,(Gren. & Godr.) Rouy,Fl. France 9: 331. 1905 ,Hieracium,,Asteraceae Hieracium arnicoides Gren. & Godr.,(Gren. & Godr.)
+wfo-1200128338,urn:lsid:ipni.org:names:77402999-1,Hieracium acrothyrsum subsp. fleischerianum,Zahn,"Pflanzenr. IV, 280(Heft 82): 1484. 1923 ",Hieracium,,,
+wfo-1200128339,urn:lsid:ipni.org:names:77403016-1,Hieracium brachiatum subsp. zittaviense,Zahn,Syn. Mitteleur. Fl. 12(1): 379. 1929 ,Hieracium,,,
+wfo-1200128340,urn:lsid:ipni.org:names:77403019-1,Hieracium auriculiforme subsp. silvicola,Nägeli & Peter,Hierac. Mitt.-Eur. 1: 227. 1885 ,Hieracium,,,
+wfo-1200128341,urn:lsid:ipni.org:names:77403027-1,Hieracium brachiatum subsp. muranense,Rehmann,Verh. K. K. Zool.-Bot. Ges. Wien 45: 355. 1895 ,Hieracium,,,
+wfo-1200128342,urn:lsid:ipni.org:names:77403034-1,Hieracium benzianum subsp. subvillosulipes,Käser & Zahn,Syn. Mitteleur. Fl. 12(2): 757. 1935 ,Hieracium,,,
+wfo-1200128344,urn:lsid:ipni.org:names:77403051-1,Hieracium corymbosum subsp. tornense,(Brenner) H.Lindb.,Enum. Pl. Fennoscandia 70. 1901 ,Hieracium,,Asteraceae Hieracium tornense Brenner,(Brenner)
+wfo-1200128345,urn:lsid:ipni.org:names:77403061-1,Hieracium brachiatum subsp. subtilipes,Zahn,Syn. Mitteleur. Fl. 12(1): 388. 1929 ,Hieracium,,,
+wfo-1200128346,urn:lsid:ipni.org:names:77403062-1,Hieracium auriculoides subsp. brachychaetophorum,Korb & Zahn,Syn. Mitteleur. Fl. 12(1): 481. 1930 ,Hieracium,,,
+wfo-1200128347,urn:lsid:ipni.org:names:77403072-1,Hieracium arvicola subsp. pseudocollinum,Nägeli & Peter,Hierac. Mitt.-Eur. 1: 669. 1885 ,Hieracium,,,
+wfo-1200128349,urn:lsid:ipni.org:names:77403076-1,Hieracium cymosum subsp. anchusoides,(Arv.-Touv.) Rouy,Fl. France 9: 248. 1905 ,Hieracium,,Asteraceae Pilosella anchusoides Arv.-Touv.,(Arv.-Touv.)
+wfo-1200128350,urn:lsid:ipni.org:names:77403077-1,Hieracium bifidum subsp. paurodon,K.Harz & Zahn,Syn. Mitteleur. Fl. 12(2): 627. 1934 ,Hieracium,,,
+wfo-1200128351,urn:lsid:ipni.org:names:77403079-1,Hieracium auriculiforme subsp. acariaeum,Nägeli & Peter,Hierac. Mitt.-Eur. 1: 232. 1885 ,Hieracium,,,
+wfo-1200128353,urn:lsid:ipni.org:names:77403083-1,Hieracium callimorphum subsp. petrakianum,Zahn,Syn. Mitteleur. Fl. 12(1): 203. 1929 ,Hieracium,,,
+wfo-1200142251,urn:lsid:ipni.org:names:77403089-1,Hieracium cerinthoides subsp. vogesiacum,(Kirschl.) Sudre,Hierac. Centr. France 92. 1902 ,Hieracium,,,(Kirschl.)
+wfo-1200128354,urn:lsid:ipni.org:names:77403091-1,Hieracium auriculoides subsp. pseudotanythrix,Zahn,Magyar Bot. Lapok 33: 299. 1934 ,Hieracium,,,
+wfo-1200128356,urn:lsid:ipni.org:names:77403103-1,Hieracium cerinthoides subsp. pullatum,(Arv.-Touv.) Bonnier,Fl. Ill. France 7: 22. 1924 ,Hieracium,,Asteraceae Hieracium pullatum Arv.-Touv.,(Arv.-Touv.)
+wfo-1200128358,urn:lsid:ipni.org:names:77403115-1,Hieracium bauhini subsp. adenocymigeriforme,Lengyel & Zahn,Magyar Bot. Lapok 25: 293. 1927 ,Hieracium,,,
+wfo-1200128359,urn:lsid:ipni.org:names:77403121-1,Hieracium bifidum subsp. kesmarkiense,Zahn,Ann. Hist.-Nat. Mus. Natl. Hung. 8: 66. 1910 ,Hieracium,,,
+wfo-1200128360,urn:lsid:ipni.org:names:77403153-1,Hieracium diaphanoides subsp. chlorophyllotropum,W.Koch & Zahn,Mitt. Naturf. Ges. Schaffhausen 5: 78. 1926 ,Hieracium,,,
+wfo-1200128362,urn:lsid:ipni.org:names:77403168-1,Hieracium auricula subsp. pratense,(Tausch) Bonnier & Layens,Tabl. Syn. Pl. Vasc. France 192. 1894 ,Hieracium,,Asteraceae Hieracium pratense Tausch,(Tausch)
+wfo-1200128363,urn:lsid:ipni.org:names:77403175-1,Hieracium alpinum subsp. rhaeticum,Nyman,Consp. Fl. Eur. 447. 1879 ,Hieracium,,,
+wfo-1200128365,urn:lsid:ipni.org:names:77403184-1,Hieracium auriculiforme subsp. coryphodes,Nägeli & Peter,Hierac. Mitt.-Eur. 1: 229. 1885 ,Hieracium,,,
+wfo-1200128366,urn:lsid:ipni.org:names:77403186-1,Hieracium bifidum subsp. niphanthodiogenum,Bornm. & Zahn,Syn. Mitteleur. Fl. 12(2): 626. 1934 ,Hieracium,,,
+wfo-1200128367,urn:lsid:ipni.org:names:77403189-1,Hieracium collinum subsp. uechtritzii,Nägeli & Peter,Hierac. Mitt.-Eur. 1: 311. 1885 ,Hieracium,,,
+wfo-1200128368,urn:lsid:ipni.org:names:77403196-1,Hieracium auriculiforme subsp. holubyanum,Nägeli & Peter,Hierac. Mitt.-Eur. 1: 226. 1885 ,Hieracium,,,
+wfo-1200128370,urn:lsid:ipni.org:names:77403204-1,Hieracium apatelium subsp. pratigenum,Nägeli & Peter,Hierac. Mitt.-Eur. 1: 707. 1885 ,Hieracium,,,
+wfo-1200128371,urn:lsid:ipni.org:names:77403217-1,Hieracium cerinthoides subsp. loretii,Bonnier,Fl. Ill. France 7: 22. 1924 ,Hieracium,,Asteraceae Hieracium loretii,
+wfo-1200128372,urn:lsid:ipni.org:names:77403218-1,Hieracium crocatum subsp. stenacrum,(Brenner) H.Lindb.,Enum. Pl. Fennoscandia 70. 1901 ,Hieracium,,Asteraceae Hieracium stenacrum Brenner,(Brenner)
+wfo-1200128374,urn:lsid:ipni.org:names:77403241-1,Hieracium callimorphum subsp. proedlasiense,Zahn,Syn. Mitteleur. Fl. 12(1): 203. 1929 ,Hieracium,,,
+wfo-1200128375,urn:lsid:ipni.org:names:77403245-1,Hieracium brachiatum subsp. bellum,Nägeli & Peter,Hierac. Mitt.-Eur. 1: 614. 1885 ,Hieracium,,,
+wfo-1200128376,urn:lsid:ipni.org:names:77403249-1,Hieracium anchusoides subsp. floccipedunculoides,Zahn,Syn. Mitteleur. Fl. 12(1): 443. 1930 ,Hieracium,,,
+wfo-1200128377,urn:lsid:ipni.org:names:77403254-1,Hieracium arvicola subsp. pseudonigriceps,Nägeli & Peter,Hierac. Mitt.-Eur. 1: 670. 1885 ,Hieracium,,,
+wfo-1200128378,urn:lsid:ipni.org:names:77403256-1,Hieracium bifidum subsp. pseudojenzigense,Bornm. & Zahn,Syn. Mitteleur. Fl. 12(2): 638. 1934 ,Hieracium,,,
+wfo-1200128379,urn:lsid:ipni.org:names:77403259-1,Hieracium cymosum subsp. glaciale,(Reyn. ex Lachen.) Bonnier & Layens,Tabl. Syn. Pl. Vasc. France 192. 1894 ,Hieracium,,Asteraceae Hieracium glaciale Reyn. ex Lachen.,(Reyn. ex Lachen.)
+wfo-1200128382,urn:lsid:ipni.org:names:77403272-1,Hieracium chlorocephalum subsp. adustum,Zahn & Benz,Oesterr. Bot. Z. 54: 250. 1904 ,Hieracium,,,
+wfo-1200128383,urn:lsid:ipni.org:names:77403275-1,Hieracium bauhini subsp. megalocymophorum,Zahn,Syn. Mitteleur. Fl. 12(1): 323. 1929 ,Hieracium,,,
+wfo-1200128384,urn:lsid:ipni.org:names:77403288-1,Hieracium atratum subsp. pseudocurvatifolium,(Notø) Zahn,"Pflanzenr. IV, 280(Heft 82): 1552. 1923 ",Hieracium,,Asteraceae Hieracium pseudocurvatifolium Notø,(Notø)
+wfo-1200128386,urn:lsid:ipni.org:names:77403298-1,Hieracium callimorphoides subsp. pseudoschultesiiforme,Zahn,Ill. Fl. Mitt.-Eur. 6: 1221. 1929 ,Hieracium,,,
+wfo-1200128387,urn:lsid:ipni.org:names:77403303-1,Hieracium dentatum subsp. waldense,Murr,Allg. Bot. Z. Syst. 42: 42. 1899 ,Hieracium,,,
+wfo-1200128389,urn:lsid:ipni.org:names:77403308-1,Hieracium bauhini subsp. rodnense,Nägeli & Peter,Hierac. Mitt.-Eur. 1: 585. 1885 ,Hieracium,,,
+wfo-1200128391,urn:lsid:ipni.org:names:77403318-1,Hieracium bifidum subsp. hastifrons,Murr,Jahrb. Vorarleberger Landesmuseumsvereins 44: 43. 1907 ,Hieracium,,,
+wfo-1200128393,urn:lsid:ipni.org:names:77403325-1,Hieracium amplexicaule subsp. rupicola,(Jord.) Nyman,Consp. Fl. Eur. 448. 1879 ,Hieracium,,Asteraceae Hieracium rupicola Jord.,(Jord.)
+wfo-1200128394,urn:lsid:ipni.org:names:77403339-1,Hieracium bifurcum subsp. breitenbrunnense,Rech. & Zahn,Syn. Mitteleur. Fl. 12(1): 275. 1929 ,Hieracium,,,
+wfo-1200128395,urn:lsid:ipni.org:names:77403347-1,Hieracium caesium subsp. petioliferum,(Brenner) H.Lindb.,Enum. Pl. Fennoscandia 69. 1901 ,Hieracium,,Asteraceae Hieracium petioliferum Brenner,(Brenner)
+wfo-1200128396,urn:lsid:ipni.org:names:77403351-1,Hieracium atratum subsp. pravidens,(Johanss. & Sam.) Zahn,"Pflanzenr. IV, 280(Heft 82): 1552. 1923 ",Hieracium,,Asteraceae Hieracium pravidens Johanss. & Sam.,(Johanss. & Sam.)
+wfo-1200128397,urn:lsid:ipni.org:names:77403357-1,Hieracium arvicola subsp. remotiflorum,Nägeli & Peter,Hierac. Mitt.-Eur. 1: 673. 1885 ,Hieracium,,,
+wfo-1200128398,urn:lsid:ipni.org:names:77403362-1,Hieracium auriculiforme subsp. tenuiscapum,Nägeli & Peter,Hierac. Mitt.-Eur. 1: 233. 1885 ,Hieracium,,,
+wfo-1200128399,urn:lsid:ipni.org:names:77403365-1,Hieracium ambiguum subsp. lipovecianum,Lengyel & Zahn,Magyar Bot. Lapok 33: 102. 1934 ,Hieracium,,,
+wfo-1200128400,urn:lsid:ipni.org:names:77403369-1,Hieracium arvicola subsp. bohemicum,Vollm.,Ber. Bayer. Bot. Ges. 9: 28. 1904 ,Hieracium,,,
+wfo-1200128401,urn:lsid:ipni.org:names:77403370-1,Hieracium aestivum subsp. scitum,Notø,Repert. Spec. Nov. Regni Veg. 38: 318. 1935 ,Hieracium,,,
+wfo-1200128402,urn:lsid:ipni.org:names:77403376-1,Hieracium adriaticiforme subsp. anobrachion,(Arv.-Touv. & Gaut.) Zahn,"Pflanzenr. IV, 280(Heft 82): 1441. 1923 ",Hieracium,,Asteraceae Hieracium anobrachion Arv.-Touv. & Gaut.,(Arv.-Touv. & Gaut.)
+wfo-1200128403,urn:lsid:ipni.org:names:77403378-1,Hieracium × canum subsp. charadraeum,Nägeli & Peter,Hierac. Mitt.-Eur. 1: 436. 1885 ,Hieracium,,,
+wfo-1200128404,urn:lsid:ipni.org:names:77403382-1,Hieracium apatelium subsp. bregense,Nägeli & Peter,Hierac. Mitt.-Eur. 1: 706. 1885 ,Hieracium,,,
+wfo-1200128405,urn:lsid:ipni.org:names:77403395-1,Hieracium atratum subsp. crassimucronatum,Zahn,Notizbl. Bot. Gart. Berlin-Dahlem 9: 423. 1925 ,Hieracium,,,
+wfo-1200128406,urn:lsid:ipni.org:names:77403401-1,Hieracium cernuiforme subsp. atriceps,Nägeli & Peter,Hierac. Mitt.-Eur. 1: 644. 1885 ,Hieracium,,,
+wfo-1200128407,urn:lsid:ipni.org:names:77403433-1,Hieracium bifidum subsp. krempelhuberi,K.Harz & Zahn,Syn. Mitteleur. Fl. 12(2): 636. 1934 ,Hieracium,,,
+wfo-1200128408,urn:lsid:ipni.org:names:77403437-1,Hieracium cymosum subsp. chrysophaes,Nägeli & Peter,Hierac. Mitt.-Eur. 1: 403. 1885 ,Hieracium,,,
+wfo-1200128409,urn:lsid:ipni.org:names:77403438-1,Hieracium brachiatum subsp. nigribracteum,Rehmann,Verh. K. K. Zool.-Bot. Ges. Wien 45: 336. 1895 ,Hieracium,,,
+wfo-1200128411,urn:lsid:ipni.org:names:77403444-1,Hieracium carpathicum subsp. seductum,Notø ex O.Behr,Exsicc. (Hierac. Behr) 1939: n.° 1137. ,Hieracium,,,
+wfo-1200128412,urn:lsid:ipni.org:names:77403451-1,Hieracium bifidum subsp. kelheimiense,Fiedler & Zahn,Syn. Mitteleur. Fl. 12(2): 658. 1934 ,Hieracium,,,
+wfo-1200128413,urn:lsid:ipni.org:names:77403457-1,Hieracium × canum subsp. melanopolium,Nägeli & Peter,Hierac. Mitt.-Eur. 1: 433. 1885 ,Hieracium,,,
+wfo-1200128414,urn:lsid:ipni.org:names:77403459-1,Hieracium apatelium subsp. altenbergense,Zahn,"Pflanzenr. IV, 280(Heft 82): 1301. 1923 ",Hieracium,,,
+wfo-1200128415,urn:lsid:ipni.org:names:77403462-1,Hieracium caesium subsp. valdeacutum,Dahlst.,Exsicc. (Herb. Hierac. Scand.) 4: n.° 59. 1893 ,Hieracium,,,
+wfo-1200128416,urn:lsid:ipni.org:names:77403475-1,Hieracium brachiatum subsp. amblyphyllum,Nägeli & Peter,Hierac. Mitt.-Eur. 1: 628. 1885 ,Hieracium,,,
+wfo-1200128417,urn:lsid:ipni.org:names:77403480-1,Hieracium alpinum subsp. aquilonium,Elfstr.,"Bih. Kongl. Svenska Vetensk.-Akad. Handl. 20(3, 1): 9. 1894 ",Hieracium,,,
+wfo-1200128418,urn:lsid:ipni.org:names:77403481-1,Hieracium blyttianum subsp. chrysochroum,Nägeli & Peter,Hierac. Mitt.-Eur. 1: 325. 1885 ,Hieracium,,,
+wfo-1200128419,urn:lsid:ipni.org:names:77403483-1,Hieracium caesium subsp. hemicaesium,Woł. & Zahn,Magyar Bot. Lapok 10: 151. 1911 ,Hieracium,,,
+wfo-1200128421,urn:lsid:ipni.org:names:77403495-1,Hieracium cirritum subsp. armerioides,(Arv.-Touv.) Nägeli & Peter,Hierac. Mitt.-Eur. 2: 267. 1889 ,Hieracium,,Asteraceae Hieracium armerioides Arv.-Touv.,(Arv.-Touv.)
+wfo-1200128422,urn:lsid:ipni.org:names:77403496-1,Hieracium bifidum subsp. majorcanum,(Arv.-Touv.) Malag.,Sin. Fl. Ibér. 1332. 1977 ,Hieracium,,Asteraceae Hieracium majorcanum Arv.-Touv.,(Arv.-Touv.)
+wfo-1200128423,urn:lsid:ipni.org:names:77403512-1,Hieracium bifidum subsp. macropristum,Müll.Dornst. & Zahn,Syn. Mitteleur. Fl. 12(2): 629. 1934 ,Hieracium,,,
+wfo-1200142254,urn:lsid:ipni.org:names:77403527-1,Hieracium amplexicaule subsp. pseudocerinthe,(Gaudin) Bonnier,Fl. Ill. France 7: 10. 1924 ,Hieracium,,,(Gaudin)
+wfo-1200128425,urn:lsid:ipni.org:names:77403531-1,Hieracium caesium subsp. jaubertianum,(Timb.-Lagr. & Loret) Nyman,Consp. Fl. Eur. 444. 1879 ,Hieracium,,Asteraceae Hieracium jaubertianum Timb.-Lagr. & Loret,(Timb.-Lagr. & Loret)
+wfo-1200128427,urn:lsid:ipni.org:names:77403542-1,Hieracium bifidum subsp. chalybaeum,(Arv.-Touv.) Sudre,Hierac. Centr. France 87. 1902 ,Hieracium,,Asteraceae Hieracium chalybaeum Arv.-Touv.,(Arv.-Touv.)
+wfo-1200128429,urn:lsid:ipni.org:names:77403572-1,Hieracium bifidum subsp. pradanum,Beger & Zahn,Syn. Mitteleur. Fl. 12(2): 664. 1934 ,Hieracium,,,
+wfo-1200128430,urn:lsid:ipni.org:names:77403586-1,Hieracium blyttianum subsp. pyrranthoides,Nägeli & Peter,Hierac. Mitt.-Eur. 1: 333. 1885 ,Hieracium,,,
+wfo-1200128434,urn:lsid:ipni.org:names:77403609-1,Hieracium × calomastix subsp. acrostictum,Nägeli & Peter,Hierac. Mitt.-Eur. 1: 658. 1885 ,Hieracium,,,
+wfo-1200128435,urn:lsid:ipni.org:names:77403621-1,Hieracium brachiatum subsp. leptocomoides,Zahn,"Pflanzenr. IV, 280(Heft 82): 1458. 1923 ",Hieracium,,,
+wfo-1200128436,urn:lsid:ipni.org:names:77403629-1,Hieracium callimorphoides subsp. eurotopolium,Zahn,Naturwiss. Z. Lotos 74: 37. 1936 ,Hieracium,,,
+wfo-1200128437,urn:lsid:ipni.org:names:77403655-1,Hieracium compositum subsp. eriocerinthe,(Rouy) Nyman,Consp. Fl. Eur. 448. 1879 ,Hieracium,,Asteraceae Hieracium cordifolium Lapeyr. proles eriocerinthe Rouy,(Rouy)
+wfo-1200128438,urn:lsid:ipni.org:names:77403658-1,Hieracium bifidum subsp. microscapum,(Arv.-Touv.) Malag.,Sin. Fl. Ibér. 1332. 1977 ,Hieracium,,Asteraceae Hieracium microscapum Arv.-Touv.,(Arv.-Touv.)
+wfo-1200128439,urn:lsid:ipni.org:names:77403660-1,Hieracium arvicola subsp. molendianum,Nägeli & Peter,Hierac. Mitt.-Eur. 1: 670. 1885 ,Hieracium,,,
+wfo-1200128441,urn:lsid:ipni.org:names:77403675-1,Hieracium caesium subsp. innsbruckense,Murr ex Zahn,Icon. Fl. Germ. Helv. 19(2): 90. 1906 ,Hieracium,,,
+wfo-1200142256,urn:lsid:ipni.org:names:77403676-1,Hieracium atratum subsp. dolichaetum,(Arv.-Touv.) Zahn,"Fl. Schweiz Exkurs., ed. 2. 2: 314. 1905 ",Hieracium,,Asteraceae Hieracium atratum Fr. var. dolichaetum Arv.-Touv.,(Arv.-Touv.)
+wfo-1200128442,urn:lsid:ipni.org:names:77403684-1,Hieracium auriculiforme subsp. pictisquamum,Rehmann,Verh. K. K. Zool.-Bot. Ges. Wien 45: 322. 1895 ,Hieracium,,,
+wfo-1200128443,urn:lsid:ipni.org:names:77403685-1,Hieracium cinerascens subsp. cebennense,(Arv.-Touv. ex B.-A.Martin) Braun-Blanq.,Cat. Fl. Aigoual 336. 1933 ,Hieracium,,Asteraceae Hieracium cebennense Arv.-Touv. ex B.-A.Martin,(Arv.-Touv. ex B.-A.Martin)
+wfo-1200128444,urn:lsid:ipni.org:names:77403698-1,Hieracium arvicola subsp. cincinnocladum,Nägeli & Peter,Hierac. Mitt.-Eur. 1: 671. 1885 ,Hieracium,,,
+wfo-1200128445,urn:lsid:ipni.org:names:77403700-1,Hieracium callimorphum subsp. cryptoschistum,Zahn,Syn. Mitteleur. Fl. 12(1): 203. 1929 ,Hieracium,,,
+wfo-1200128446,urn:lsid:ipni.org:names:77403718-1,Hieracium auriculinum subsp. subteneriusculum,Zahn,Naturwiss. Z. Lotos 74: 37. 1926 ,Hieracium,,,
+wfo-1200128447,urn:lsid:ipni.org:names:77403728-1,Hieracium caesium subsp. gonipleum,Zahn,Hierac. Alp. Mar. 199. 1916 ,Hieracium,,,
+wfo-1200128448,urn:lsid:ipni.org:names:77403732-1,Hieracium diaphanoides subsp. aestivale,Zahn,Syn. Mitteleur. Fl. 12(1): 489. 1934 ,Hieracium,,,
+wfo-1200128449,urn:lsid:ipni.org:names:77403733-1,Hieracium alpinum subsp. bocconei,(Griseb.) Bonnier,Fl. Ill. France 7: 9. 1924 ,Hieracium,,Asteraceae Hieracium bocconei Griseb.,(Griseb.)
+wfo-1200128450,urn:lsid:ipni.org:names:77403735-1,Hieracium caesium subsp. gluecksburgense,Zahn,Notizbl. Königl. Bot. Gart. Berlin 9: 419. 1925 ,Hieracium,,,
+wfo-1200128451,urn:lsid:ipni.org:names:77403740-1,Hieracium × canum subsp. pleianthum,Nägeli & Peter,Hierac. Mitt.-Eur. 1: 437. 1885 ,Hieracium,,,
+wfo-1200128452,urn:lsid:ipni.org:names:77403745-1,Hieracium arvicola subsp. nosalicum,Nägeli & Peter,Hierac. Mitt.-Eur. 1: 670. 1885 ,Hieracium,,,
+wfo-1200128453,urn:lsid:ipni.org:names:77403760-1,Hieracium bifidum subsp. finckhii,Zahn,Unknown Publ. 1929 ,Hieracium,,,
+wfo-1200128454,urn:lsid:ipni.org:names:77403776-1,Hieracium aurantellum subsp. bonjeanii,Nägeli & Peter,Hierac. Mitt.-Eur. 1: 348. 1885 ,Hieracium,,,
+wfo-1200128455,urn:lsid:ipni.org:names:77403781-1,Hieracium brachiatum subsp. micranthum,Heuff. ex Fr.,Uppsala Univ. Årsskr. 1862: 17. ,Hieracium,,,
+wfo-1200128456,urn:lsid:ipni.org:names:77403797-1,Hieracium auriculiforme subsp. agrammum,Nägeli & Peter,Hierac. Mitt.-Eur. 1: 229. 1885 ,Hieracium,,,
+wfo-1200128457,urn:lsid:ipni.org:names:77403800-1,Hieracium auricula subsp. gerardi,Berher,Départ. Vosges 2: 150. 1887 ,Hieracium,,,
+wfo-1200128458,urn:lsid:ipni.org:names:77403801-1,Hieracium callimorphoides subsp. pseudoleptophyton,Zahn,"Pflanzenr. IV, 280(Heft 82): 1305. 1923 ",Hieracium,,,
+wfo-1200128459,urn:lsid:ipni.org:names:77403802-1,Hieracium caesium subsp. symphytoides,Zahn,Ann. Hist.-Nat. Mus. Natl. Hung. 8: 70. 1910 ,Hieracium,,,
+wfo-1200128461,urn:lsid:ipni.org:names:77403808-1,Hieracium brachiatum subsp. babaemontis,Zahn,Magyar Bot. Lapok 10: 138. 1911 ,Hieracium,,,
+wfo-1200128462,urn:lsid:ipni.org:names:77403814-1,Hieracium bifidum subsp. subserratifrons,F.Feurstein & Zahn,"Pflanzenr. IV, 280(Heft 82): 1543. 1923 ",Hieracium,,,
+wfo-1200128464,urn:lsid:ipni.org:names:77403819-1,Hieracium auriculoides subsp. huljakii,Zahn,Magyar Bot. Lapok 23: 9. 1929 ,Hieracium,,,
+wfo-1200128465,urn:lsid:ipni.org:names:77403828-1,Hieracium × canum subsp. praelongum,Nägeli & Peter,Hierac. Mitt.-Eur. 1: 438. 1885 ,Hieracium,,,
+wfo-1200128466,urn:lsid:ipni.org:names:77403841-1,Hieracium brachiatum subsp. sabranskyi,Zahn,"Pflanzenr. IV, 280(Heft 82): 1453. 1923 ",Hieracium,,,
+wfo-1200128467,urn:lsid:ipni.org:names:77403842-1,Hieracium bifurcum subsp. tephraeum,Nägeli & Peter,Hierac. Mitt.-Eur. 1: 509. 1885 ,Hieracium,,,
+wfo-1200128468,urn:lsid:ipni.org:names:77403855-1,Hieracium carpathicum subsp. megaphoroides,Notø,Repert. Spec. Nov. Regni Veg. 38: 318. 1935 ,Hieracium,,,
+wfo-1200128469,urn:lsid:ipni.org:names:77403861-1,Hieracium bifurcum subsp. thayense,Nägeli & Peter,Hierac. Mitt.-Eur. 1: 508. 1885 ,Hieracium,,,
+wfo-1200128470,urn:lsid:ipni.org:names:77403862-1,Hieracium bifurcum subsp. retzense,Zahn,Syn. Mitteleur. Fl. 12(1): 277. 1929 ,Hieracium,,,
+wfo-1200128471,urn:lsid:ipni.org:names:77403872-1,Hieracium arvicola subsp. javorinense,Zahn,"Pflanzenr. IV, 280(Heft 82): 1475. 1923 ",Hieracium,,,
+wfo-1200128472,urn:lsid:ipni.org:names:77403878-1,Hieracium alpinum subsp. glanduliferum,(Hoppe) Bonnier & Layens,Tabl. Syn. Pl. Vasc. France 194. 1894 ,Hieracium,,Asteraceae Hieracium glanduliferum Hoppe,(Hoppe)
+wfo-1200128473,urn:lsid:ipni.org:names:77403886-1,Hieracium × canum subsp. almonicum,Nägeli & Peter,Hierac. Mitt.-Eur. 1: 435. 1885 ,Hieracium,,,
+wfo-1200128474,urn:lsid:ipni.org:names:77403891-1,Hieracium brachiatum subsp. cineraceum,Nägeli & Peter,Hierac. Mitt.-Eur. 1: 615. 1885 ,Hieracium,,,
+wfo-1200128476,urn:lsid:ipni.org:names:77403912-1,Hieracium cuspidatum subsp. piersii,Zahn,Ann. Hist.-Nat. Mus. Natl. Hung. 8: 95. 1910 ,Hieracium,,,
+wfo-1200128478,urn:lsid:ipni.org:names:77403922-1,Hieracium arvetii subsp. subisaricum,(Murr & Zahn) Murr & Zahn,"Icon. Fl. Germ. Helv. 19: II, 58. 1906 ",Hieracium,,,(Murr & Zahn)
+wfo-1200128479,urn:lsid:ipni.org:names:77403928-1,Hieracium auriculiforme subsp. palatinum,Nägeli & Peter,Hierac. Mitt.-Eur. 1: 231. 1885 ,Hieracium,,,
+wfo-1200128480,urn:lsid:ipni.org:names:77403930-1,Hieracium apatelium subsp. pontimontanum,Zahn,"Pflanzenr. IV, 280(Heft 82): 1301. 1923 ",Hieracium,,,
+wfo-1200128481,urn:lsid:ipni.org:names:77403937-1,Hieracium iseranum subsp. seminigriceps,Zahn,Syn. Mitteleur. Fl. 12(1): 199. 1929 ,Hieracium,,,
+wfo-1200128482,urn:lsid:ipni.org:names:77403943-1,Hieracium maculatum subsp. schistogeniforme,Touton,Jahrb. Nassauischen Vereins Naturk. 76(2 Abh.): 19. 1924 ,Hieracium,,,
+wfo-1200128483,urn:lsid:ipni.org:names:77403950-1,Hieracium iseranum subsp. anguinescens,Zahn,"Pflanzenr. IV, 280(Heft 82): 1298. 1923 ",Hieracium,,,
+wfo-1200128484,urn:lsid:ipni.org:names:77403951-1,Hieracium germanicum subsp. polakianum,Nägeli & Peter,Hierac. Mitt.-Eur. 1: 733. 1885 ,Hieracium,,,
+wfo-1200128485,urn:lsid:ipni.org:names:77403955-1,Hieracium lachenalii subsp. straehleri,(Zahn) Zahn,Syn. Mitteleur. Fl. 12(2): 596. 1934 ,Hieracium,,,(Zahn)
+wfo-1200128486,urn:lsid:ipni.org:names:77403968-1,Hieracium murorum subsp. caesium,(Fr.) Bonnier,Fl. Ill. France 7: 23. 1924 ,Hieracium,,Asteraceae Hieracium vulgatum Fr. var. caesium Fr.,(Fr.)
+wfo-1200128487,urn:lsid:ipni.org:names:77403969-1,Hieracium laevigatum subsp. pseudotridentatum,Zahn ex Schack,Mitth. Thüring. Bot. Vereins 39: 46. 1930 ,Hieracium,,,
+wfo-1200128488,urn:lsid:ipni.org:names:77403970-1,Hieracium floribundum subsp. erubescens,Nägeli & Peter,Hierac. Mitt.-Eur. 1: 691. 1885 ,Hieracium,,,
+wfo-1200128489,urn:lsid:ipni.org:names:77403971-1,Hieracium glanduliferum subsp. armerioides,(Arv.-Touv.) Bonnier,Fl. Ill. France 7: 19. 1924 ,Hieracium,,Asteraceae Hieracium armerioides Arv.-Touv.,(Arv.-Touv.)
+wfo-1200128490,urn:lsid:ipni.org:names:77403976-1,Hieracium lachenalii subsp. pseudoviolascens,(Touton) Zahn,Syn. Mitteleur. Fl. 12(2): 561. 1934 ,Hieracium,,,(Touton)
+wfo-1200128491,urn:lsid:ipni.org:names:77403980-1,Hieracium murorum subsp. aspreticoliforme,Zahn,"Bull. Soc. Bot. Genève sér. 2, 16: 160. 1925 ",Hieracium,,,
+wfo-1200128492,urn:lsid:ipni.org:names:77403982-1,Hieracium murorum subsp. acanthopolitanum,Müll.Dornst. & Zahn,Syn. Mitteleur. Fl. 12(2): 387. 1931 ,Hieracium,,,
+wfo-1200128493,urn:lsid:ipni.org:names:77403983-1,Hieracium gramineticola subsp. oppositum,Norrl.,Acta Soc. Fauna Fl. Fenn. 36(4): 8. 1912 ,Hieracium,,,
+wfo-1200128494,urn:lsid:ipni.org:names:77403986-1,Hieracium laevigatum subsp. trachybium,Zahn,"Pflanzenr. IV, 280(Heft 79): 870. 1922 ",Hieracium,,,
+wfo-1200128495,urn:lsid:ipni.org:names:77403990-1,Hieracium murorum subsp. gautingense,K.Harz & Zahn,Ber. Bayer. Bot. Ges. 18: 66. 1925 ,Hieracium,,,
+wfo-1200128496,urn:lsid:ipni.org:names:77403992-1,Hieracium furcatum subsp. brevisetum,Nägeli & Peter,Hierac. Mitt.-Eur. 1: 245. 1885 ,Hieracium,,,
+wfo-1200128497,urn:lsid:ipni.org:names:77404001-1,Hieracium lactucaceum subsp. aurigeranum,(Loret & Timb.-Lagr.) Nyman,Consp. Fl. Eur. 439. 1879 ,Hieracium,,Asteraceae Hieracium aurigeranum Loret & Timb.-Lagr.,(Loret & Timb.-Lagr.)
+wfo-1200128498,urn:lsid:ipni.org:names:77404002-1,Hieracium divisum subsp. levicaule,(Jord.) Sudre,Hierac. Centr. France 64. 1902 ,Hieracium,,Asteraceae Hieracium levicaule Jord.,(Jord.)
+wfo-1200128499,urn:lsid:ipni.org:names:77404004-1,Hieracium flagellare subsp. pertenuiglandulum,Lengyel & Zahn,Magyar Bot. Lapok 25: 290. 1927 ,Hieracium,,,
+wfo-1200128500,urn:lsid:ipni.org:names:77404006-1,Hieracium laevigatum subsp. soproniense,Zahn,Ann. Hist.-Nat. Mus. Natl. Hung. 8: 86. 1910 ,Hieracium,,,
+wfo-1200128501,urn:lsid:ipni.org:names:77404009-1,Hieracium laevigatum subsp. amoenogonum,Zahn,"Pflanzenr. IV, 280(Heft 79): 888. 1922 ",Hieracium,,,
+wfo-1200128502,urn:lsid:ipni.org:names:77404011-1,Hieracium lachenalii subsp. batavicum,(Zahn) Zahn,Syn. Mitteleur. Fl. 12(2): 537. 1934 ,Hieracium,,,(Zahn)
+wfo-1200128503,urn:lsid:ipni.org:names:77404022-1,Hieracium glaucum subsp. bupleuroides,(C.C.Gmel.) Bonnier,Fl. Ill. France 7: 17. 1924 ,Hieracium,,Asteraceae Hieracium bupleuroides C.C.Gmel.,(C.C.Gmel.)
+wfo-1200128504,urn:lsid:ipni.org:names:77404030-1,Hieracium lachenalii subsp. malevestitum,(Höppner & Touton) Zahn,Syn. Mitteleur. Fl. 12(2): 558. 1934 ,Hieracium,,,(Höppner & Touton)
+wfo-1200128505,urn:lsid:ipni.org:names:77404033-1,Hieracium murorum subsp. incisum,Fr.,"Nova Acta Regiae Soc. Sci. Upsal. ser. 2, 14: 110. 1848 , nom. illeg. homonym. post.",Hieracium,,,
+wfo-1200128506,urn:lsid:ipni.org:names:77404036-1,Hieracium lachenalii subsp. megalogonium,(Zahn) Zahn,Ill. Fl. Mitt.-Eur. 6: 1281. 1929 ,Hieracium,,,(Zahn)
+wfo-1200128507,urn:lsid:ipni.org:names:77404039-1,Hieracium lachenalii subsp. prionodontum,(Zahn) Zahn,Syn. Mitteleur. Fl. 12(2): 535. 1934 ,Hieracium,,,(Zahn)
+wfo-1200128508,urn:lsid:ipni.org:names:77404043-1,Hieracium laevigatum subsp. hypodasyphyllum,Zahn,Ned. Kruidk. Arch. 1929: 124. ,Hieracium,,,
+wfo-1200128509,urn:lsid:ipni.org:names:77404048-1,Hieracium lachenalii subsp. hegelmaieri,Müll.Dornst. & Zahn,Syn. Mitteleur. Fl. 12(2): 596. 1931 ,Hieracium,,,
+wfo-1200128510,urn:lsid:ipni.org:names:77404050-1,Hieracium furcatum subsp. parvum,Nägeli & Peter,Hierac. Mitt.-Eur. 1: 243. 1885 ,Hieracium,,,
+wfo-1200128511,urn:lsid:ipni.org:names:77404055-1,Hieracium montanum subsp. macrobrachioides,Nägeli & Peter,Hierac. Mitt.-Eur. 1: ?. 1885 ,Hieracium,,,
+wfo-1200128512,urn:lsid:ipni.org:names:77404056-1,Hieracium murorum subsp. arnicoides,(Gren. & Godr.) Bonnier,Fl. Ill. France 7: 23. 1924 ,Hieracium,,Asteraceae Hieracium arnicoides Gren. & Godr.,(Gren. & Godr.)
+wfo-1200128513,urn:lsid:ipni.org:names:77404058-1,Hieracium laevigatum subsp. dryadeiforme,A.Schlick. & Touton,Jahrb. Nassauischen Vereins Naturk. 76(2 Abh.): 38. 1924 ,Hieracium,,,
+wfo-1200128514,urn:lsid:ipni.org:names:77404064-1,Hieracium lachenalii subsp. almquistianum,(Johanss.) Zahn,"Syn. Mitteleur. Fl. 12(2): 567. 1934 , nom. superfl.",Hieracium,,Asteraceae Hieracium almquistianum Johanss.,(Johanss.)
+wfo-1200128515,urn:lsid:ipni.org:names:77404076-1,Hieracium florentinum subsp. porettanum,Nägeli & Peter,Hierac. Mitt.-Eur. 1: 542. 1885 ,Hieracium,,,
+wfo-1200128516,urn:lsid:ipni.org:names:77404082-1,Hieracium montanum subsp. pseudobscurum,Nägeli & Peter,Hierac. Mitt.-Eur. 1: 687. 1885 ,Hieracium,,,
+wfo-1200128517,urn:lsid:ipni.org:names:77404089-1,Hieracium heterospermum subsp. subhirsutum,(Boreau) Sudre,Hierac. Centr. France 41. 1902 ,Hieracium,,Asteraceae Hieracium subhirsutum Boreau,(Boreau)
+wfo-1200128518,urn:lsid:ipni.org:names:77404091-1,Hieracium floribundum subsp. stellatum,Lindeb.,Exsicc. (Hierac. Scand.) 1: No. 8. 1868 ,Hieracium,,,
+wfo-1200128519,urn:lsid:ipni.org:names:77404104-1,Hieracium montanum subsp. atroviride,Nägeli & Peter,Hierac. Mitt.-Eur. 1: 685. 1885 ,Hieracium,,,
+wfo-1200128520,urn:lsid:ipni.org:names:77404105-1,Hieracium lachenalii subsp. praeciliatum,(Zahn) Zahn,Magyar Bot. Lapok 28: 19. 1930 ,Hieracium,,,(Zahn)
+wfo-1200128521,urn:lsid:ipni.org:names:77404107-1,Hieracium eversianum subsp. atratifolium,Murr & Zahn,Oesterr. Bot. Z. 53: 378. 1903 ,Hieracium,,,
+wfo-1200128522,urn:lsid:ipni.org:names:77404113-1,Hieracium laevigatum subsp. platypristum,Zahn ex A.Zobel,Verz. Anhalt Phan. 4: 52. 1920 ,Hieracium,,,
+wfo-1200128523,urn:lsid:ipni.org:names:77404115-1,Hieracium lachenalii subsp. rhenicola,Zahn,Syn. Mitteleur. Fl. 12(2): 550. 1934 ,Hieracium,,,
+wfo-1200128524,urn:lsid:ipni.org:names:77404119-1,Hieracium laevigatum subsp. weveri,Zahn,Ned. Kruidk. Arch. 1929: 126. ,Hieracium,,,
+wfo-1200128525,urn:lsid:ipni.org:names:77404123-1,Hieracium lachenalii subsp. rhenohassicum,(Touton) Zahn,Syn. Mitteleur. Fl. 12(2): 559. 1934 ,Hieracium,,,(Touton)
+wfo-1200128526,urn:lsid:ipni.org:names:77404127-1,Hieracium hybridum subsp. lautereticum,(Rouy) Zahn,"Pflanzenr. IV, 280(Heft 82): 1327. 1923 ",Hieracium,,,(Rouy)
+wfo-1200128527,urn:lsid:ipni.org:names:77404137-1,Hieracium hybridum subsp. schizanthelum,(Zahn) Zahn,"Pflanzenr. IV, 280(Heft 82): 1327. 1923 ",Hieracium,,,(Zahn)
+wfo-1200128528,urn:lsid:ipni.org:names:77404141-1,Hieracium lachenalii subsp. suebijuranum,(Zahn) Zahn,Syn. Mitteleur. Fl. 12(2): 586. 1934 ,Hieracium,,,(Zahn)
+wfo-1200128529,urn:lsid:ipni.org:names:77404146-1,Hieracium iseranum subsp. atramentarioides,Missbach & Zahn,"Pflanzenr. IV, 280(Heft 82): 1300. 1923 ",Hieracium,,,
+wfo-1200128530,urn:lsid:ipni.org:names:77404147-1,Hieracium florentinum subsp. roxense,Sag. & Schneid.,Fl. Centralkarpath. 2: 297. 1891 ,Hieracium,,,
+wfo-1200128531,urn:lsid:ipni.org:names:77404153-1,Hieracium murorum subsp. gerstlaueri,K.Harz & Zahn,Syn. Mitteleur. Fl. 12(2): 376. 1931 ,Hieracium,,,
+wfo-1200128532,urn:lsid:ipni.org:names:77404156-1,Hieracium laevigatum subsp. asperatulum,Zahn,"Pflanzenr. IV, 280(Heft 79): 885. 1922 ",Hieracium,,,
+wfo-1200128533,urn:lsid:ipni.org:names:77404161-1,Hieracium laevigatum subsp. stenocladotropum,Zahn,"Mitth. Thüring. Bot. Vereins n.f., 39: 48. 1930 ",Hieracium,,,
+wfo-1200128534,urn:lsid:ipni.org:names:77404162-1,Hieracium murorum subsp. boleslaviense,Callier & Zahn,Repert. Spec. Nov. Regni Veg. 24: 20. 1927 ,Hieracium,,,
+wfo-1200128535,urn:lsid:ipni.org:names:77404163-1,Hieracium lachenalii subsp. tiergartenense,(Zahn) Zahn,Syn. Mitteleur. Fl. 12(2): 550. 1934 ,Hieracium,,,(Zahn)
+wfo-1200128536,urn:lsid:ipni.org:names:77404164-1,Hieracium lachenalii subsp. brevidentatum,(Boreau) Zahn,Ill. Fl. Mitt.-Eur. 6: 1285. 1929 ,Hieracium,,Asteraceae Hieracium brevidentatum Boreau,(Boreau)
+wfo-1200128537,urn:lsid:ipni.org:names:77404170-1,Hieracium fuscum subsp. tilroliense,(J.Kern. ex Nägeli & Peter) Zahn,Hieracioth. Eur. 6: 6. 1911 ,Hieracium,,,(J.Kern. ex Nägeli & Peter)
+wfo-1200128538,urn:lsid:ipni.org:names:77404172-1,Hieracium lachenalii subsp. charlottenburgense,(Zahn) Zahn,Syn. Mitteleur. Fl. 12(2): 542. 1934 ,Hieracium,,,(Zahn)
+wfo-1200128539,urn:lsid:ipni.org:names:77404176-1,Hieracium eriocerinthe subsp. phlomoides,(Froel.) H.J.Coste,"Fl. Descr. France 3: 723. 1906 , nom. superfl.",Hieracium,,Asteraceae Hieracium phlomoides Froel.,(Froel.)
+wfo-1200128540,urn:lsid:ipni.org:names:77404178-1,Hieracium florentinum subsp. infrapilellosum,Nägeli & Peter,Hierac. Mitt.-Eur. 1: 531. 1885 ,Hieracium,,,
+wfo-1200128541,urn:lsid:ipni.org:names:77404185-1,Hieracium lachenalii subsp. kuhnii,Zahn,Syn. Mitteleur. Fl. 12(2): 565. 1934 ,Hieracium,,,
+wfo-1200128542,urn:lsid:ipni.org:names:77404191-1,Hieracium florentinum subsp. parciflocciforme,Palez. & Zahn,"Bull. Soc. Bot. Genève sér. 2, 16: 183. 1925 ",Hieracium,,,
+wfo-1200128543,urn:lsid:ipni.org:names:77404192-1,Hieracium murorum subsp. elaeinum,Norrl.,Suom. Kelt. 98. 1906 ,Hieracium,,,
+wfo-1200128544,urn:lsid:ipni.org:names:77404193-1,Hieracium × leiosoma subsp. velanum,Murr,Allg. Bot. Z. Syst. 1904: 102. ,Hieracium,,,
+wfo-1200128545,urn:lsid:ipni.org:names:77404197-1,Hieracium laevigatum subsp. megalolepis,Murr & Zahn,Allg. Bot. Z. Syst. 13: 116. 1907 ,Hieracium,,,
+wfo-1200128546,urn:lsid:ipni.org:names:77404199-1,Hieracium euchaetium subsp. padloschinense,Zahn,"Pflanzenr. IV, 280(Heft 82): 1526. 1923 ",Hieracium,,,
+wfo-1200128547,urn:lsid:ipni.org:names:77404200-1,Hieracium lachenalii subsp. maculatiforme,(Zahn) Zahn,Syn. Mitteleur. Fl. 12(2): 554. 1931 ,Hieracium,,,(Zahn)
+wfo-1200128548,urn:lsid:ipni.org:names:77404203-1,Hieracium fuscum subsp. dasyclados,Unknown,Hierac. Mitt.-Eur. 1: 371. 1885 ,Hieracium,,,
+wfo-1200128549,urn:lsid:ipni.org:names:77404210-1,Hieracium florentinum subsp. salisburgense,Nägeli & Peter,Hierac. Mitt.-Eur. 1: 544. 1885 ,Hieracium,,,
+wfo-1200142257,urn:lsid:ipni.org:names:77404212-1,Hieracium murorum subsp. incisum,(Hoppe) Arcang.,"Comp. Fl. Ital. 443. 1882 , nom. illeg. homonym. post.",Hieracium,,Asteraceae Hieracium incisum Hoppe,(Hoppe)
+wfo-1200128550,urn:lsid:ipni.org:names:77404222-1,Hieracium floribundum subsp. teplitzense,Nägeli & Peter,Hierac. Mitt.-Eur. 1: 692. 1885 ,Hieracium,,,
+wfo-1200128551,urn:lsid:ipni.org:names:77404224-1,Hieracium glomeratum subsp. kunzii,Zahn,Naturwiss. Z. Lotos 74: 38. 1926 ,Hieracium,,,
+wfo-1200128552,urn:lsid:ipni.org:names:77404227-1,Hieracium laevigatum subsp. magarum,Zahn,"Pflanzenr. IV, 280(Heft 79): 865. 1922 ",Hieracium,,,
+wfo-1200128553,urn:lsid:ipni.org:names:77404231-1,Hieracium lachenalii subsp. chlorophylloides,(Zahn) Zahn,Syn. Mitteleur. Fl. 12(2): 566. 1934 ,Hieracium,,,(Zahn)
+wfo-1200128554,urn:lsid:ipni.org:names:77404240-1,Hieracium iseranum subsp. subfasciculatum,Zahn,"Pflanzenr. IV, 280(Heft 82): 1299. 1923 ",Hieracium,,,
+wfo-1200128555,urn:lsid:ipni.org:names:77404241-1,Hieracium laggeri subsp. densicapillatum,Nägeli & Peter,Hierac. Mitt.-Eur. 1: 448. 1885 ,Hieracium,,,
+wfo-1200128556,urn:lsid:ipni.org:names:77404244-1,Hieracium lachenalii subsp. perscissiforme,A.Ludw. & Zahn,Syn. Mitteleur. Fl. 12(2): 554. 1931 ,Hieracium,,,
+wfo-1200128557,urn:lsid:ipni.org:names:77404245-1,Hieracium lachenalii subsp. platycraspedotum,Zahn,Syn. Mitteleur. Fl. 12(2): 530. 1934 ,Hieracium,,,
+wfo-1200128558,urn:lsid:ipni.org:names:77404247-1,Hieracium montanum subsp. crepidiforme,Nägeli & Peter,Hierac. Mitt.-Eur. 1: 682. 1885 ,Hieracium,,,
+wfo-1200128559,urn:lsid:ipni.org:names:77404249-1,Hieracium mougeotii subsp. intertextum,(Arv.-Touv.) Rouy,Fl. France 9: 311. 1905 ,Hieracium,,Asteraceae Hieracium intertextum Arv.-Touv.,(Arv.-Touv.)
+wfo-1200128560,urn:lsid:ipni.org:names:77404253-1,Hieracium laevigatum subsp. perglabrescens,Zahn,Syn. Mitteleur. Fl. 12(3): 439. 1937 ,Hieracium,,,
+wfo-1200128561,urn:lsid:ipni.org:names:77404257-1,Hieracium lachenalii subsp. denticulatosinuatum,K.Harz & Zahn,Syn. Mitteleur. Fl. 12(2): 580. 1934 ,Hieracium,,,
+wfo-1200128562,urn:lsid:ipni.org:names:77404258-1,Hieracium furcatum subsp. craspedotum,Nägeli & Peter,Hierac. Mitt.-Eur. 1: 244. 1885 ,Hieracium,,,
+wfo-1200128563,urn:lsid:ipni.org:names:77404263-1,Hieracium laevigatum subsp. perrigidum,Zahn,"Pflanzenr. IV, 280(Heft 79): 891. 1922 ",Hieracium,,,
+wfo-1200128564,urn:lsid:ipni.org:names:77404264-1,Hieracium dovrense subsp. fellmanii,(Norrl.) H.Lindb.,Enum. Pl. Fennoscandia 70. 1901 ,Hieracium,,Asteraceae Hieracium fellmani Norrl.,(Norrl.)
+wfo-1200128565,urn:lsid:ipni.org:names:77404276-1,Hieracium glomeratum subsp. bialkanum,Zahn,"Pflanzenr. IV, 280(Heft 82): 1352. 1923 ",Hieracium,,,
+wfo-1200128566,urn:lsid:ipni.org:names:77404278-1,Hieracium montanum subsp. poecilum,(Nägeli & Peter) Zahn,"Pflanzenr. IV, 280(Heft 82): 1481. 1923 ",Hieracium,,,(Nägeli & Peter)
+wfo-1200128567,urn:lsid:ipni.org:names:77404287-1,Hieracium lachenalii subsp. austrobavaricum,(Vollm. & Zahn) Zahn,Syn. Mitteleur. Fl. 12(2): 551. 1934 ,Hieracium,,,(Vollm. & Zahn)
+wfo-1200128568,urn:lsid:ipni.org:names:77404288-1,Hieracium murorum subsp. lacistopterum,Zahn,"Bull. Soc. Bot. Genève sér. 2, 16: 155. 1925 ",Hieracium,,,
+wfo-1200128569,urn:lsid:ipni.org:names:77404289-1,Hieracium flagellariforme subsp. jaromirense,Zahn,"Pflanzenr. IV, 280(Heft 82): 1282. 1923 ",Hieracium,,,
+wfo-1200128570,urn:lsid:ipni.org:names:77404291-1,Hieracium florentinum subsp. rauracorum,Zahn,"Pflanzenr. IV, 280(Heft 82): 1403. 1923 ",Hieracium,,,
+wfo-1200128571,urn:lsid:ipni.org:names:77404298-1,Hieracium glaciellum subsp. velutiniforme,Nägeli & Peter,Hierac. Mitt.-Eur. 1: 274. 1885 ,Hieracium,,,
+wfo-1200128572,urn:lsid:ipni.org:names:77404303-1,Hieracium fallax subsp. auricula,Gaudin,Fl. Helv. 5: 80. 1829 ,Hieracium,,,
+wfo-1200128573,urn:lsid:ipni.org:names:77404304-1,Hieracium mougeotii subsp. remotum,(Boreau) Rouy,Fl. France 9: 306. 1905 ,Hieracium,,Asteraceae Hieracium remotum Boreau,(Boreau)
+wfo-1200128574,urn:lsid:ipni.org:names:77404310-1,Hieracium laggeri subsp. verguinii,Zahn,Hierac. Alp. Mar. 53. 1916 ,Hieracium,,,
+wfo-1200128575,urn:lsid:ipni.org:names:77404311-1,Hieracium montanum subsp. chomatogenes,K.Harz & Zahn,Repert. Spec. Nov. Regni Veg. 38: 318. 1935 ,Hieracium,,,
+wfo-1200128576,urn:lsid:ipni.org:names:77404312-1,Hieracium murorum subsp. lacerisectifolium,Zahn,Syn. Mitteleur. Fl. 12(2): 433. 1931 ,Hieracium,,,
+wfo-1200128577,urn:lsid:ipni.org:names:77404316-1,Hieracium leptophyton subsp. orthochaetum,Oborny & Zahn,Hieracioth. Eur. 2: 12. 1907 ,Hieracium,,,
+wfo-1200128578,urn:lsid:ipni.org:names:77404319-1,Hieracium flagellare subsp. subsarmentosum,Zahn,"Pflanzenr. IV, 280(Heft 82): 1279. 1923 ",Hieracium,,,
+wfo-1200128579,urn:lsid:ipni.org:names:77404322-1,Hieracium laevigatum subsp. cryptogoniophyllum,Zahn,Syn. Mitteleur. Fl. 12(3): 454. 1937 ,Hieracium,,,
+wfo-1200128580,urn:lsid:ipni.org:names:77404329-1,Hieracium lachenalii subsp. pseudopollichiiforme,(Callier & Zahn) Zahn,Syn. Mitteleur. Fl. 12(2): 543. 1934 ,Hieracium,,,(Callier & Zahn)
+wfo-1200128581,urn:lsid:ipni.org:names:77404337-1,Hieracium florentinum subsp. subustum,Brenner ex H.Lindb.,Enum. Pl. Fennoscandia 64. 1901 ,Hieracium,,,
+wfo-1200128582,urn:lsid:ipni.org:names:77404351-1,Hieracium mixtum subsp. phlomoides,(Froel.) Bonnier,Fl. Ill. France 7: 18. 1924 ,Hieracium,,Asteraceae Hieracium phlomoides Froel.,(Froel.)
+wfo-1200128583,urn:lsid:ipni.org:names:77404364-1,Hieracium florentinum subsp. delphinatus,Nägeli & Peter,Hierac. Mitt.-Eur. 1: 563. 1885 ,Hieracium,,,
+wfo-1200128584,urn:lsid:ipni.org:names:77404369-1,Hieracium euchaetium subsp. pseudodoellianum,Zahn,"Pflanzenr. IV, 280(Heft 82): 1527. 1923 ",Hieracium,,,
+wfo-1200128585,urn:lsid:ipni.org:names:77404379-1,Hieracium floribundum subsp. anomelanum,Nägeli & Peter,Hierac. Mitt.-Eur. 1: 693. 1885 ,Hieracium,,,
+wfo-1200128586,urn:lsid:ipni.org:names:77404380-1,Hieracium germanicum subsp. fallacinum,(F.W.Schultz) Nägeli & Peter,"Hierac. Mitt.-Eur. 1: 730. 1885 , nom. illeg. homonym. post.",Hieracium,,Asteraceae Hieracium fallacinum F.W.Schultz,(F.W.Schultz)
+wfo-1200128587,urn:lsid:ipni.org:names:77404384-1,Hieracium glaucum subsp. leucophaeum,(Gren. & Godr.) Nyman,Consp. Fl. Eur. 450. 1879 ,Hieracium,,Asteraceae Hieracium leucophaeum Gren. & Godr.,(Gren. & Godr.)
+wfo-1200128588,urn:lsid:ipni.org:names:77404385-1,Hieracium florentinum subsp. hugueninii,Nägeli & Peter,Hierac. Mitt.-Eur. 1: 544. 1885 ,Hieracium,,,
+wfo-1200128589,urn:lsid:ipni.org:names:77404386-1,Hieracium florentinum subsp. basiphyllum,Peter,Bot. Jahrb. Syst. 5: 276. 1884 ,Hieracium,,,
+wfo-1200128590,urn:lsid:ipni.org:names:77404393-1,Hieracium hypeuryum subsp. hanhartii,Zahn,"Pflanzenr. IV, 280(Heft 82): 1188. 1923 ",Hieracium,,,
+wfo-1200128591,urn:lsid:ipni.org:names:77404397-1,Hieracium laevigatum subsp. mixopoliiforme,A.Schlick. & Touton,Jahrb. Nassauischen Vereins Naturk. 80(2): 137. 1929 ,Hieracium,,,
+wfo-1200128592,urn:lsid:ipni.org:names:77404404-1,Hieracium fallax subsp. elegans,Nägeli & Peter,Hierac. Mitt.-Eur. 1: 515. 1885 ,Hieracium,,,
+wfo-1200128593,urn:lsid:ipni.org:names:77404412-1,Hieracium montanum subsp. chomatophilum,(Peter) Nägeli & Peter,Hierac. Mitt.-Eur. 1: 683. 1885 ,Hieracium,,Asteraceae Hieracium chomatophilum Peter,(Peter)
+wfo-1200128594,urn:lsid:ipni.org:names:77404421-1,Hieracium lachenalii subsp. hegaviense,W.Koch & Zahn,Mitt. Naturf. Ges. Schaffhausen 5: 80. 1926 ,Hieracium,,,
+wfo-1200128595,urn:lsid:ipni.org:names:77404428-1,Hieracium maculatum subsp. sempronianiforme,Touton,Jahrb. Nassauischen Vereins Naturk. 76(2 Abh.): 30. 1924 ,Hieracium,,,
+wfo-1200128596,urn:lsid:ipni.org:names:77404431-1,Hieracium maculatum subsp. pinnatifolium,Touton,Jahrb. Nassauischen Vereins Naturk. 76(2 Abh.): 30. 1924 ,Hieracium,,,
+wfo-1200128597,urn:lsid:ipni.org:names:77404432-1,Hieracium laevigatum subsp. conspicuum,(Boreau) Zahn,"Pflanzenr. IV, 280(Heft 79): 867. 1922 ",Hieracium,,Asteraceae Hieracium conspicuum Boreau,(Boreau)
+wfo-1200128598,urn:lsid:ipni.org:names:77404441-1,Hieracium lachenalii subsp. aspernatiforme,(Zahn) Zahn,Syn. Mitteleur. Fl. 12(2): 569. 1934 ,Hieracium,,,(Zahn)
+wfo-1200128599,urn:lsid:ipni.org:names:77404442-1,Hieracium flagellare subsp. besnikense,Lengyel & Zahn,Magyar Bot. Lapok 25: 289. 1927 ,Hieracium,,,
+wfo-1200128600,urn:lsid:ipni.org:names:77404446-1,Hieracium laevigatum subsp. creperum,(Stenstr.) Zahn,"Pflanzenr. IV, 280(Heft 79): 879. 1922 ",Hieracium,,Asteraceae Hieracium creperum Stenstr.,(Stenstr.)
+wfo-1200128601,urn:lsid:ipni.org:names:77404451-1,Hieracium microtum subsp. chlorochroma,(Sosnowsky & Zahn) Zahn,"Pflanzenr. IV, 280(Heft 79): 1069. 1922 ",Hieracium,,Asteraceae Hieracium chlorochroma Sosnowsky & Zahn,(Sosnowsky & Zahn)
+wfo-1200128602,urn:lsid:ipni.org:names:77404453-1,Hieracium murorum subsp. cophoprionatum,K.Harz & Zahn,Syn. Mitteleur. Fl. 12(2): 419. 1931 ,Hieracium,,,
+wfo-1200128603,urn:lsid:ipni.org:names:77404457-1,Hieracium laevigatum subsp. abnobae,Zahn,"Pflanzenr. IV, 280(Heft 79): 869. 1922 ",Hieracium,,,
+wfo-1200128604,urn:lsid:ipni.org:names:77404458-1,Hieracium flagellare subsp. pratensifolium,Zahn,Syn. Mitteleur. Fl. 12(1): 178. 1929 ,Hieracium,,,
+wfo-1200128605,urn:lsid:ipni.org:names:77404459-1,Hieracium murorum subsp. cinerascens,(Jord.) Bonnier,Fl. Ill. France 7: 22. 1924 ,Hieracium,,Asteraceae Hieracium cinerascens Jord.,(Jord.)
+wfo-1200128606,urn:lsid:ipni.org:names:77404462-1,Hieracium longiscapum subsp. graciliglandulum,Zahn,Syn. Mitteleur. Fl. 12(1): 192. 1929 ,Hieracium,,,
+wfo-1200128607,urn:lsid:ipni.org:names:77404465-1,Hieracium glabratum subsp. trichocephalum,Nägeli & Peter,Hierac. Mitt.-Eur. 2: 143. 1886 ,Hieracium,,,
+wfo-1200128608,urn:lsid:ipni.org:names:77404467-1,Hieracium murorum subsp. hypotephrellum,Schwimmer & Zahn,Sonderschr. Naturwiss. Kommiss. Vorarlb. Landesmus. 5: 20. 1928 ,Hieracium,,,
+wfo-1200128609,urn:lsid:ipni.org:names:77404475-1,Hieracium montanum subsp. subdepauperatum,Zahn,"Pflanzenr. IV, 280(Heft 82): 1481. 1923 ",Hieracium,,,
+wfo-1200128610,urn:lsid:ipni.org:names:77404478-1,Hieracium lachenalii subsp. hemitrichobium,Müll.Dornst. & Zahn,Mitt. Vereins Naturwiss. Math. Ulm. 20: 27. 1931 ,Hieracium,,,
+wfo-1200128611,urn:lsid:ipni.org:names:77404481-1,Hieracium furcatum subsp. vittatiflorum,Nägeli & Peter,Hierac. Mitt.-Eur. 1: 244. 1885 ,Hieracium,,,
+wfo-1200128612,urn:lsid:ipni.org:names:77404488-1,Hieracium laevigatum subsp. subovalescentiforme,Zahn,Syn. Mitteleur. Fl. 12(3): 462. 1937 ,Hieracium,,,
+wfo-1200128613,urn:lsid:ipni.org:names:77404490-1,Hieracium glaucum subsp. legitimum,Gaudin,"Fl. Helv. 5: 93. 1829 , not validly publ.",Hieracium,,,
+wfo-1200128614,urn:lsid:ipni.org:names:77404501-1,Hieracium lachenalii subsp. perramulosum,(Zahn) Zahn,Syn. Mitteleur. Fl. 12(2): 567. 1934 ,Hieracium,,,(Zahn)
+wfo-1200128615,urn:lsid:ipni.org:names:77404504-1,Hieracium laevigatum subsp. heteropristum,K.Harz & Zahn,Syn. Mitteleur. Fl. 12(3): 476. 1937 ,Hieracium,,,
+wfo-1200128616,urn:lsid:ipni.org:names:77404505-1,Hieracium murorum subsp. malacophyes,Lengyel & Zahn,"Magyar Bot. Lapok 25: 312, 322. 1927 ",Hieracium,,,
+wfo-1200128617,urn:lsid:ipni.org:names:77404509-1,Hieracium glabratum subsp. glabratoides,(Murr) Murr,Oesterr. Bot. Z. 45: 428. 1895 ,Hieracium,,,(Murr)
+wfo-1200128618,urn:lsid:ipni.org:names:77404512-1,Hieracium lachenalii subsp. punctillatum,(Almq. ex Dahlst.) Zahn,Syn. Mitteleur. Fl. 12(2): 538. 1934 ,Hieracium,,Asteraceae Hieracium punctillatum Almq. ex Dahlst.,(Almq. ex Dahlst.)
+wfo-1200128619,urn:lsid:ipni.org:names:77404515-1,Hieracium diaphanoides subsp. incurrens,(Saelan ex Norrl.) Norrl.,Suom. Kasvio ed. 5: 609. 1906 ,Hieracium,,Asteraceae Hieracium incurrens Saelan ex Norrl.,(Saelan ex Norrl.)
+wfo-1200128620,urn:lsid:ipni.org:names:77404516-1,Hieracium montanum subsp. declivium,Nägeli & Peter,Hierac. Mitt.-Eur. 1: 684. 1885 ,Hieracium,,,
+wfo-1200128621,urn:lsid:ipni.org:names:77404522-1,Hieracium glaciale subsp. holotiltum,Nägeli & Peter,Hierac. Mitt.-Eur. 1: 197. 1885 ,Hieracium,,,
+wfo-1200128622,urn:lsid:ipni.org:names:77404525-1,Hieracium lachenalii subsp. subacuminatum,(Zahn) Zahn,Notizbl. Bot. Gart. Berlin-Dahlem 9: 417. 1925 ,Hieracium,,,(Zahn)
+wfo-1200128623,urn:lsid:ipni.org:names:77404533-1,Hieracium × leiosoma subsp. ravinense,Murr,Deutsche Bot. Monatsschr. 1902: 74. ,Hieracium,,,
+wfo-1200128624,urn:lsid:ipni.org:names:77404534-1,Hieracium laevigatum subsp. megalolepioides,Zahn,"Pflanzenr. IV, 280(Heft 79): 878. 1922 , nom. illeg. superfl.",Hieracium,,,
+wfo-1200128625,urn:lsid:ipni.org:names:77404536-1,Hieracium lachenalii subsp. cacuminellum,(Zahn) Zahn,Syn. Mitteleur. Fl. 12(2): 579. 1934 ,Hieracium,,,(Zahn)
+wfo-1200128626,urn:lsid:ipni.org:names:77404547-1,Hieracium lachenalii subsp. subargillaceiforme,Unknown,Syn. Mitteleur. Fl. 12(2): 544. 1934 ,Hieracium,,,
+wfo-1200128627,urn:lsid:ipni.org:names:77404549-1,Hieracium florentinum subsp. excedens,Nägeli & Peter,Hierac. Mitt.-Eur. 1: 533. 1885 ,Hieracium,,,
+wfo-1200142258,urn:lsid:ipni.org:names:77404553-1,Hieracium glaucum subsp. isaricum,(Nägeli) Nägeli & Peter,Hierac. Mitt.-Eur. 1: 38. 1886 ,Hieracium,,,(Nägeli)
+wfo-1200128628,urn:lsid:ipni.org:names:77404555-1,Hieracium laevigatum subsp. ludwigianum,Zahn,Ned. Kruidk. Arch. 36: 180. 1927 ,Hieracium,,,
+wfo-1200128629,urn:lsid:ipni.org:names:77404557-1,Hieracium diaphanoides subsp. piceatum,Elfstr.,"Bih. Kongl. Svenska Vetensk.-Akad. Handl. 16(3, 7): 63. 1890 ",Hieracium,,,
+wfo-1200128630,urn:lsid:ipni.org:names:77404561-1,Hieracium lachenalii subsp. vivariiforme,(Callier & Zahn) Zahn,Syn. Mitteleur. Fl. 12(2): 536. 1934 ,Hieracium,,,(Callier & Zahn)
+wfo-1200128631,urn:lsid:ipni.org:names:77404562-1,Hieracium inuloides subsp. durans,Notø,Repert. Spec. Nov. Regni Veg. 39: 373. 1936 ,Hieracium,,,
+wfo-1200128632,urn:lsid:ipni.org:names:77404572-1,Hieracium laevigatum subsp. schweinfurthii,Zahn,"Syn. Mitteleur. Fl. 12(3): 477. 1937 , no Latin descr.",Hieracium,,,
+wfo-1200128633,urn:lsid:ipni.org:names:77404578-1,Hieracium montanum subsp. telmatiaeum,Nägeli & Peter,Hierac. Mitt.-Eur. 1: 685. 1885 ,Hieracium,,,
+wfo-1200128634,urn:lsid:ipni.org:names:77404582-1,Hieracium magyaricum subsp. scepusiense,Rehmann,Verh. K. K. Zool.-Bot. Ges. Wien 47: 288. 1897 ,Hieracium,,,
+wfo-1200128635,urn:lsid:ipni.org:names:77404585-1,Hieracium lachenalii subsp. heilandii,Zahn,Notizbl. Bot. Gart. Berlin-Dahlem 9: 417. 1925 ,Hieracium,,,
+wfo-1200128636,urn:lsid:ipni.org:names:77404586-1,Hieracium lachenalii subsp. limburgense,(Zahn) Zahn,Syn. Mitteleur. Fl. 12(2): 531. 1934 ,Hieracium,,Asteraceae Hieracium vulgatum Fr. var. limburgense Zahn,(Zahn)
+wfo-1200128637,urn:lsid:ipni.org:names:77404587-1,Hieracium maculatum subsp. pseudocolumnare,Touton,Jahrb. Nassauischen Vereins Naturk. 76(2 Abh.): 28. 1924 ,Hieracium,,,
+wfo-1200128638,urn:lsid:ipni.org:names:77404592-1,Hieracium eupatorium subsp. inuloides,(Tausch) Rouy,"Fl. France 9: 381. 1905 , nom. illeg. homonym. post.",Hieracium,,Asteraceae Hieracium inuloides Tausch,(Tausch)
+wfo-1200128639,urn:lsid:ipni.org:names:77404593-1,Hieracium divisum subsp. lonchodiforme,Murr & Zahn,Fl. Tirol 6(3): 825. 1912 ,Hieracium,,,
+wfo-1200128640,urn:lsid:ipni.org:names:77404594-1,Hieracium iseranum subsp. subconfinium,Zahn,"Pflanzenr. IV, 280(Heft 82): 1299. 1923 ",Hieracium,,,
+wfo-1200128641,urn:lsid:ipni.org:names:77404598-1,Hieracium glomeratum subsp. ambiguum,Ehrh. ex Nägeli & Peter,Hierac. Mähr. 1: 465. 1885 ,Hieracium,,,
+wfo-1200128642,urn:lsid:ipni.org:names:77404600-1,Hieracium glaucopsis subsp. leucophaeum,(Gren. & Godr.) Rouy,Fl. France 9: 286. 1905 ,Hieracium,,Asteraceae Hieracium leucophaeum Gren. & Godr.,(Gren. & Godr.)
+wfo-1200128643,urn:lsid:ipni.org:names:77404602-1,Hieracium lanatum subsp. rupestre,(All.) Bonnier & Layens,Tabl. Syn. Pl. Vasc. France 192. 1894 ,Hieracium,,Asteraceae Hieracium rupestre All.,(All.)
+wfo-1200128644,urn:lsid:ipni.org:names:77404605-1,Hieracium murorum subsp. lusaticum,Zahn,Repert. Spec. Nov. Regni Veg. 24: 20. 1927 ,Hieracium,,,
+wfo-1200128645,urn:lsid:ipni.org:names:77404616-1,Hieracium montanum subsp. acutifrons,Nägeli & Peter,Hierac. Mitt.-Eur. 1: 683. 1885 ,Hieracium,,,
+wfo-1200128646,urn:lsid:ipni.org:names:77404619-1,Hieracium lachenalii subsp. exilentifolium,Zahn,Syn. Mitteleur. Fl. 12(2): 569. 1934 ,Hieracium,,,
+wfo-1200128647,urn:lsid:ipni.org:names:77404620-1,Hieracium glaciellum subsp. subincanum,Nägeli & Peter,Hierac. Mitt.-Eur. 1: 275. 1885 ,Hieracium,,,
+wfo-1200128648,urn:lsid:ipni.org:names:77404622-1,Hieracium murorum subsp. epimedium,(Fr.) Bonnier,Fl. Ill. France 7: 23. 1924 ,Hieracium,,Asteraceae Hieracium epimedium Fr.,(Fr.)
+wfo-1200128649,urn:lsid:ipni.org:names:77404623-1,Hieracium magyaricum subsp. doroghense,Nägeli & Peter,Hierac. Mitt.-Eur. 1: 575. 1885 ,Hieracium,,,
+wfo-1200128650,urn:lsid:ipni.org:names:77404624-1,Hieracium florentinum subsp. pseudovistulinum,Oborny,Verh. Naturf. Vereins Brünn 43: 219. 1905 ,Hieracium,,,
+wfo-1200128651,urn:lsid:ipni.org:names:77404639-1,Hieracium laevigatum subsp. sylticum,Zahn,Ill. Fl. Mitt.-Eur. 6: 1335. 1930 ,Hieracium,,,
+wfo-1200128652,urn:lsid:ipni.org:names:77404643-1,Hieracium lachenalii subsp. umbraticola,(Boreau) Zahn,Syn. Mitteleur. Fl. 12(2): 560. 1934 ,Hieracium,,Asteraceae Hieracium umbraticola Boreau,(Boreau)
+wfo-1200128653,urn:lsid:ipni.org:names:77404651-1,Hieracium lachenalii subsp. subpullatiforme,K.Harz & Zahn,Syn. Mitteleur. Fl. 12(2): 566. 1934 ,Hieracium,,,
+wfo-1200128654,urn:lsid:ipni.org:names:77404655-1,Hieracium glaucum subsp. graminifolium,Gaudin,Fl. Helv. 5: 94. 1829 ,Hieracium,,,
+wfo-1200128655,urn:lsid:ipni.org:names:77404656-1,Hieracium florentinum subsp. pseudohirsutulum,W.Koch & Zahn,Mitt. Naturf. Ges. Schaffhausen 5: 69. 1926 ,Hieracium,,,
+wfo-1200128656,urn:lsid:ipni.org:names:77404659-1,Hieracium morisianum subsp. simplex,Nägeli & Peter,"Hierac. Mitt.-Eur. 2(1): 112. 1886 , nom. illeg. homonym. post.",Hieracium,,,
+wfo-1200128657,urn:lsid:ipni.org:names:77404668-1,Hieracium fallax subsp. znoymense,Nägeli & Peter,Hierac. Mitt.-Eur. 1: 515. 1885 ,Hieracium,,,
+wfo-1200128658,urn:lsid:ipni.org:names:77404676-1,Hieracium leptophyton subsp. sychnoschistum,Nägeli & Peter,Hierac. Mitt.-Eur. 1: 645. 1885 ,Hieracium,,,
+wfo-1200128659,urn:lsid:ipni.org:names:77404696-1,Hieracium maculatum subsp. pseudodissidens,Touton,Jahrb. Nassauischen Vereins Naturk. 76(2 Abh.): 22. 1924 ,Hieracium,,,
+wfo-1200128660,urn:lsid:ipni.org:names:77404710-1,Hieracium murorum subsp. aspretinum,Zahn,Syn. Mitteleur. Fl. 12(2): 394. 1931 ,Hieracium,,,
+wfo-1200128661,urn:lsid:ipni.org:names:77404711-1,Hieracium laevigatum subsp. ovalescens,Zahn,"Pflanzenr. IV, 280(Heft 79): 883. 1922 ",Hieracium,,,
+wfo-1200128662,urn:lsid:ipni.org:names:77404713-1,Hieracium lachenalii subsp. stolbergense,Zahn,Syn. Mitteleur. Fl. 12(2): 585. 1934 ,Hieracium,,,
+wfo-1200128663,urn:lsid:ipni.org:names:77404717-1,Hieracium glomeratum subsp. calomelanum,Rehmann,Verh. K. K. Zool.-Bot. Ges. Wien 45: 333. 1895 ,Hieracium,,,
+wfo-1200128664,urn:lsid:ipni.org:names:77404728-1,Hieracium maculatum subsp. subdivisiforme,Touton,Jahrb. Nassauischen Vereins Naturk. 76(2 Abh.): 29. 1924 ,Hieracium,,,
+wfo-1200128665,urn:lsid:ipni.org:names:77404732-1,Hieracium lachenalii subsp. corrosum,(Murr & Zahn) Zahn,Syn. Mitteleur. Fl. 12(2): 570. 1934 ,Hieracium,,,(Murr & Zahn)
+wfo-1200128666,urn:lsid:ipni.org:names:77404740-1,Hieracium montanum subsp. arvicoliforme,Nägeli & Peter,Hierac. Mitt.-Eur. 1: 687. 1885 ,Hieracium,,,
+wfo-1200128667,urn:lsid:ipni.org:names:77404751-1,Hieracium integrifolium subsp. vippetinum,(Huter) Zahn,Neue Denkschr. Allg. Schweiz. Ges. Gesammten Naturwiss. 40: 636. 1906 ,Hieracium,,Asteraceae Hieracium vippetinum Huter,(Huter)
+wfo-1200128668,urn:lsid:ipni.org:names:77404752-1,Hieracium × misancinum subsp. briquetii,Zahn,Candollea 2: 64. 1924 ,Hieracium,,,
+wfo-1200128669,urn:lsid:ipni.org:names:77404753-1,Hieracium leptophyton subsp. busocense,Nyár. & Zahn,Magyar Bot. Lapok 10: 139. 1911 ,Hieracium,,,
+wfo-1200128670,urn:lsid:ipni.org:names:77404755-1,Hieracium lachenalii subsp. prenzlaviense,(Zahn) Zahn,Syn. Mitteleur. Fl. 12(2): 538. 1934 ,Hieracium,,,(Zahn)
+wfo-1200128671,urn:lsid:ipni.org:names:77404757-1,Hieracium laevigatum subsp. brevihirsutulum,Zahn,Ned. Kruidk. Arch. 1926: 177. 1927 ,Hieracium,,,
+wfo-1200128672,urn:lsid:ipni.org:names:77404758-1,Hieracium gramineticola subsp. raulaense,Norrl.,Acta Soc. Fauna Fl. Fenn. 36(4): 8. 1912 ,Hieracium,,,
+wfo-1200128673,urn:lsid:ipni.org:names:77404765-1,Hieracium laevigatum subsp. pseudofriesii,Zahn,Exsicc. (Hierac. Behr) 1936: n.° 650. ,Hieracium,,,
+wfo-1200128674,urn:lsid:ipni.org:names:77404766-1,Hieracium dubium subsp. schweidnitzense,Nägeli & Peter,Hierac. Mitt.-Eur. 1: 711. 1885 ,Hieracium,,,
+wfo-1200128675,urn:lsid:ipni.org:names:77404767-1,Hieracium murorum subsp. integratiforme,Höppner & Touton,Jahrb. Nassauischen Vereins Naturk. 80(2): 154. 1929 ,Hieracium,,,
+wfo-1200128676,urn:lsid:ipni.org:names:77404769-1,Hieracium dovrense subsp. cartilagineum,Fr.,Uppsala Univ. Årsskr. 1862: 114. ,Hieracium,,,
+wfo-1200128677,urn:lsid:ipni.org:names:77404771-1,Hieracium glaciellum subsp. stenops,Nägeli & Peter,Hierac. Mitt.-Eur. 1: 276. 1885 ,Hieracium,,,
+wfo-1200128678,urn:lsid:ipni.org:names:77404781-1,Hieracium murorum subsp. divisum,(Jord.) Bonnier,Fl. Ill. France 7: 23. 1924 ,Hieracium,,Asteraceae Hieracium divisum Jord.,(Jord.)
+wfo-1200128679,urn:lsid:ipni.org:names:77404793-1,Hieracium laevigatum subsp. basifrondosum,Zahn,"Pflanzenr. IV, 280(Heft 79): 889. 1922 ",Hieracium,,,
+wfo-1200128680,urn:lsid:ipni.org:names:77404799-1,Hieracium laevigatum subsp. rhenoprovinciae,Zahn,"Pflanzenr. IV, 280(Heft 79): 871. 1922 ",Hieracium,,,
+wfo-1200128681,urn:lsid:ipni.org:names:77404802-1,Hieracium magyaricum subsp. tephrops,Nägeli & Peter,Hierac. Mitt.-Eur. 1: 574. 1885 ,Hieracium,,,
+wfo-1200128682,urn:lsid:ipni.org:names:77404809-1,Hieracium lachenalii subsp. pseudostipatiforme,K.Harz & Zahn,Syn. Mitteleur. Fl. 12(2): 577. 1934 ,Hieracium,,,
+wfo-1200128683,urn:lsid:ipni.org:names:77404810-1,Hieracium montanum subsp. submucidum,(Dahlst.) Zahn,"Pflanzenr. IV, 280(Heft 82): 1482. 1923 ",Hieracium,,Asteraceae Hieracium submucidum Dahlst.,(Dahlst.)
+wfo-1200128684,urn:lsid:ipni.org:names:77404817-1,Hieracium divisum subsp. fictum,(Boreau) Sudre,Hierac. Centr. France 65. 1902 ,Hieracium,,Asteraceae Hieracium fictum Boreau,(Boreau)
+wfo-1200128685,urn:lsid:ipni.org:names:77404818-1,Hieracium montanum subsp. depauperatum,Nägeli & Peter,"Hierac. Mitt.-Eur. 1: 686. 1885 , nom. illeg. homonym. post.",Hieracium,,,
+wfo-1200128686,urn:lsid:ipni.org:names:77404825-1,Hieracium laevigatum subsp. cuspidatum,(Boreau) P.Fourn.,Fl. Compl. Plaine Franç. 315. 1928 ,Hieracium,,Asteraceae Hieracium cuspidatum Boreau,(Boreau)
+wfo-1200128687,urn:lsid:ipni.org:names:77404840-1,Hieracium leptophyton subsp. leipanum,Zahn,"Pflanzenr. IV, 280(Heft 82): 1462. 1929 ",Hieracium,,,
+wfo-1200128688,urn:lsid:ipni.org:names:77404842-1,Hieracium florentinum subsp. hirsuticeps,Nägeli & Peter,Hierac. Mitt.-Eur. 1: 542. 1885 ,Hieracium,,,
+wfo-1200128689,urn:lsid:ipni.org:names:77404849-1,Hieracium fallacinum subsp. vulsum,Zahn,"Pflanzenr. IV, 280(Heft 82): 1497. 1923 ",Hieracium,,,
+wfo-1200128690,urn:lsid:ipni.org:names:77404854-1,Hieracium hoppeanum subsp. macrohoppeanum,Beger & Zahn,Ill. Fl. Mitt.-Eur. 6: 1195. 1929 ,Hieracium,,,
+wfo-1200128691,urn:lsid:ipni.org:names:77404866-1,Hieracium diaphanoides subsp. subpinnatifidum,Bornm. & Zahn,Magyar Bot. Lapok 15: 338. 1927 ,Hieracium,,,
+wfo-1200128692,urn:lsid:ipni.org:names:77404867-1,Hieracium murorum subsp. atratum,(Fr.) Bonnier,Fl. Ill. France 7: 23. 1924 ,Hieracium,,Asteraceae Hieracium atratum Fr.,(Fr.)
+wfo-1200128693,urn:lsid:ipni.org:names:77404871-1,Hieracium maculatum subsp. subdivisum,A.Schlick. & Touton,Jahrb. Nassauischen Vereins Naturk. 80(2): 157. 1929 ,Hieracium,,,
+wfo-1200128694,urn:lsid:ipni.org:names:77404883-1,Hieracium fuliginosum subsp. subaquilonium,Norrl.,"Suom. Kasvio ed. 5: 679, 746. 1906 ",Hieracium,,,
+wfo-1200128695,urn:lsid:ipni.org:names:77404888-1,Hieracium lachenalii subsp. palatinense,(Zahn) Zahn,Ill. Fl. Mitt.-Eur. 6: 1282. 1929 ,Hieracium,,,(Zahn)
+wfo-1200128696,urn:lsid:ipni.org:names:77404889-1,Hieracium montanum subsp. posticefloccosum,Nägeli & Peter,Hierac. Mitt.-Eur. 1: 684. 1885 ,Hieracium,,,
+wfo-1200128697,urn:lsid:ipni.org:names:77404890-1,Hieracium fragile subsp. prasinifolium,(Boreau) Rouy,Fl. France 9: 336. 1905 ,Hieracium,,Asteraceae Hieracium prasinifolium Boreau,(Boreau)
+wfo-1200128698,urn:lsid:ipni.org:names:77404893-1,Hieracium heterospermum subsp. provinciale,(Jord.) Sudre,Hierac. Centr. France 40. 1902 ,Hieracium,,Asteraceae Hieracium provinciale Jord.,(Jord.)
+wfo-1200128699,urn:lsid:ipni.org:names:77404895-1,Hieracium lachenalii subsp. erythropodoides,Zahn,Notizbl. Bot. Gart. Berlin-Dahlem 9: 418. 1925 ,Hieracium,,,
+wfo-1200128700,urn:lsid:ipni.org:names:77404900-1,Hieracium lachenalii subsp. clevense,(Höppner & Touton) Zahn,Syn. Mitteleur. Fl. 12(2): 566. 1934 ,Hieracium,,,(Höppner & Touton)
+wfo-1200128701,urn:lsid:ipni.org:names:77404902-1,Hieracium murorum subsp. atropaniculatisimile,Vetter & Zahn,Syn. Mitteleur. Fl. 12(2): 401. 1931 ,Hieracium,,,
+wfo-1200128702,urn:lsid:ipni.org:names:77404903-1,Hieracium macrolepideum subsp. leucoloma,(Brenner) H.Lindb.,Enum. Pl. Fennoscandia 59. 1901 ,Hieracium,,Asteraceae Hieracium leucoloma Brenner,(Brenner)
+wfo-1200128703,urn:lsid:ipni.org:names:77404908-1,Hieracium laggeri subsp. orthorhizon,Nägeli & Peter,Hierac. Mitt.-Eur. 1: 451. 1885 ,Hieracium,,,
+wfo-1200128704,urn:lsid:ipni.org:names:77404912-1,Hieracium euchaetium subsp. feichtingeri,Zahn,"Pflanzenr. IV, 280(Heft 82): 1526. 1923 ",Hieracium,,,
+wfo-1200128705,urn:lsid:ipni.org:names:77404914-1,Hieracium maculatum subsp. brandtii,Zahn,Syn. Mitteleur. Fl. 12(2): 518. 1934 ,Hieracium,,,
+wfo-1200128706,urn:lsid:ipni.org:names:77404918-1,Hieracium laevigatum subsp. lychenicum,Zahn,Notizbl. Bot. Gart. Berlin-Dahlem 9: 424. 1925 ,Hieracium,,,
+wfo-1200128707,urn:lsid:ipni.org:names:77404922-1,Hieracium laevigatum subsp. neolygodes,Zahn,"Pflanzenr. IV, 280(Heft 82): 1361. 1923 , nom. illeg. superfl.",Hieracium,,,
+wfo-1200128708,urn:lsid:ipni.org:names:77404929-1,Hieracium rigidum subsp. viridicollum,Norrl.,Suom. Kasvio ed. 5: 733. 1906 ,Hieracium,,,
+wfo-1200128709,urn:lsid:ipni.org:names:77404931-1,Hieracium nigriceps subsp. confinium,Nägeli & Peter,Hierac. Mitt.-Eur. 1: 704. 1885 ,Hieracium,,,
+wfo-1200128710,urn:lsid:ipni.org:names:77404938-1,Hieracium murorum subsp. petioliferum,Zahn,Syn. Mitteleur. Fl. 12(2): 416. 1931 ,Hieracium,,,
+wfo-1200128711,urn:lsid:ipni.org:names:77404939-1,Hieracium substoloniferum subsp. erectum,Nägeli & Peter,Hierac. Mitt.-Eur. 1: 318. 1885 ,Hieracium,,,
+wfo-1200128712,urn:lsid:ipni.org:names:77404944-1,Hieracium subcaesium subsp. livescens,(Norrl.) H.Lindb.,Enum. Pl. Fennoscandia 67. 1901 ,Hieracium,,Asteraceae Hieracium livescens Norrl.,(Norrl.)
+wfo-1200128713,urn:lsid:ipni.org:names:77404961-1,Hieracium praealtum subsp. florentinum,(All.) Rouy,"Fl. France 9: 252. 1905 , nom. illeg. homonym. post.",Hieracium,,Asteraceae Hieracium florentinum All.,(All.)
+wfo-1200128714,urn:lsid:ipni.org:names:77404962-1,Hieracium murorum subsp. submunduliceps,Notø,Repert. Spec. Nov. Regni Veg. 39: 372. 1936 ,Hieracium,,,
+wfo-1200128715,urn:lsid:ipni.org:names:77404972-1,Hieracium rupestre subsp. pictum,(Pers.) Bonnier,Fl. Ill. France 7: 11. 1924 ,Hieracium,,Asteraceae Hieracium pictum Pers.,(Pers.)
+wfo-1200128716,urn:lsid:ipni.org:names:77404977-1,Hieracium ramosissimum subsp. viscosum,(Arv.-Touv.) Rouy,Fl. France 9: 426. 1905 ,Hieracium,,Asteraceae Hieracium viscosum Arv.-Touv.,(Arv.-Touv.)
+wfo-1200128717,urn:lsid:ipni.org:names:77404978-1,Hieracium subcaesium subsp. holophyllum,Brenner ex H.Lindb.,Enum. Pl. Fennoscandia 67. 1901 ,Hieracium,,,
+wfo-1200128718,urn:lsid:ipni.org:names:77404980-1,Hieracium paragogum subsp. biforme,Rehmann,Verh. K. K. Zool.-Bot. Ges. Wien 47: 299. 1897 ,Hieracium,,,
+wfo-1200128719,urn:lsid:ipni.org:names:77404984-1,Hieracium piloselloides subsp. assimilis,(Nägeli & Peter) Zahn,Ill. Fl. Mitt.-Eur. 6: 1231. 1929 ,Hieracium,,Asteraceae Hieracium florentinum All. subsp. assimile Nägeli & Peter,(Nägeli & Peter)
+wfo-1200128720,urn:lsid:ipni.org:names:77404993-1,Hieracium schultesii subsp. scaphusiense,W.Koch & Zahn,Mitt. Naturf. Ges. Schaffhausen 5: 67. 1926 ,Hieracium,,,
+wfo-1200128721,urn:lsid:ipni.org:names:77404996-1,Hieracium spurium subsp. cymelliflorum,Zahn,"Pflanzenr. IV, 280(Heft 82): 1327. 1923 ",Hieracium,,,
+wfo-1200128722,urn:lsid:ipni.org:names:77405007-1,Hieracium murorum subsp. subgentiliforme,K.Harz & Zahn,Syn. Mitteleur. Fl. 12(2): 353. 1931 ,Hieracium,,,
+wfo-1200128723,urn:lsid:ipni.org:names:77405011-1,Hieracium rigidum subsp. dolabratum,Norrl.,Acta Soc. Fauna Fl. Fenn. 3(4): 115. 1888 ,Hieracium,,,
+wfo-1200128724,urn:lsid:ipni.org:names:77405017-1,Hieracium saxifragum subsp. pseudodeductum,A.Schlick. & Touton,Jahrb. Nassauischen Vereins Naturk. 80(2): 163. 1929 ,Hieracium,,,
+wfo-1200128725,urn:lsid:ipni.org:names:77405025-1,Hieracium scabiosum subsp. virgultorum,(Jord.) Sudre,Hierac. Centr. France 20. 1902 ,Hieracium,,Asteraceae Hieracium virgultorum Jord.,(Jord.)
+wfo-1200128726,urn:lsid:ipni.org:names:77405035-1,Hieracium obornyanum subsp. drumense,Korb & Zahn,Ill. Fl. Mitt.-Eur. 6: 1241. 1929 ,Hieracium,,,
+wfo-1200128727,urn:lsid:ipni.org:names:77405037-1,Hieracium murorum subsp. subbasalticiforme,Zahn,Magyar Bot. Lapok 25: 333. 1927 ,Hieracium,,,
+wfo-1200128728,urn:lsid:ipni.org:names:77405044-1,Hieracium racemosum subsp. symphytaceum,(Arv.-Touv.) Rouy,Fl. France 9: 411. 1905 ,Hieracium,,Asteraceae Hieracium symphytaceum Arv.-Touv.,(Arv.-Touv.)
+wfo-1200128729,urn:lsid:ipni.org:names:77405046-1,Hieracium plumbeum subsp. macrolepis,Lindb.,Svensk Fl. 284. 1877 ,Hieracium,,,
+wfo-1200128730,urn:lsid:ipni.org:names:77405066-1,Hieracium nigrescens subsp. trichoglossoides,Notø,Repert. Spec. Nov. Regni Veg. 39: 373. 1936 ,Hieracium,,,
+wfo-1200128731,urn:lsid:ipni.org:names:77405067-1,Hieracium schraderi subsp. dentatum,(Hoppe) Gaudin,Fl. Helv. 5: 69. 1829 ,Hieracium,,Asteraceae Hieracium dentatum Hoppe,(Hoppe)
+wfo-1200128732,urn:lsid:ipni.org:names:77405068-1,Hieracium scorzonerifolium subsp. glabratum,(Hoppe ex Willd.) Arcang.,Comp. Fl. Ital. 439. 1882 ,Hieracium,,Asteraceae Hieracium glabratum Hoppe ex Willd.,(Hoppe ex Willd.)
+wfo-1200128733,urn:lsid:ipni.org:names:77405075-1,Hieracium rothianum subsp. carnuntii,J.Vetter,"Pflanzenr. IV, 280(Heft 82): 1380. 1923 ",Hieracium,,,
+wfo-1200128734,urn:lsid:ipni.org:names:77405082-1,Hieracium pilosella subsp. velutiniforme,Nägeli & Peter,Hierac. Mitt.-Eur. 1: 171. 1885 ,Hieracium,,,
+wfo-1200128735,urn:lsid:ipni.org:names:77405087-1,Hieracium piloselloides subsp. excedens,(Nägeli & Peter) Unknown,Ill. Fl. Mitt.-Eur. 6: 1230. 1929 ,Hieracium,,,(Nägeli & Peter)
+wfo-1200128736,urn:lsid:ipni.org:names:77405097-1,Hieracium murorum subsp. podophyllum,Dahlst. ex Notø,Tromsø Mus. Aarsh. 31-32: 49. 1910 ,Hieracium,,,
+wfo-1200128737,urn:lsid:ipni.org:names:77405106-1,Hieracium pallidiflorum subsp. huteri,(Hausm. ex Bamb.) Zahn,"Syn. Deut. Schweiz. Fl., ed. 3. 1899. 1901 ",Hieracium,,Asteraceae Hieracium huteri Hausm. ex Bamb.,(Hausm. ex Bamb.)
+wfo-1200128738,urn:lsid:ipni.org:names:77405117-1,Hieracium saxifragum subsp. subonosmoides,(Brenner) Norrl.,Suom. Kasvio ed. 5: 684. 1906 ,Hieracium,,Asteraceae Hieracium subonosmoides Brenner,(Brenner)
+wfo-1200128739,urn:lsid:ipni.org:names:77405123-1,Hieracium setigerum subsp. arenarium,Tauscher ex Nägeli & Peter,Hierac. Mitt.-Eur. 1: 498. 1885 ,Hieracium,,,
+wfo-1200128740,urn:lsid:ipni.org:names:77405128-1,Hieracium murorum subsp. stenolepidiforme,Zahn,Naturwiss. Z. Lotos 74: 39. 1926 ,Hieracium,,,
+wfo-1200128741,urn:lsid:ipni.org:names:77405134-1,Hieracium piloselloides subsp. litoralis,(Nägeli & Peter) Zahn,Syn. Mitteleur. Fl. 12(1): 315. 1929 ,Hieracium,,Asteraceae Hieracium florentinum All. subsp. litorale Nägeli & Peter,(Nägeli & Peter)
+wfo-1200128742,urn:lsid:ipni.org:names:77405136-1,Hieracium saxifragum subsp. arenariiforme,Touton,Jahrb. Nassauischen Vereins Naturk. 76(2 Abh.): 40. 1924 ,Hieracium,,,
+wfo-1200128743,urn:lsid:ipni.org:names:77405142-1,Hieracium pyrenaicum subsp. nobile,(Gren. & Godr.) Nyman,Consp. Fl. Eur. 442. 1879 ,Hieracium,,Asteraceae Hieracium nobile Gren. & Godr.,(Gren. & Godr.)
+wfo-1200128744,urn:lsid:ipni.org:names:77405150-1,Hieracium murorum subsp. semilacerum,Zahn,Syn. Mitteleur. Fl. 12(2): 457. 1931 ,Hieracium,,,
+wfo-1200128745,urn:lsid:ipni.org:names:77405153-1,Hieracium murorum subsp. tofanense,Pamp. & Zahn,Syn. Mitteleur. Fl. 12(2): 473. 1931 ,Hieracium,,,
+wfo-1200128746,urn:lsid:ipni.org:names:77405157-1,Hieracium subgermaniciforme subsp. pseudoradians,Degen & Zahn,"Pflanzenr. IV, 280(Heft 82): 1510. 1923 ",Hieracium,,,
+wfo-1200128747,urn:lsid:ipni.org:names:77405169-1,Hieracium saxifragum subsp. subwirtgenianum,A.Schlick. & Touton,Jahrb. Nassauischen Vereins Naturk. 80(2): 164. 1929 ,Hieracium,,,
+wfo-1200128748,urn:lsid:ipni.org:names:77405177-1,Hieracium piloselloides subsp. salisburgense,(Nägeli & Peter) Zahn,Ill. Fl. Mitt.-Eur. 6: 1230. 1929 ,Hieracium,,,(Nägeli & Peter)
+wfo-1200128749,urn:lsid:ipni.org:names:77405182-1,Hieracium rupicola subsp. vestitum,(Gren. & Godr.) Nyman,Consp. Fl. Eur. 446. 1879 ,Hieracium,,Asteraceae Hieracium vestitum Gren. & Godr.,(Gren. & Godr.)
+wfo-1200128750,urn:lsid:ipni.org:names:77405187-1,Hieracium rigidum subsp. epacroides,(Brenner) H.Lindb.,Enum. Pl. Fennoscandia 70. 1901 ,Hieracium,,Asteraceae Hieracium epacroides Brenner,(Brenner)
+wfo-1200128751,urn:lsid:ipni.org:names:77405197-1,Hieracium saxifragum subsp. pseudolapponicum,Fr. ex Almq.,Elementarfl. Vesterbott. Lappi. 193. 1878 ,Hieracium,,,
+wfo-1200128752,urn:lsid:ipni.org:names:77405202-1,Hieracium subcaesium subsp. acidotum,(Dahlst.) H.Lindb.,"Enum. Pl. Fennoscandia 67. 1901 , nom. superfl.",Hieracium,,Asteraceae Hieracium acidotum Dahlst.,(Dahlst.)
+wfo-1200128753,urn:lsid:ipni.org:names:77405205-1,Hieracium rectum subsp. pseudoeriophorum,(Loret & Timb.-Lagr. ex Peter) Zahn,"Pflanzenr. IV, 280(Heft 79): 1000. 1922 ",Hieracium,,Asteraceae Hieracium pseudoeriophorum Loret & Timb.-Lagr. ex Peter,(Loret & Timb.-Lagr. ex Peter)
+wfo-1200128754,urn:lsid:ipni.org:names:77405238-1,Hieracium nigrescens subsp. sphaerocalathium,Hand.-Mazz. & Zahn,Icon. Fl. Germ. Helv. 19(2): 174. 1908 ,Hieracium,,,
+wfo-1200128755,urn:lsid:ipni.org:names:77405241-1,Hieracium murorum subsp. stenolomoides,(Johanss. & Sam.) O.Behr,Exsicc. (Hierac. Behr) 1936: n.° 499. ,Hieracium,,Asteraceae Hieracium stenolomoides Johanss. & Sam.,(Johanss. & Sam.)
+wfo-1200128756,urn:lsid:ipni.org:names:77405251-1,Hieracium rubellum subsp. adenocymosum,Nyár. & Zahn,Magyar Bot. Lapok 10: 131. 1911 ,Hieracium,,,
+wfo-1200128757,urn:lsid:ipni.org:names:77405258-1,Hieracium rigidum subsp. subumbellatum,Norrl.,"Herb. Mus. Fenn., ed. 2, Pl. Vasc. 1: 146, 108. 1889 ",Hieracium,,,
+wfo-1200128758,urn:lsid:ipni.org:names:77405262-1,Hieracium × pseudobupleuroides subsp. trichobasis,Nägeli & Peter,Hierac. Mitt.-Eur. 2: 78. 1886 ,Hieracium,,,
+wfo-1200128759,urn:lsid:ipni.org:names:77405263-1,Hieracium nigrescens subsp. parciglandulum,Zahn,Ann. Hist.-Nat. Mus. Natl. Hung. 8: 75. 1910 ,Hieracium,,,
+wfo-1200128760,urn:lsid:ipni.org:names:77405266-1,Hieracium porrifolium subsp. inulifolium,Prantl,Ber. Bot. Vereines Landshut 5: 13. 1874 ,Hieracium,,,
+wfo-1200128761,urn:lsid:ipni.org:names:77405270-1,Hieracium murorum subsp. pseudomorulum,K.Harz & Zahn,Syn. Mitteleur. Fl. 12(2): 412. 1931 ,Hieracium,,,
+wfo-1200128762,urn:lsid:ipni.org:names:77405275-1,Hieracium onosmoides subsp. furcellatum,Fr.,"Nova Acta Regiae Soc. Sci. Upsal. ser. 2, 14: 102. 1848 ",Hieracium,,,
+wfo-1200128763,urn:lsid:ipni.org:names:77405276-1,Hieracium murorum subsp. pseudonemorense,Zahn,"Bull. Soc. Bot. Genève sér. 2, 16: 160. 1925 ",Hieracium,,,
+wfo-1200142259,urn:lsid:ipni.org:names:77405284-1,Hieracium praecox subsp. pinicola,(Sudre) Zahn,Hierac. Alp. Mar. 144. 1916 ,Hieracium,,,(Sudre)
+wfo-1200128764,urn:lsid:ipni.org:names:77405310-1,Hieracium sabaudum subsp. tridentatum,(Fr.) Bonnier,Fl. Ill. France 7: 16. 1924 ,Hieracium,,,(Fr.)
+wfo-1200128765,urn:lsid:ipni.org:names:77405312-1,Hieracium spurium subsp. pseudocymiferum,Zahn,"Pflanzenr. IV, 280(Heft 82): 1327. 1923 ",Hieracium,,,
+wfo-1200128766,urn:lsid:ipni.org:names:77405316-1,Hieracium × spathophyllum subsp. exorrhabdum,Nägeli & Peter,Hierac. Mitt.-Eur. 1: 389. 1885 ,Hieracium,,,
+wfo-1200128767,urn:lsid:ipni.org:names:77405328-1,Hieracium saxifragum subsp. dracontipetron,A.Schlick. & Touton,Jahrb. Nassauischen Vereins Naturk. 80(2): 160. 1929 ,Hieracium,,,
+wfo-1200128768,urn:lsid:ipni.org:names:77405331-1,Hieracium pratense subsp. pseudosudetorum,Zahn,Naturwiss. Z. Lotos 74: 36. 1926 ,Hieracium,,,
+wfo-1200128769,urn:lsid:ipni.org:names:77405335-1,Hieracium rupestre subsp. chloropsis,(Gren. & Godr.) Arcang.,Comp. Fl. Ital. 441. 1882 ,Hieracium,,Asteraceae Hieracium chloropsis Gren. & Godr.,(Gren. & Godr.)
+wfo-1200128770,urn:lsid:ipni.org:names:77405345-1,Hieracium subcanescens subsp. pseudoisaricum,Murr,Allg. Bot. Z. Syst. 5: 61. 1899 ,Hieracium,,,
+wfo-1200128771,urn:lsid:ipni.org:names:77405350-1,Hieracium sparsiflorum subsp. sparsiceps,Zahn,Reliq. Forman. 362. 1909 ,Hieracium,,,
+wfo-1200128772,urn:lsid:ipni.org:names:77405352-1,Hieracium saxifragum subsp. wirtgenianum,(Zahn) Zahn,Syn. Mitteleur. Fl. 12(2): 326. 1931 ,Hieracium,,,(Zahn)
+wfo-1200128773,urn:lsid:ipni.org:names:77405354-1,Hieracium subcaesium subsp. angulatum,(Brenner) H.Lindb.,Enum. Pl. Fennoscandia 67. 1901 ,Hieracium,,Asteraceae Hieracium angulatum Brenner,(Brenner)
+wfo-1200128774,urn:lsid:ipni.org:names:77405358-1,Hieracium paragogum subsp. oblongifolium,Nägeli & Peter,Hierac. Mitt.-Eur. 1: 654. 1885 ,Hieracium,,,
+wfo-1200128775,urn:lsid:ipni.org:names:77405375-1,Hieracium saxetanum subsp. glaucopsis,(Gren. & Godr.) Nyman,Consp. Fl. Eur. 450. 1879 ,Hieracium,,Asteraceae Hieracium glaucopsis Gren. & Godr.,(Gren. & Godr.)
+wfo-1200128776,urn:lsid:ipni.org:names:77405385-1,Hieracium neocerinthe subsp. rhomboidale,(Lapeyr.) Nyman,"Consp. Fl. Eur. 448. 1879 , nom. illeg. homonym. post.",Hieracium,,Asteraceae Hieracium rhomboidale Lapeyr.,(Lapeyr.)
+wfo-1200128777,urn:lsid:ipni.org:names:77405386-1,Hieracium olivaceum subsp. bicolor,(Scheele) Nyman,Consp. Fl. Eur. 449. 1879 ,Hieracium,,Asteraceae Hieracium bicolor Scheele,(Scheele)
+wfo-1200128778,urn:lsid:ipni.org:names:77405390-1,Hieracium piliferum subsp. armerioides,(Arv.-Touv.) Rouy,Fl. France 9: 270. 1905 ,Hieracium,,Asteraceae Hieracium armerioides Arv.-Touv.,(Arv.-Touv.)
+wfo-1200128779,urn:lsid:ipni.org:names:77405401-1,Hieracium prenanthoides subsp. cydoniifolium,(Vill.) Gaudin,Fl. Helv. 5: 114. 1829 ,Hieracium,,Asteraceae Hieracium cydoniifolium Vill.,(Vill.)
+wfo-1200128780,urn:lsid:ipni.org:names:77405421-1,Hieracium obornyanum subsp. superpratense,Korb & Zahn,Ill. Fl. Mitt.-Eur. 6: 1241. 1929 ,Hieracium,,,
+wfo-1200128781,urn:lsid:ipni.org:names:77405427-1,Hieracium periphanoides subsp. subniveum,Zahn,"Pflanzenr. IV, 280(Heft 82): 1192. 1923 ",Hieracium,,,
+wfo-1200128782,urn:lsid:ipni.org:names:77405448-1,Hieracium paragogum subsp. poecilum,Nägeli & Peter,Hierac. Mitt.-Eur. 1: 654. 1885 ,Hieracium,,,
+wfo-1200128783,urn:lsid:ipni.org:names:77405449-1,Hieracium pannonicum subsp. eumorphum,Nägeli & Peter,Hierac. Mitt.-Eur. 1: 754. 1885 ,Hieracium,,,
+wfo-1200128784,urn:lsid:ipni.org:names:77405454-1,Hieracium × prussicum subsp. eisbergense,Zahn,"Pflanzenr. IV, 280(Heft 82): 1277. 1923 ",Hieracium,,,
+wfo-1200128785,urn:lsid:ipni.org:names:77405459-1,Hieracium nigrescens subsp. subzinkenense,Zahn,Icon. Fl. Germ. Helv. 19(2): 171. 1908 ,Hieracium,,,
+wfo-1200128786,urn:lsid:ipni.org:names:77405466-1,Hieracium schultesii subsp. kiralymontis,Zahn,"Pflanzenr. IV, 280(Heft 82): 1215. 1923 ",Hieracium,,,
+wfo-1200128787,urn:lsid:ipni.org:names:77405467-1,Hieracium prenanthoides subsp. spennerianum,Zahn,Exsicc. (Hier. Eur.) 1: n.° 71. 1906 ,Hieracium,,,
+wfo-1200128788,urn:lsid:ipni.org:names:77405480-1,Hieracium saxifragum subsp. oreinum,Dahlst. ex Brenner,Meddeland. Soc. Fauna Fl. Fenn. 18: 89. 1892 ,Hieracium,,,
+wfo-1200128789,urn:lsid:ipni.org:names:77405482-1,Hieracium romieuxianum subsp. exotericotropum,Müll.Dornst. & Zahn,Mitt. Vereins Naturwiss. Math. Ulm. 20: 19. 1931 ,Hieracium,,,
+wfo-1200128790,urn:lsid:ipni.org:names:77405487-1,Hieracium pratense subsp. amaurodermum,Zahn,Ann. Hist.-Nat. Mus. Natl. Hung. 8: 42. 1910 ,Hieracium,,,
+wfo-1200128791,urn:lsid:ipni.org:names:77405498-1,Hieracium murorum subsp. scabripediforme,Callier & Zahn,Repert. Spec. Nov. Regni Veg. 24: 19. 1927 ,Hieracium,,,
+wfo-1200128792,urn:lsid:ipni.org:names:77405503-1,Hieracium murorum subsp. semistipatiforme,K.Harz & Zahn,Syn. Mitteleur. Fl. 12(2): 451. 1931 ,Hieracium,,,
+wfo-1200128793,urn:lsid:ipni.org:names:77405504-1,Hieracium murorum subsp. pseudopinicoliforme,(Touton) Zahn,"Mitth. Thüring. Bot. Vereins n.f., 39: 11. 1930 ",Hieracium,,,(Touton)
+wfo-1200128794,urn:lsid:ipni.org:names:77405511-1,Hieracium schultesii subsp. pseudohandelii,Lengyel & Zahn,Magyar Bot. Lapok 25: 288. 1927 ,Hieracium,,,
+wfo-1200128795,urn:lsid:ipni.org:names:77405522-1,Hieracium murorum subsp. thayngenense,Kümmerle & Zahn,Mitt. Naturf. Ges. Schaffhausen 5: 78. 1925 ,Hieracium,,,
+wfo-1200128796,urn:lsid:ipni.org:names:77405538-1,Hieracium saxifragum subsp. onosmoidipes,A.Schlick. & Touton,Jahrb. Nassauischen Vereins Naturk. 80(2): 162. 1929 ,Hieracium,,,
+wfo-1200128797,urn:lsid:ipni.org:names:77405556-1,Hieracium × pseudobupleuroides subsp. tardiflorum,Nägeli & Peter,Hierac. Mitt.-Eur. 2: 75. 1886 ,Hieracium,,,
+wfo-1200128798,urn:lsid:ipni.org:names:77405559-1,Hieracium subcaesium subsp. subcaesitium,(Norrl.) H.Lindb.,Enum. Pl. Fennoscandia 67. 1901 ,Hieracium,,Asteraceae Hieracium subcaesitium Norrl.,(Norrl.)
+wfo-1200128799,urn:lsid:ipni.org:names:77405560-1,Hieracium prenanthoides subsp. iuranum,Gaudin,Fl. Helv. 5: 114. 1829 ,Hieracium,,,
+wfo-1200128800,urn:lsid:ipni.org:names:77405574-1,Hieracium obornyanum subsp. subtatrense,Rehmann,Verh. K. K. Zool.-Bot. Ges. Wien 47: 307. 1897 ,Hieracium,,,
+wfo-1200128801,urn:lsid:ipni.org:names:77405578-1,Hieracium × pyrrhanthes subsp. laevisquamum,Nägeli & Peter,Hierac. Mitt.-Eur. 1: 336. 1885 ,Hieracium,,,
+wfo-1200128802,urn:lsid:ipni.org:names:77405579-1,Hieracium norvegicum subsp. thymofestucetorum,S.Bräut. & V.Bräut.,"Ber. Arbeitsgem. Sächs. Bot. n.f., 8: 135. 1967 ",Hieracium,,,
+wfo-1200128803,urn:lsid:ipni.org:names:77405589-1,Hieracium nigrescens subsp. stellulatum,Zahn,Icon. Fl. Germ. Helv. 19(2): 181. 1908 ,Hieracium,,,
+wfo-1200128804,urn:lsid:ipni.org:names:77405590-1,Hieracium onosmoides subsp. pseudarenarium,Touton,Jahrb. Nassauischen Vereins Naturk. 76(2 Abh.): 34. 1924 ,Hieracium,,,
+wfo-1200128805,urn:lsid:ipni.org:names:77405591-1,Hieracium stoloniflorum subsp. oligocephalum,Schur ex Nägeli & Peter,Hierac. Mitt.-Eur. 1: 325. 1885 ,Hieracium,,,
+wfo-1200128806,urn:lsid:ipni.org:names:77405604-1,Hieracium pubescens subsp. eremnanthelum,Omang,"Skr. Vidensk.-Selsk. Christiana, Math.-Naturvidensk. Kl. 1924(2): 56. ",Hieracium,,,
+wfo-1200128807,urn:lsid:ipni.org:names:77405615-1,Hieracium murorum subsp. subserratifolium,Callier & Zahn,Repert. Spec. Nov. Regni Veg. 24: 18. 1927 ,Hieracium,,,
+wfo-1200128808,urn:lsid:ipni.org:names:77405618-1,Hieracium rupicola subsp. onosmoides,(Fr.) Bonnier,Fl. Ill. France 7: 21. 1924 ,Hieracium,,Asteraceae Hieracium onosmoides Fr.,(Fr.)
+wfo-1200128809,urn:lsid:ipni.org:names:77405620-1,Hieracium pilosella subsp. indivisum,Nägeli & Peter,Hierac. Mitt.-Eur. 1: 159. 1885 ,Hieracium,,,
+wfo-1200128810,urn:lsid:ipni.org:names:77405626-1,Hieracium piloselloides subsp. luchavicum,Missbach & Zahn,"Pflanzenr. IV, 280(Heft 82): 1300. 1923 ",Hieracium,,,
+wfo-1200128811,urn:lsid:ipni.org:names:77405633-1,Hieracium schraderi subsp. glabratum,(Hoppe ex Willd.) Gaudin,Fl. Helv. 5: 70. 1829 ,Hieracium,,Asteraceae Hieracium glabratum Hoppe ex Willd.,(Hoppe ex Willd.)
+wfo-1200128812,urn:lsid:ipni.org:names:77405642-1,Hieracium pratense subsp. redenicense,Zahn,Naturwiss. Z. Lotos 74: 36. 1926 ,Hieracium,,,
+wfo-1200128813,urn:lsid:ipni.org:names:77405646-1,Hieracium murorum subsp. saulgavicum,Müll.Dornst. & Zahn,Syn. Mitteleur. Fl. 12(2): 416. 1931 ,Hieracium,,,
+wfo-1200128814,urn:lsid:ipni.org:names:77405693-1,Hieracium rupestre subsp. farinulentum,(Jord.) Arcang.,Comp. Fl. Ital. 441. 1882 ,Hieracium,,Asteraceae Hieracium farinulentum Jord.,(Jord.)
+wfo-1200128815,urn:lsid:ipni.org:names:77405694-1,Hieracium prenanthoides subsp. elatum,Bonnier & Layens,Tabl. Syn. Pl. Vasc. France 193. 1894 ,Hieracium,,,
+wfo-1200128816,urn:lsid:ipni.org:names:77405696-1,Hieracium salayense subsp. brevifissum,Zahn,"Pflanzenr. IV, 280(Heft 82): 1229. 1923 ",Hieracium,,,
+wfo-1200128817,urn:lsid:ipni.org:names:77405697-1,Hieracium neocerinthe subsp. regale,(Arv.-Touv.) Bonnier,Fl. Ill. France 7: 20. 1924 ,Hieracium,,Asteraceae Hieracium regale Arv.-Touv.,(Arv.-Touv.)
+wfo-1200128818,urn:lsid:ipni.org:names:77405705-1,Hieracium murorum subsp. stelligerum,(Froel.) Bonnier,Fl. Ill. France 7: 23. 1924 ,Hieracium,,Asteraceae Hieracium stelligerum Froel.,(Froel.)
+wfo-1200128819,urn:lsid:ipni.org:names:77405720-1,Hieracium schultesii subsp. tricoronaemontis,Zahn,"Pflanzenr. IV, 280(Heft 82): 1212. 1923 ",Hieracium,,,
+wfo-1200128820,urn:lsid:ipni.org:names:77405729-1,Hieracium rigidum subsp. insuetum,(Boreau) Sudre,Hierac. Centr. France 21. 1902 ,Hieracium,,Asteraceae Hieracium insuetum Boreau,(Boreau)
+wfo-1200128821,urn:lsid:ipni.org:names:77405752-1,Hieracium pilosella subsp. megadalenum,Nägeli & Peter,Hierac. Mitt.-Eur. 1: 151. 1885 ,Hieracium,,,
+wfo-1200128822,urn:lsid:ipni.org:names:77405754-1,Hieracium pilosella subsp. euralpinum,Zahn,Syn. Mitteleur. Fl. 12(1): 48. 1922 ,Hieracium,,,
+wfo-1200128823,urn:lsid:ipni.org:names:77405756-1,Hieracium rigidum subsp. internatum,(Brenner) H.Lindb.,Enum. Pl. Fennoscandia 70. 1901 ,Hieracium,,Asteraceae Hieracium internatum Brenner,(Brenner)
+wfo-1200128824,urn:lsid:ipni.org:names:77405761-1,Hieracium nigriceps subsp. schwarzerianum,Nägeli & Peter,Hierac. Mitt.-Eur. 1: 703. 1885 ,Hieracium,,,
+wfo-1200128825,urn:lsid:ipni.org:names:77405769-1,Hieracium pseudotrichodes subsp. cymelloides,Zahn,"Pflanzenr. IV, 280(Heft 82): 1339. 1923 ",Hieracium,,,
+wfo-1200128826,urn:lsid:ipni.org:names:77405772-1,Hieracium sciadophorum subsp. atschavicum,Zahn,Naturwiss. Z. Lotos 74: 37. 1926 ,Hieracium,,,
+wfo-1200128827,urn:lsid:ipni.org:names:77405773-1,Hieracium × pseudobupleuroides subsp. achnophorum,Nägeli & Peter,Hierac. Mitt.-Eur. 2: 77. 1886 ,Hieracium,,,
+wfo-1200128828,urn:lsid:ipni.org:names:77405774-1,Hieracium pannonicum subsp. remotum,Nägeli & Peter,Hierac. Mitt.-Eur. 1: 756. 1885 ,Hieracium,,,
+wfo-1200128829,urn:lsid:ipni.org:names:77405780-1,Hieracium murorum subsp. rudolfi-callieri,Zahn,Repert. Spec. Nov. Regni Veg. 24: 18. 1927 ,Hieracium,,,
+wfo-1200128830,urn:lsid:ipni.org:names:77405789-1,Hieracium × prussicum subsp. scharlokianum,Nägeli & Peter,Hierac. Mitt.-Eur. 1: 377. 1885 ,Hieracium,,,
+wfo-1200128831,urn:lsid:ipni.org:names:77405795-1,Hieracium saxifragum subsp. saxigenum,(Brenner) Norrl.,Suom. Koulukasvio ed. 3: 543. 1895 ,Hieracium,,Asteraceae Hieracium saxigenum Brenner,(Brenner)
+wfo-1200128832,urn:lsid:ipni.org:names:77405801-1,Hieracium sabaudum subsp. rigidum,(Hartm.) Bonnier,Fl. Ill. France 7: 16. 1924 ,Hieracium,,Asteraceae Hieracium rigidum Hartm.,(Hartm.)
+wfo-1200128833,urn:lsid:ipni.org:names:77405822-1,Hieracium subcaesium subsp. flocciceps,(Norrl.) H.Lindb.,Enum. Pl. Fennoscandia 67. 1901 ,Hieracium,,Asteraceae Hieracium flocciceps Norrl.,(Norrl.)
+wfo-1200128834,urn:lsid:ipni.org:names:77405826-1,Hieracium nigrescens subsp. rhaeticiforme,Zahn,Icon. Fl. Germ. Helv. 19(2): 172. 1908 ,Hieracium,,,
+wfo-1200128835,urn:lsid:ipni.org:names:77405832-1,Hieracium pyrenaicum subsp. valdepilosum,(Vill.) Bonnier,"Fl. Ill. France 7: 10. 1924 , nom. illeg. homonym. post.",Hieracium,,Asteraceae Hieracium valdepilosum Vill.,(Vill.)
+wfo-1200128836,urn:lsid:ipni.org:names:77405837-1,Hieracium × spathophyllum subsp. diatentum,Nägeli & Peter,Hierac. Mitt.-Eur. 1: 393. 1885 ,Hieracium,,,
+wfo-1200142260,urn:lsid:ipni.org:names:77405850-1,Hieracium murorum subsp. sylvaticum,(L.) Arcang.,Comp. Fl. Ital. 443. 1882 ,Hieracium,,Asteraceae Hieracium murorum L. var. sylvaticum L.,(L.)
+wfo-1200128837,urn:lsid:ipni.org:names:77405870-1,Hieracium subcaesium subsp. lobulatum,(Brenner) H.Lindb.,Enum. Pl. Fennoscandia 67. 1901 ,Hieracium,,Asteraceae Hieracium lobulatum Brenner,(Brenner)
+wfo-1200128838,urn:lsid:ipni.org:names:77405871-1,Hieracium nigrescens subsp. coracinum,Zahn,"Ann. Hist.-Nat. Mus. Natl. Hung. 8: 74. 1910 , non Dahlst.",Hieracium,,,
+wfo-1200128839,urn:lsid:ipni.org:names:77405879-1,Hieracium nigrescens subsp. vitellistylum,Degen & Zahn,Magyar Bot. Lapok 1908: 121. ,Hieracium,,,
+wfo-1200128840,urn:lsid:ipni.org:names:77405882-1,Hieracium murorum subsp. radomense,Zahn,Spisok Rast. Gerb. Russk. Fl. Bot. Muz. Imp. Akad. Nauk 7: 37. 1911 ,Hieracium,,,
+wfo-1200128841,urn:lsid:ipni.org:names:77405885-1,Hieracium murorum subsp. perobscurans,Zahn,Hieracioth. Eur. 7: 9. 1912 ,Hieracium,,,
+wfo-1200128842,urn:lsid:ipni.org:names:77405890-1,Hieracium obornyanum subsp. stricticaule,Nägeli & Peter,Hierac. Mitt.-Eur. 1: 712. 1885 ,Hieracium,,,
+wfo-1200128843,urn:lsid:ipni.org:names:77405896-1,Hieracium × pseudobupleuroides subsp. oxeilema,Nägeli & Peter,Hierac. Mitt.-Eur. 2: 75. 1886 ,Hieracium,,,
+wfo-1200128844,urn:lsid:ipni.org:names:77405901-1,Hieracium prenanthoides subsp. multiflorum,Gaudin,"Fl. Helv. 5: 113. 1829 , not validly publ.",Hieracium,,,
+wfo-1200128845,urn:lsid:ipni.org:names:77405902-1,Hieracium rigidum subsp. scaberulum,Brenner ex H.Lindb.,Enum. Pl. Fennoscandia 71. 1901 ,Hieracium,,,
+wfo-1200128846,urn:lsid:ipni.org:names:77405906-1,Hieracium pannonicum subsp. asperrimum,Schur ex Nägeli & Peter,Hierac. Mitt.-Eur. 1: 752. 1885 ,Hieracium,,,
+wfo-1200128847,urn:lsid:ipni.org:names:77405922-1,Hieracium vulgatum subsp. stabile,(Norrl.) H.Lindb.,Enum. Pl. Fennoscandia 69. 1901 ,Hieracium,,Asteraceae Hieracium stabile Norrl.,(Norrl.)
+wfo-1200128848,urn:lsid:ipni.org:names:77405930-1,Hieracium vulgatum subsp. tenellum,H.Lindb.,Enum. Pl. Fennoscandia 70. 1901 ,Hieracium,,,
+wfo-1200128854,urn:lsid:ipni.org:names:77405960-1,Hieracium tauschii subsp. pseudotauschii,Zahn,Naturwiss. Z. Lotos 74: 38. 1926 ,Hieracium,,,
+wfo-1200128855,urn:lsid:ipni.org:names:77405961-1,Hieracium sulphureum subsp. denigratum,Nägeli & Peter,Hierac. Mitt.-Eur. 1: 650. 1885 ,Hieracium,,,
+wfo-1200128858,urn:lsid:ipni.org:names:77405971-1,Hieracium tridentatum subsp. glareosum,(J.Serres) Nyman,Consp. Fl. Eur. 441. 1879 ,Hieracium,,Asteraceae Hieracium glareosum J.Serres,(J.Serres)
+wfo-1200128860,urn:lsid:ipni.org:names:77405984-1,Hieracium villosum subsp. villosiceps,(Nägeli & Peter) Bonnier,Fl. Ill. France 7: 19. 1924 ,Hieracium,,Asteraceae Hieracium villosiceps Nägeli & Peter,(Nägeli & Peter)
+wfo-1200128861,urn:lsid:ipni.org:names:77405988-1,Hieracium vulgatum subsp. pseudopollichiiforme,Callier & Zahn,Repert. Spec. Nov. Regni Veg. 24: 21. 1927 ,Hieracium,,,
+wfo-1200128864,urn:lsid:ipni.org:names:77405997-1,Hieracium sylvaticum subsp. hamulosum,(Brenner) H.Lindb.,Enum. Pl. Fennoscandia 66. 1901 ,Hieracium,,Asteraceae Hieracium hamulosum Brenner,(Brenner)
 wfo-1200142261,urn:lsid:ipni.org:names:77406009-1,Leontodon hispidus subsp. pseudocrispus,(Bisch.) Gremli,"Excursionsfl. Schweiz, ed. 5. 256. 1885 ",Leontodon,,Asteraceae Leontodon hispidus L. var. pseudocrispus Bisch.,(Bisch.)
 wfo-1200128865,urn:lsid:ipni.org:names:77406022-1,Hypochaeris glabra subsp. balbisii,(Loisel.) Nyman,Consp. Fl. Eur. 470. 1879 ,Hypochaeris,,Asteraceae Hypochaeris balbisii Loisel.,(Loisel.)
+wfo-1200128867,urn:lsid:ipni.org:names:77406037-1,Hieracium vulgatum subsp. austrobavaricum,Vollm. & Zahn,Ber. Bayer. Bot. Ges. 9: 29. 1904 ,Hieracium,,,
+wfo-1200128869,urn:lsid:ipni.org:names:77406039-1,Hieracium umbelliferum subsp. comocymosum,Nägeli & Peter,Hierac. Mitt.-Eur. 1: 741. 1885 ,Hieracium,,,
+wfo-1200128870,urn:lsid:ipni.org:names:77406040-1,Hieracium vulgatum subsp. vivariiforme,Callier & Zahn,Repert. Spec. Nov. Regni Veg. 24: 22. 1927 ,Hieracium,,,
+wfo-1200128874,urn:lsid:ipni.org:names:77406072-1,Hieracium vulgatum subsp. smaragdinum,(Brenner) H.Lindb.,Enum. Pl. Fennoscandia 69. 1901 ,Hieracium,,Asteraceae Hieracium smaragdinum Brenner,(Brenner)
+wfo-1200128876,urn:lsid:ipni.org:names:77406074-1,Hieracium villosiceps subsp. pamphili,(Arv.-Touv.) Nägeli & Peter,Hierac. Mitt.-Eur. 2: 107. 1886 ,Hieracium,,Asteraceae Hieracium pamphili Arv.-Touv.,(Arv.-Touv.)
+wfo-1200128877,urn:lsid:ipni.org:names:77406078-1,Hieracium umbellatum subsp. hollandiae,Zahn,Ned. Kruidk. Arch. 35: 191. 1926 ,Hieracium,,,
+wfo-1200128878,urn:lsid:ipni.org:names:77406083-1,Hieracium tubulascens subsp. reclusum,Norrl.,Acta Soc. Fauna Fl. Fenn. 26(7): 63. 1904 ,Hieracium,,,
+wfo-1200128879,urn:lsid:ipni.org:names:77406100-1,Hieracium tauschii subsp. suebophilum,Zahn,"Pflanzenr. IV, 280(Heft 82): 1504. 1923 ",Hieracium,,,
+wfo-1200128884,urn:lsid:ipni.org:names:77406124-1,Hieracium vulgatum subsp. pseudocalcigenum,Oborny,Hierac. Mähr. 193. 1905 ,Hieracium,,,
+wfo-1200128886,urn:lsid:ipni.org:names:77406132-1,Hieracium vulgatum subsp. prionodontum,Zahn,"Bull. Soc. Bot. Genève sér. 2, 16: 164. 1925 ",Hieracium,,,
 wfo-1200128887,urn:lsid:ipni.org:names:77406134-1,Lapsana intermedia subsp. glandulosa,Freyn & Sint.,Oesterr. Bot. Z. 42: 266. 1892 ,Lapsana,,,
+wfo-1200128888,urn:lsid:ipni.org:names:77406136-1,Hieracium tridentatum subsp. firmum,(Jord.) Berher,Départ. Vosges 2: 153. 1887 ,Hieracium,,Asteraceae Hieracium firmum Jord.,(Jord.)
+wfo-1200128891,urn:lsid:ipni.org:names:77406147-1,Hieracium thapsifolium subsp. melandryfolium,(Arv.-Touv.) Nägeli & Peter,Hierac. Mitt.-Eur. 2: 326. 1889 ,Hieracium,,Asteraceae Hieracium melandryfolium Arv.-Touv.,(Arv.-Touv.)
+wfo-1200128892,urn:lsid:ipni.org:names:77406155-1,Hieracium vulgatum subsp. parvuliceps,(Brenner) H.Lindb.,Enum. Pl. Fennoscandia 69. 1901 ,Hieracium,,Asteraceae Hieracium parvuliceps Brenner,(Brenner)
+wfo-1200128893,urn:lsid:ipni.org:names:77406174-1,Hieracium vulgatum subsp. aspernatiforme,Zahn,Fl. Tirol 6(3): 827. 1912 ,Hieracium,,,
+wfo-1200128894,urn:lsid:ipni.org:names:77406175-1,Hieracium zizianum subsp. laeve,Nägeli & Peter,Hierac. Mitt.-Eur. 1: 719. 1885 ,Hieracium,,,
 wfo-1200142263,urn:lsid:ipni.org:names:77406181-1,Lactuca scariola subsp. sativa,(L.) Bonnier & Layens,"Tabl. Syn. Pl. Vasc. France 187. 1894 , nom. illeg. homonym. post.",Lactuca,,Asteraceae Lactuca sativa L.,(L.)
+wfo-1200128897,urn:lsid:ipni.org:names:77406187-1,Hieracium vulgatum subsp. incurrens,(Saelan ex Norrl.) H.Lindb.,Enum. Pl. Fennoscandia 68. 1901 ,Hieracium,,Asteraceae Hieracium incurrens Saelan ex Norrl.,(Saelan ex Norrl.)
+wfo-1200128899,urn:lsid:ipni.org:names:77406200-1,Hieracium wiesbaurianum subsp. exotericotropum,Müll.Dornst. & Zahn,Syn. Mitteleur. Fl. 12(2): 337. 1931 ,Hieracium,,,
+wfo-1200128900,urn:lsid:ipni.org:names:77406208-1,Hieracium vulgatum subsp. diaphanellum,(Brenner) H.Lindb.,Enum. Pl. Fennoscandia 68. 1901 ,Hieracium,,Asteraceae Hieracium diaphanellum Brenner,(Brenner)
+wfo-1200128904,urn:lsid:ipni.org:names:77406226-1,Hieracium vulgatum subsp. semiargillaceum,Schwimmer & Zahn,Sonderschr. Naturwiss. Kommiss. Vorarlb. Landesmus. 5: 34. 1928 ,Hieracium,,,
+wfo-1200128905,urn:lsid:ipni.org:names:77406233-1,Hieracium vulgatum subsp. subpuncticellicarpa,Touton,Jahrb. Nassauischen Vereins Naturk. 76(2 Abh.): 8. 1924 ,Hieracium,,,
+wfo-1200128907,urn:lsid:ipni.org:names:77406237-1,Hieracium tubulascens subsp. praestantius,Norrl.,Acta Soc. Fauna Fl. Fenn. 26(7): 63. 1904 ,Hieracium,,,
+wfo-1200128909,urn:lsid:ipni.org:names:77406243-1,Hieracium vulgatum subsp. elaeodes,(Brenner) H.Lindb.,Enum. Pl. Fennoscandia 68. 1901 ,Hieracium,,Asteraceae Hieracium elaeodes Brenner,(Brenner)
+wfo-1200128912,urn:lsid:ipni.org:names:77406266-1,Hieracium vulgatum subsp. lepiduloides,Zahn,Hieracioth. Eur. 9: n.° 882. 1914 ,Hieracium,,,
+wfo-1200128915,urn:lsid:ipni.org:names:77406287-1,Hieracium umbellatum subsp. halimifolium,(Froel.) Nyman,Consp. Fl. Eur. 439. 1879 ,Hieracium,,,(Froel.)
+wfo-1200128916,urn:lsid:ipni.org:names:77406291-1,Hieracium tauschii subsp. spaniopolium,Zahn,"Pflanzenr. IV, 280(Heft 82): 1504. 1923 ",Hieracium,,,
+wfo-1200128917,urn:lsid:ipni.org:names:77406299-1,Hieracium vulgatum subsp. exutum,(Norrl.) H.Lindb.,Enum. Pl. Fennoscandia 68. 1901 ,Hieracium,,Asteraceae Hieracium exutum Norrl.,(Norrl.)
+wfo-1200128920,urn:lsid:ipni.org:names:77406309-1,Hieracium tephroglaucum subsp. niesslii,Oborny,Verh. Naturf. Vereins Brünn 43: 210. 1905 ,Hieracium,,,
 wfo-1200142267,urn:lsid:ipni.org:names:77406326-1,Leontodon taraxacum subsp. palustris,(Benth.) Gaudin,Fl. Helv. 5: 62. 1829 ,Leontodon,,Asteraceae Leontodon taraxacum L. var. palustre Benth.,(Benth.)
+wfo-1200128922,urn:lsid:ipni.org:names:77406332-1,Hieracium vulgatum subsp. divisum,Tourlet,Fl. Indre-et-Loire 313. 1908 ,Hieracium,,,
+wfo-1200128924,urn:lsid:ipni.org:names:77406359-1,Hieracium vulgatum subsp. levigatifolium,Murr & Zahn,Oesterr. Bot. Z. 53: 426. 1903 ,Hieracium,,,
+wfo-1200128925,urn:lsid:ipni.org:names:77406363-1,Hieracium vulgatum subsp. interspersum,H.Lindb.,Enum. Pl. Fennoscandia 68. 1901 ,Hieracium,,,
+wfo-1200128926,urn:lsid:ipni.org:names:77406369-1,Hieracium villosum subsp. pamphili,(Arv.-Touv.) Bonnier,Fl. Ill. France 7: 20. 1924 ,Hieracium,,Asteraceae Hieracium pamphili Arv.-Touv.,(Arv.-Touv.)
+wfo-1200128928,urn:lsid:ipni.org:names:77406374-1,Hieracium wiesbaurianum subsp. schelklingenense,Müll.Dornst. & Zahn,Mitt. Vereins Naturwiss. Math. Ulm. 20: 17. 1931 ,Hieracium,,,
 wfo-1200128930,urn:lsid:ipni.org:names:77406395-1,Leontodon proteiformis subsp. hispidus,(L.) Arcang.,"Comp. Fl. Ital. 417. 1882 , nom. superfl.",Leontodon,,Asteraceae Leontodon hispidus L.,(L.)
 wfo-1200128932,urn:lsid:ipni.org:names:77406412-1,Hypochaeris maculata subsp. uniflora,(Vill.) Bonnier & Layens,Tabl. Syn. Pl. Vasc. France 184. 1894 ,Hypochaeris,,Asteraceae Hypochaeris uniflora Vill.,(Vill.)
+wfo-1200128933,urn:lsid:ipni.org:names:77406418-1,Hieracium tauschii subsp. austrosaxonicum,Missbach & Zahn,"Pflanzenr. IV, 280(Heft 82): 1506. 1923 ",Hieracium,,,
+wfo-1200128938,urn:lsid:ipni.org:names:77406456-1,Hieracium tubulascens subsp. aestivae,Gerstl. & Zahn,Syn. Mitteleur. Fl. 12(1): 257. 1929 ,Hieracium,,,
+wfo-1200128939,urn:lsid:ipni.org:names:77406457-1,Hieracium tauschii subsp. radiocauloides,Zahn,Syn. Mitteleur. Fl. 12(1): 453. 1930 ,Hieracium,,,
+wfo-1200128942,urn:lsid:ipni.org:names:77406477-1,Hieracium tauschii subsp. melananthelum,Zahn,Syn. Mitteleur. Fl. 12(1): 455. 1930 ,Hieracium,,,
+wfo-1200128943,urn:lsid:ipni.org:names:77406489-1,Hieracium vulgatum subsp. pseudochlorophylloides,Zahn,"Bull. Soc. Bot. Genève sér. 2, 16: 165. 1925 ",Hieracium,,,
+wfo-1200128944,urn:lsid:ipni.org:names:77406491-1,Hieracium vulgatum subsp. pseudorarium,(Norrl.) H.Lindb.,Enum. Pl. Fennoscandia 69. 1901 ,Hieracium,,Asteraceae Hieracium pseudorarium Norrl.,(Norrl.)
+wfo-1200128948,urn:lsid:ipni.org:names:77406531-1,Hieracium vulgatum subsp. inconstrictum,(Brenner) H.Lindb.,Enum. Pl. Fennoscandia 68. 1901 ,Hieracium,,Asteraceae Hieracium inconstrictum Brenner,(Brenner)
+wfo-1200128949,urn:lsid:ipni.org:names:77406544-1,Hieracium vulgatum subsp. corrosum,Murr & Zahn,Exsicc. (Hier. Eur.) 1913: n.° 745. ,Hieracium,,,
 wfo-1200128950,urn:lsid:ipni.org:names:77406556-1,Lactuca perennis subsp. tenerrima,(Pourr.) Bonnier & Layens,Tabl. Syn. Pl. Vasc. France 187. 1894 ,Lactuca,,Asteraceae Lactuca tenerrima Pourr.,(Pourr.)
+wfo-1200128952,urn:lsid:ipni.org:names:77406566-1,Hieracium tauschii subsp. actinophorum,Zahn,Naturwiss. Z. Lotos 74: 38. 1926 ,Hieracium,,,
+wfo-1200128953,urn:lsid:ipni.org:names:77406568-1,Hieracium vulgatum subsp. barbatulum,(Brenner) H.Lindb.,Enum. Pl. Fennoscandia 67. 1901 ,Hieracium,,Asteraceae Hieracium barbatulum Brenner,(Brenner)
+wfo-1200128954,urn:lsid:ipni.org:names:77406577-1,Hieracium tauschii subsp. brachysciadium,Zahn,"Pflanzenr. IV, 280(Heft 82): 1503. 1923 ",Hieracium,,,
+wfo-1200128955,urn:lsid:ipni.org:names:77406587-1,Hieracium vulgatum subsp. atricomum,(Brenner) H.Lindb.,Enum. Pl. Fennoscandia 67. 1901 ,Hieracium,,Asteraceae Hieracium atricomum Brenner,(Brenner)
+wfo-1200128957,urn:lsid:ipni.org:names:77406596-1,Hieracium vulgatum subsp. wainioi,(Norrl.) H.Lindb.,Enum. Pl. Fennoscandia 70. 1901 ,Hieracium,,Asteraceae Hieracium wainioi Norrl.,(Norrl.)
 wfo-1200128958,urn:lsid:ipni.org:names:77406613-1,Ixeris chinensis subsp. chrysantha,(Freyn) Kitam.,Lin. Fl. Manshur. 453. 1939 ,Ixeris,,,(Freyn)
 wfo-1200142271,urn:lsid:ipni.org:names:77406620-1,Hypochaeris radicata subsp. salina,(Gren.) Nyman,Consp. Fl. Eur. 470. 1879 ,Hypochaeris,,Asteraceae Hypochaeris salina Gren.,(Gren.)
+wfo-1200128959,urn:lsid:ipni.org:names:77406623-1,Hieracium umbelliferum subsp. pycnomnoum,Rehmann,Verh. K. K. Zool.-Bot. Ges. Wien 47: 308. 1897 ,Hieracium,,,
+wfo-1200128960,urn:lsid:ipni.org:names:77406631-1,Hieracium villosum subsp. scorzonerifolium,(Vill.) Bonnier,Fl. Ill. France 7: 19. 1924 ,Hieracium,,Asteraceae Hieracium scorzonerifolium Vill.,(Vill.)
+wfo-1200128961,urn:lsid:ipni.org:names:77406640-1,Hieracium vulgatum subsp. ponojense,(Brenner) H.Lindb.,Enum. Pl. Fennoscandia 69. 1901 ,Hieracium,,Asteraceae Hieracium ponojense Brenner,(Brenner)
+wfo-1200128962,urn:lsid:ipni.org:names:77406646-1,Hieracium sulphureum subsp. samoviae,Nägeli & Peter,Hierac. Mitt.-Eur. 1: 651. 1885 ,Hieracium,,,
 wfo-1200128963,urn:lsid:ipni.org:names:77406650-1,Leontodon taraxacum subsp. laevigatus,(Willd.) Gaudin,Fl. Helv. 5: 61. 1829 ,Leontodon,,Asteraceae Leontodon laevigatus Willd.,(Willd.)
+wfo-1200128964,urn:lsid:ipni.org:names:77406660-1,Hieracium zizianum subsp. petasodes,Nägeli & Peter,Hierac. Mitt.-Eur. 1: 722. 1885 ,Hieracium,,,
+wfo-1200128967,urn:lsid:ipni.org:names:77406678-1,Hieracium vulgatum subsp. similifolium,(Brenner) H.Lindb.,Enum. Pl. Fennoscandia 69. 1901 ,Hieracium,,Asteraceae Hieracium similifolium Brenner,(Brenner)
+wfo-1200128969,urn:lsid:ipni.org:names:77406680-1,Hieracium vulgatum subsp. suebijuranum,Zahn,Tuttlinger Heimatbl. 7: 26. 1928 ,Hieracium,,,
+wfo-1200128970,urn:lsid:ipni.org:names:77406681-1,Hieracium vulgatum subsp. viburgense,(Norrl.) H.Lindb.,Enum. Pl. Fennoscandia 70. 1901 ,Hieracium,,Asteraceae Hieracium viburgense Norrl.,(Norrl.)
 wfo-1200142272,urn:lsid:ipni.org:names:77406692-1,Leontodon taraxacum subsp. palustris,(Lyons) Schübl. & G.Martens,Fl. Würtemberg 511. 1834 ,Leontodon,,Asteraceae Leontodon palustris Lyons,(Lyons)
+wfo-1200128971,urn:lsid:ipni.org:names:77406711-1,Hieracium tubulascens subsp. valdetubulosum,Norrl.,Suom. Kasvio ed. 5: 649. 1906 ,Hieracium,,,
 wfo-1200128972,urn:lsid:ipni.org:names:77406714-1,Hyoseris cretica subsp. rhagadioloides,(L.) Arcang.,"Comp. Fl. Ital. ed. 2,: 732. 1894 ",Hyoseris,,Asteraceae Hyoseris rhagadioloides L.,(L.)
+wfo-1200128973,urn:lsid:ipni.org:names:77406742-1,Hieracium vulgatum subsp. arcuarium,Brenner ex H.Lindb.,Enum. Pl. Fennoscandia 67. 1901 ,Hieracium,,,
+wfo-1200128974,urn:lsid:ipni.org:names:77406743-1,Hieracium umbelliferum subsp. manothyrsum,Nägeli & Peter,Hierac. Mitt.-Eur. 1: 739. 1885 ,Hieracium,,,
+wfo-1200128975,urn:lsid:ipni.org:names:77406745-1,Hieracium sylvaticum subsp. holophyllodes,(Brenner) H.Lindb.,Enum. Pl. Fennoscandia 66. 1901 ,Hieracium,,Asteraceae Hieracium holophyllodes Brenner,(Brenner)
+wfo-1200128976,urn:lsid:ipni.org:names:77406747-1,Hieracium vulgatum subsp. lanosiceps,Brenner ex H.Lindb.,Enum. Pl. Fennoscandia 69. 1901 ,Hieracium,,,
 wfo-1200142274,urn:lsid:ipni.org:names:77406748-1,Leontodon autumnalis subsp. pratensis,(Hornem.) Gremli,"Excursionsfl. Schweiz, ed. 3. 242. 1878 ",Leontodon,,Asteraceae Apargia pratensis Hornem.,(Hornem.)
+wfo-1200128980,urn:lsid:ipni.org:names:77406779-1,Hieracium vulgatum subsp. exilentifolium,Touton,Jahrb. Nassauischen Vereins Naturk. 76(2 Abh.): 9. 1924 ,Hieracium,,,
+wfo-1200128982,urn:lsid:ipni.org:names:77406803-1,Hieracium tubulascens subsp. laxifolium,Norrl.,Acta Soc. Fauna Fl. Fenn. 26(7): 65. 1904 ,Hieracium,,,
+wfo-1200128983,urn:lsid:ipni.org:names:77406807-1,Hieracium vogesiacum subsp. alatum,(Lapeyr.) Bonnier,"Fl. Ill. France 7: 22. 1924 , nom. illeg. homonym. post.",Hieracium,,Asteraceae Hieracium alatum Lapeyr.,(Lapeyr.)
+wfo-1200128984,urn:lsid:ipni.org:names:77406811-1,Hieracium wiesbaurianum subsp. pseudofallens,Schwimmer & Zahn,Syn. Mitteleur. Fl. 12(2): 348. 1931 ,Hieracium,,,
+wfo-1200128985,urn:lsid:ipni.org:names:77406812-1,Hieracium vulgatum subsp. tephrofloccum,Zahn,Icon. Fl. Germ. Helv. 19(2): 22. 1905 ,Hieracium,,,
+wfo-1200128986,urn:lsid:ipni.org:names:77406820-1,Hieracium vulgatum subsp. pseudoviolascens,Touton,Ber. Bayer. Bot. Ges. 18: 47. 1925 ,Hieracium,,,
 wfo-1200142277,urn:lsid:ipni.org:names:77406823-1,Lactuca scariola subsp. virosa,(L.) Bonnier & Layens,"Tabl. Syn. Pl. Vasc. France 187. 1894 , nom. illeg. homonym. post.",Lactuca,,Asteraceae Lactuca virosa L.,(L.)
+wfo-1200128989,urn:lsid:ipni.org:names:77406828-1,Hieracium × tardiusculum subsp. cryptastrum,Zahn,Hierac. Alp. Mar. 33. 1916 ,Hieracium,,,
+wfo-1200128990,urn:lsid:ipni.org:names:77406829-1,Hieracium vulgatum subsp. malevestitum,Höppner & Touton,Jahrb. Nassauischen Vereins Naturk. 80(2): 132. 1929 ,Hieracium,,,
 wfo-1200142278,urn:lsid:ipni.org:names:77406844-1,Lactuca scariola subsp. virosa,(L.) Maire & Petitm.,"Bull. Séances Soc. Sci. Nancy sér. 3, 9: 379. 1908 ",Lactuca,,Asteraceae Lactuca virosa L.,(L.)
+wfo-1200128992,urn:lsid:ipni.org:names:77406856-1,Hieracium umbellatum subsp. brevifolium,(Tausch) Rouy,Fl. France 9: 403. 1905 ,Hieracium,,Asteraceae Hieracium brevifolium Tausch,(Tausch)
+wfo-1200128994,urn:lsid:ipni.org:names:77406867-1,Hieracium vulgatum subsp. hemipsilum,(Brenner) H.Lindb.,Enum. Pl. Fennoscandia 68. 1901 ,Hieracium,,Asteraceae Hieracium hemipsilum Brenner,(Brenner)
+wfo-1200128996,urn:lsid:ipni.org:names:77406874-1,Hieracium vulgatum subsp. haematophilum,Zahn,Magyar Bot. Lapok 25: 342. 1927 ,Hieracium,,,
+wfo-1200128998,urn:lsid:ipni.org:names:77406892-1,Hieracium vulgatum subsp. tiergartenense,Zahn,Tuttlinger Heimatbl. 7: 25. 1928 ,Hieracium,,,
+wfo-1200128999,urn:lsid:ipni.org:names:77406895-1,Hieracium sulphureum subsp. pascuorum,Nägeli & Peter,Hierac. Mitt.-Eur. 1: 652. 1885 ,Hieracium,,,
+wfo-1200129000,urn:lsid:ipni.org:names:77406903-1,Hieracium tubulascens subsp. emaciatum,Norrl.,Acta Soc. Fauna Fl. Fenn. 26(7): 64. 1904 ,Hieracium,,,
+wfo-1200129003,urn:lsid:ipni.org:names:77406912-1,Hieracium vulgatum subsp. galbeum,(Brenner) H.Lindb.,Enum. Pl. Fennoscandia 68. 1901 ,Hieracium,,Asteraceae Hieracium galbeum Brenner,(Brenner)
+wfo-1200129004,urn:lsid:ipni.org:names:77406913-1,Hieracium vulgatum subsp. uncinatidens,Touton,Jahrb. Nassauischen Vereins Naturk. 76(2 Abh.): 12. 1924 ,Hieracium,,,
+wfo-1200129006,urn:lsid:ipni.org:names:77406919-1,Hieracium vulgatum subsp. penicillatum,(Brenner) H.Lindb.,Enum. Pl. Fennoscandia 69. 1901 ,Hieracium,,Asteraceae Hieracium penicillatum Brenner,(Brenner)
 wfo-1200129085,urn:lsid:ipni.org:names:77407450-1,Sonchus oleraceus f. albescens,Neuman,Sver. Fl. 57. 1901 [Mar-Apr 1901] ,Sonchus,,,
+wfo-1200129087,urn:lsid:ipni.org:names:77407470-1,Hieracium robustum subsp. kaschmiriense,Unknown,"Pflanzenr. IV, 280: 939. 1922 ",Hieracium,,,
+wfo-1200129098,urn:lsid:ipni.org:names:77407526-1,Hieracium lachenalii subsp. subpullatum,K.Harz & Zahn,Syn. Mitteleur. Fl. 12(2): 548. 1934 ,Hieracium,,,
+wfo-1200129110,urn:lsid:ipni.org:names:77407567-1,Hieracium vulgatum subsp. guentheri,(Norrl.) H.Lindb.,Enum. Pl. Fennoscandia 68. 1901 ,Hieracium,,Asteraceae Hieracium guentheri Norrl.,(Norrl.)
+wfo-1200129125,urn:lsid:ipni.org:names:77407623-1,Hieracium murorum subsp. biethingenense,Kümmerle & Zahn,Syn. Mitteleur. Fl. 12(2): 421. 1931 ,Hieracium,,,
 wfo-1200129127,urn:lsid:ipni.org:names:77407630-1,Picris hieracioides subsp. pyrenaica,P.Fourn.,Quatre Fl. France 1033. 1940 ,Picris,,,
+wfo-1200129128,urn:lsid:ipni.org:names:77407634-1,Hieracium murorum subsp. kunzianum,Zahn,Naturwiss. Z. Lotos 74: 39. 1926 ,Hieracium,,,
+wfo-1200129145,urn:lsid:ipni.org:names:77407732-1,Hieracium lachenalii subsp. tephrofloccum,(Zahn) Zahn,Syn. Mitteleur. Fl. 12(2): 570. 1934 ,Hieracium,,,(Zahn)
+wfo-1200129150,urn:lsid:ipni.org:names:77407756-1,Hieracium lachenalii subsp. basipinnatifidum,(Zahn) Lengyel & Zahn,Syn. Mitteleur. Fl. 12(2): 527. 1934 ,Hieracium,,,(Zahn)
+wfo-1200129154,urn:lsid:ipni.org:names:77407786-1,Hieracium vulgatum subsp. subuncinatidens,Touton,Jahrb. Nassauischen Vereins Naturk. 76(2 Abh.): 13. 1924 ,Hieracium,,,
 wfo-1200129157,urn:lsid:ipni.org:names:77407822-1,Picris hieracioides subsp. barcinonensis,Sennen,"Exsicc. (Pl. Espagne) 1932: n.° 8215. 1933 , nom. nud.",Picris,,,
+wfo-1200129175,urn:lsid:ipni.org:names:77407893-1,Hieracium nigrescens subsp. bructerum,(Fr.) Zahn,"Syn. Deut. Schweiz. Fl., ed. 3. 1844. 1901 ",Hieracium,,Asteraceae Hieracium bructerum Fr.,(Fr.)
+wfo-1200129176,urn:lsid:ipni.org:names:77407894-1,Hieracium murorum subsp. umbrosum,(Jord.) Bonnier,Fl. Ill. France 7: 24. 1924 ,Hieracium,,Asteraceae Hieracium umbrosum Jord.,(Jord.)
+wfo-1200129223,urn:lsid:ipni.org:names:77408214-1,Hieracium vulgatum subsp. exile,(Brenner) H.Lindb.,Enum. Pl. Fennoscandia 68. 1901 ,Hieracium,,Asteraceae Hieracium exile Brenner,(Brenner)
+wfo-1200129224,urn:lsid:ipni.org:names:77408216-1,Hieracium sylvaticum subsp. acidotum,(Dahlst.) Dahlst.,"Kongl. Svenska Vetensk.-Akad. Handl. 25(3): 59. 1893 , nom. superfl.",Hieracium,,Asteraceae Hieracium acidotum Dahlst.,(Dahlst.)
+wfo-1200129225,urn:lsid:ipni.org:names:77408217-1,Hieracium murorum subsp. substenolepidiforme,Zahn,Magyar Bot. Lapok 25: 334. 1927 ,Hieracium,,,
+wfo-1200129227,urn:lsid:ipni.org:names:77408222-1,Hieracium murorum subsp. nivifaucinum,Zahn,Syn. Mitteleur. Fl. 12(1): 420. 1931 ,Hieracium,,,
+wfo-1200129239,urn:lsid:ipni.org:names:77408298-1,Hieracium laevigatum subsp. parviglobosum,Zahn,"Pflanzenr. IV, 280(Heft 79): 888. 1922 ",Hieracium,,,
+wfo-1200129258,urn:lsid:ipni.org:names:77408394-1,Hieracium murorum subsp. amphitrichophyllum,Zahn,Syn. Mitteleur. Fl. 12(2): 456. 1931 ,Hieracium,,,
+wfo-1200129267,urn:lsid:ipni.org:names:77408452-1,Hieracium vulgatum subsp. diaphanoides,(Lindeb.) H.Lindb.,Enum. Pl. Fennoscandia 68. 1901 ,Hieracium,,Asteraceae Hieracium diaphanoides Lindeb.,(Lindeb.)
 wfo-1200142316,urn:lsid:ipni.org:names:77408594-1,Reichardia picroides subsp. intermedia,(Sch.Bip.) Jahand. & Maire,Cat. Pl. Maroc 3: 850. 1934 ,Reichardia,,Asteraceae Picridium intermedium Sch.Bip.,(Sch.Bip.)
 wfo-1200129434,urn:lsid:ipni.org:names:77410579-1,Taraxacum dens-leonis subsp. obovatum,(Willd.) R.C.V.Douin,Fl. Ill. France 6: 78. 1923 ,Taraxacum,,Asteraceae Leontodon obovatus Willd.,(Willd.)
 wfo-1200129448,urn:lsid:ipni.org:names:77410622-1,Tolpis succulenta subsp. pectinata,(Lowe) Menezes,Fl. Madeira 99. 1914 ,Tolpis,,Asteraceae Crepis pectinata Lowe,(Lowe)
@@ -41,7 +634,9 @@ wfo-1200142366,urn:lsid:ipni.org:names:77411429-1,Taraxacum officinale subsp. al
 wfo-1200142367,urn:lsid:ipni.org:names:77411430-1,Taraxacum officinale subsp. erythrospermum,(Andrz. ex Besser) Berher,Départ. Vosges 2: 146. 1887 ,Taraxacum,,Asteraceae Taraxacum erythrospermum Andrz. ex Besser,(Andrz. ex Besser)
 wfo-1200129702,urn:lsid:ipni.org:names:77411459-1,Tragopogon crocifolius subsp. badalii,Willk.,Suppl. Prodr. Fl. Hispan. 112. 1893 ,Tragopogon,,,
 wfo-1200129704,urn:lsid:ipni.org:names:77411463-1,Taraxacum hondoense subsp. dissectissimum,Koidz.,Bot. Mag. (Tokyo) 47: 124. 1933 ,Taraxacum,,,
+wfo-1200129846,urn:lsid:ipni.org:names:77412070-1,Hieracium murorum var. macrocephalum,P.Rossi & Zahn,Syn. Mitteleur. Fl. 12(2): 481. 1934 ,Hieracium,,,
 wfo-1000095736,urn:lsid:ipni.org:names:77412450-1,Scorzonera nikferica,O.D.Düșen & Göktürk,Ann. Bot. Fenn. 63(1): 156. 2026 [18 Jun 2026] ,Scorzonera,,,
+wfo-1200129862,urn:lsid:ipni.org:names:77412463-1,Hieracium aletschense subsp. subfaurei,Zahn,"Pflanzenr. IV, 280(Heft 82): 1229. 1923 ",Hieracium,,,
 wfo-1200130569,urn:lsid:ipni.org:names:77417092-1,Andryala varia var. angustifolia,DC.,Prodr. 7: 245. 1838 ,Andryala,,,
 wfo-1200130570,urn:lsid:ipni.org:names:77417097-1,Andryala jahandiezii var. microcarpa,Maire,Mém. Soc. Sci. Nat. Maroc 15: 47. 1927 ,Andryala,,,
 wfo-1200130571,urn:lsid:ipni.org:names:77417100-1,Andryala varia var. candidissima,(Desf.) DC.,"Prodr. 7: 245. 1838 , nom. superfl.",Andryala,,Asteraceae Andryala candidissima Desf.,(Desf.)
@@ -102,6 +697,338 @@ wfo-1200134828,urn:lsid:ipni.org:names:77441428-1,Hedypnois polymorpha var. pers
 wfo-1200134829,urn:lsid:ipni.org:names:77441442-1,Hedypnois polymorpha var. glabra,St.-Lag.,"Étude Fl. éd. 8, 2: 537. 1889 ",Hedypnois,,,
 wfo-1200134830,urn:lsid:ipni.org:names:77441445-1,Hedypnois polymorpha var. hyoseris,Rouy,Fl. France 10: 46. 1908 ,Hedypnois,,,
 wfo-1200134831,urn:lsid:ipni.org:names:77441447-1,Hedypnois polymorpha var. ramosa,St.-Lag.,"Étude Fl. éd. 8, 2: 537. 1889 ",Hedypnois,,,
+wfo-1200134979,urn:lsid:ipni.org:names:77442485-1,Hieracium alpicola var. angustifolium,Gaudin,Fl. Helv. 5: 73. 1829 ,Hieracium,,,
+wfo-1200134980,urn:lsid:ipni.org:names:77442487-1,Hieracium alpinum var. foliosum,Gaudin,Fl. Helv. 5: 68. 1829 ,Hieracium,,,
+wfo-1200134983,urn:lsid:ipni.org:names:77442566-1,Hieracium albidum var. involucratum,Gaudin,Fl. Helv. 5: 116. 1829 ,Hieracium,,,
+wfo-1200134984,urn:lsid:ipni.org:names:77442575-1,Hieracium cydoniifolium var. calvescens,Gren. & Godr.,Fl. France Corse 2: 379. 1850 ,Hieracium,,,
+wfo-1200142949,urn:lsid:ipni.org:names:77442577-1,Hieracium amplexicaule var. pulmonarioides,(Vill.) Gaudin,Fl. Helv. 5: 111. 1829 ,Hieracium,,Asteraceae Hieracium pulmonarioides Vill.,(Vill.)
+wfo-1200134985,urn:lsid:ipni.org:names:77442578-1,Hieracium cymosum var. aurantiacum,Gaudin,Fl. Helv. 5: 85. 1829 ,Hieracium,,,
+wfo-1200134986,urn:lsid:ipni.org:names:77442581-1,Hieracium boreale var. angustifolium,H.Post,Bot. Not. 1844: 122. ,Hieracium,,,
+wfo-1200134987,urn:lsid:ipni.org:names:77442582-1,Hieracium cymosum var. melanosabinum,Zahn,Repert. Spec. Nov. Regni Veg. 16: 179. 1919 ,Hieracium,,,
+wfo-1200134988,urn:lsid:ipni.org:names:77442584-1,Hieracium bauhini var. subadenocymum,Zahn,Repert. Spec. Nov. Regni Veg. 16: 180. 1919 ,Hieracium,,,
+wfo-1200134989,urn:lsid:ipni.org:names:77442588-1,Hieracium amplexicaule var. minus,Gaudin,Fl. Helv. 5: 111. 1829 ,Hieracium,,,
+wfo-1200134990,urn:lsid:ipni.org:names:77442589-1,Hieracium cymosum var. glandulosipedunculum,Bornm. & Zahn,"Pflanzenr. IV, 280(Heft 82): 1313. 1923 ",Hieracium,,,
+wfo-1200134991,urn:lsid:ipni.org:names:77442591-1,Hieracium amplexicaule var. maderanicum,(Zahn) Zahn,Syn. Mitteleur. Fl. 12(3): 256. 1936 ,Hieracium,,,(Zahn)
+wfo-1200134992,urn:lsid:ipni.org:names:77442593-1,Hieracium breviscapum var. glabratum,Gaudin,Fl. Helv. 5: 77. 1829 ,Hieracium,,,
+wfo-1200134993,urn:lsid:ipni.org:names:77442596-1,Hieracium alpinum var. ramosum,G.Mey.,Chloris Han. 420. 1836 ,Hieracium,,,
+wfo-1200134994,urn:lsid:ipni.org:names:77442597-1,Hieracium angustifolium var. stoloniferum,Gaudin,Fl. Helv. 5: 78. 1829 ,Hieracium,,,
+wfo-1200134995,urn:lsid:ipni.org:names:77442598-1,Hieracium collinum var. angustifolium,Wallr.,Sched. Crit. 414. 1822 ,Hieracium,,,
+wfo-1200134996,urn:lsid:ipni.org:names:77442599-1,Hieracium aurantiacum var. majus,Gaudin,Fl. Helv. 5: 86. 1829 ,Hieracium,,,
+wfo-1200134997,urn:lsid:ipni.org:names:77442600-1,Hieracium cappadocicum var. congestum,Freyn,Oesterr. Bot. Z. 41: 56. 1891 ,Hieracium,,,
+wfo-1200134998,urn:lsid:ipni.org:names:77442601-1,Hieracium angustifolium var. maius,Gaudin,Fl. Helv. 5: 78. 1829 ,Hieracium,,,
+wfo-1200134999,urn:lsid:ipni.org:names:77442602-1,Hieracium boreale var. calvatum,F.Hanb.,J. Bot. 32: 232. 1894 ,Hieracium,,,
+wfo-1200135000,urn:lsid:ipni.org:names:77442604-1,Hieracium capnostylum var. amaurostylum,Dahlst.,"Exsicc. (Herb. Hierac. Scand.) 12: n.° 24, 25. 1900 ",Hieracium,,,
+wfo-1200135001,urn:lsid:ipni.org:names:77442606-1,Hieracium blattarioides var. uniflorum,Gaudin,Fl. Helv. 5: 128. 1829 ,Hieracium,,,
+wfo-1200135002,urn:lsid:ipni.org:names:77442607-1,Hieracium andryaloides var. pilosum,Gaudin,Fl. Helv. 5: 101. 1829 ,Hieracium,,,
+wfo-1200135003,urn:lsid:ipni.org:names:77442608-1,Hieracium brachiatum var. koscieliskoense,Sag. & Schneid.,Fl. Centralkarpath. 2: 307. 1891 ,Hieracium,,,
+wfo-1200142950,urn:lsid:ipni.org:names:77442609-1,Hieracium alpinum var. nigrosetosum,Gus.Schneid.,Oesterr. Bot. Z. 37: 199. 1887 ,Hieracium,,,
+wfo-1200135004,urn:lsid:ipni.org:names:77442610-1,Hieracium bornmuelleri var. ramosissimum,Freyn,Oesterr. Bot. Z. 41: 55. 1891 ,Hieracium,,,
+wfo-1200142951,urn:lsid:ipni.org:names:77442612-1,Hieracium brevifolium var. halimifolium,Froel.,Prodr. 7: 225. 1838 ,Hieracium,,,
+wfo-1200135005,urn:lsid:ipni.org:names:77442613-1,Hieracium amplexicaule var. procerius,Gaudin,Fl. Helv. 5: 111. 1829 ,Hieracium,,,
+wfo-1200135006,urn:lsid:ipni.org:names:77442614-1,Hieracium aurantiacum var. medium,Gaudin,Fl. Helv. 5: 86. 1829 ,Hieracium,,,
+wfo-1200135007,urn:lsid:ipni.org:names:77442617-1,Hieracium alpinum var. minus,Gaudin,Fl. Helv. 5: 66. 1829 ,Hieracium,,,
+wfo-1200135008,urn:lsid:ipni.org:names:77442619-1,Hieracium amplexicaule var. denticulatum,Gaudin,Fl. Helv. 5: 112. 1829 ,Hieracium,,,
+wfo-1200142952,urn:lsid:ipni.org:names:77442621-1,Hieracium caesium var. petrocharis,E.F.Linton,J. Bot. 31: 180. 1893 ,Hieracium,,,
+wfo-1200135009,urn:lsid:ipni.org:names:77442623-1,Hieracium amplexicaule var. aureum,Gaudin,Fl. Helv. 5: 112. 1829 ,Hieracium,,,
+wfo-1200135010,urn:lsid:ipni.org:names:77442625-1,Hieracium candicans var. winkleri,Čelak.,"Sitzungsber. Königl. Böhm. Ges. Wiss. Prag., Math.-Naturwiss. Cl. 1887: 187. ",Hieracium,,,
+wfo-1200142953,urn:lsid:ipni.org:names:77442627-1,Hieracium bifidum var. trinitatimontis,Zahn,Tuttlinger Heimatbl. 7: 23. 1928 ,Hieracium,,,
+wfo-1200142130,urn:lsid:ipni.org:names:77442628-1,Hieracium arvetii var. subisaricum,(Murr & Zahn) Murr & Zahn,"Syn. Deut. Schweiz. Fl., ed. 3. 1805. 1901 ",Hieracium,,Asteraceae Hieracium glaucum All. subsp. subisaricum Murr & Zahn,(Murr & Zahn)
+wfo-1200142954,urn:lsid:ipni.org:names:77442631-1,Hieracium bupleuroides var. crinifolium,(Nägeli & Peter) P.Fourn.,Quatre Fl. France 1054. 1940 ,Hieracium,,Asteraceae Hieracium bupleuroides C.C.Gmel. subsp. crinifolium Nägeli & Peter,(Nägeli & Peter)
+wfo-1200142955,urn:lsid:ipni.org:names:77442633-1,Hieracium bifidum var. psammogenes,(Zahn) P.Fourn.,Quatre Fl. France 1057. 1940 ,Hieracium,,Asteraceae Hieracium caesium (Fr.) Fr. subsp. psammogenes Zahn,(Zahn)
+wfo-1200135011,urn:lsid:ipni.org:names:77442634-1,Hieracium canescens var. nudulum,Lindeb.,Exsicc. (Hierac. Scand. Exs.) 1: n.° 29. 1868 ,Hieracium,,,
+wfo-1200142956,urn:lsid:ipni.org:names:77442636-1,Hieracium bifidum var. subcaesium,(Fr.) P.Fourn.,Quatre Fl. France 1057. 1940 ,Hieracium,,Asteraceae Hieracium murorum L. subsp. subcaesium Fr.,(Fr.)
+wfo-1200135012,urn:lsid:ipni.org:names:77442637-1,Hieracium caesium var. angustilobum,Dahlst.,"Kongl. Svenska Vetensk. Acad. Handl. n.f., 26(3): 27. 1894 ",Hieracium,,,
+wfo-1200135013,urn:lsid:ipni.org:names:77442639-1,Hieracium collinum var. latifolium,Wallr.,"Sched. Crit. 413. 1822 , not validly publ.",Hieracium,,,
+wfo-1200135014,urn:lsid:ipni.org:names:77442640-1,Hieracium blattarioides var. glabriusculum,Gaudin,Fl. Helv. 5: 128. 1829 ,Hieracium,,,
+wfo-1200142957,urn:lsid:ipni.org:names:77442641-1,Hieracium bocconei var. engadinense,Zahn,Neue Denkschr. Allg. Schweiz. Ges. Gesammten Naturwiss. 40: 558. 1906 ,Hieracium,,,
+wfo-1200135015,urn:lsid:ipni.org:names:77442642-1,Hieracium candidum var. lanatum,Scheele ex Willk.,Prodr. Fl. Hispan. 2: 262. 1865 ,Hieracium,,,
+wfo-1200135016,urn:lsid:ipni.org:names:77442643-1,Hieracium boreale var. parviflorum,Pau,Bol. Soc. Aragonesa Ci. Nat. 14: 140. 1915 ,Hieracium,,,
+wfo-1200135017,urn:lsid:ipni.org:names:77442645-1,Hieracium amplexicaule var. villosum,Zahn,"Syn. Mitteleur. Fl. 12(3): 254. 1936 , no Latin descr.",Hieracium,,,
+wfo-1200135018,urn:lsid:ipni.org:names:77442649-1,Hieracium amplexicaule var. gredense,Pau,Bol. Soc. Aragonesa Ci. Nat. 13: 44. 1914 ,Hieracium,,,
+wfo-1200135019,urn:lsid:ipni.org:names:77442651-1,Hieracium calisii var. angustissimum,Evers,Verh. K. K. Zool.-Bot. Ges. Wien 46: 82. 1896 ,Hieracium,,,
+wfo-1200135020,urn:lsid:ipni.org:names:77442653-1,Hieracium boreale var. umbrosum,H.Post,Bot. Not. 1844: 122. ,Hieracium,,,
+wfo-1200135021,urn:lsid:ipni.org:names:77442654-1,Hieracium candidum var. glaberrimum,Scheele ex Willk.,Prodr. Fl. Hispan. 2: 262. 1865 ,Hieracium,,,
+wfo-1200135022,urn:lsid:ipni.org:names:77442656-1,Hieracium caesium var. angustatum,Lindeb.,Exsicc. (Hierac. Scand. Exs.) 2: n.° 64. 1868 ,Hieracium,,,
+wfo-1200135023,urn:lsid:ipni.org:names:77442658-1,Hieracium auricula var. major,Hartm.,Handb. Skand. Fl. 299. 1820 ,Hieracium,,,
+wfo-1200135024,urn:lsid:ipni.org:names:77442659-1,Hieracium bifidum var. pseudothuringiacum,Bornm. & Zahn,"Mitth. Thüring. Bot. Vereins n.f., 39: 40. 1930 ",Hieracium,,,
+wfo-1200142958,urn:lsid:ipni.org:names:77442664-1,Hieracium alpinum var. foliosum,Wallr.,"Linnaea 14: 653. 1841 , nom. illeg. homonym. post.",Hieracium,,,
+wfo-1200135025,urn:lsid:ipni.org:names:77442669-1,Hieracium alpinum var. uniflorum,Gaudin,Fl. Helv. 5: 68. 1829 ,Hieracium,,,
+wfo-1200135026,urn:lsid:ipni.org:names:77442670-1,Hieracium alpinum var. subeximium,Zahn,"Syn. Deut. Schweiz. Fl., ed. 3. 1842. 1901 ",Hieracium,,,
+wfo-1200135027,urn:lsid:ipni.org:names:77442674-1,Hieracium inconstrictum var. taeniifolium,Brenner,Acta Soc. Fauna Fl. Fenn. 13(1): 14. 1895 ,Hieracium,,,
+wfo-1200135028,urn:lsid:ipni.org:names:77442675-1,Hieracium fragile var. rubescens,Rouy,"Fl. France 9: 333. 1905 , not validly publ.",Hieracium,,,
+wfo-1200135029,urn:lsid:ipni.org:names:77442676-1,Hieracium fallax var. stoloniferum,Wallr.,Sched. Crit. 415. 1822 ,Hieracium,,,
+wfo-1200135030,urn:lsid:ipni.org:names:77442677-1,Hieracium florentinum var. stoloniferum,Wallr. & Custor ex Gaudin,Fl. Helv. 5: 82. 1829 ,Hieracium,,,
+wfo-1200135031,urn:lsid:ipni.org:names:77442679-1,Hieracium hoppeanum var. submacrolepioides,Zahn,Repert. Spec. Nov. Regni Veg. 16: 178. 1919 ,Hieracium,,,
+wfo-1200135032,urn:lsid:ipni.org:names:77442681-1,Hieracium furcatum var. holochaetium,Nägeli & Peter,Hierac. Mitt.-Eur. 1: 240. 1885 ,Hieracium,,,
+wfo-1200135033,urn:lsid:ipni.org:names:77442682-1,Hieracium florentinum var. nudipedunculum,Nägeli & Peter,Hierac. Mitt.-Eur. 1: 564. 1885 ,Hieracium,,,
+wfo-1200135034,urn:lsid:ipni.org:names:77442683-1,Hieracium dubium var. ramosum,Gaudin,Fl. Helv. 5: 76. 1829 ,Hieracium,,,
+wfo-1200135035,urn:lsid:ipni.org:names:77442685-1,Hieracium dispalatum var. suprapilosum,Sudre,Bull. Géogr. Bot. 23: 84. 1913 ,Hieracium,,,
+wfo-1200135036,urn:lsid:ipni.org:names:77442686-1,Hieracium hybridum var. bifurcum,(M.Bieb.) Gaudin,Fl. Helv. 5: 74. 1829 ,Hieracium,,Asteraceae Hieracium bifurcum M.Bieb.,(M.Bieb.)
+wfo-1200142959,urn:lsid:ipni.org:names:77442687-1,Hieracium dasytrichum var. subpiliferum,Arv.-Touv.,Ann. Soc. Linn. Lyon sér. 2 34: 36. 1888 ,Hieracium,,,
+wfo-1200135037,urn:lsid:ipni.org:names:77442691-1,Hieracium heterospermum var. insulicola,Arv.-Touv. & Briq.,Annuaire Conserv. Jard. Bot. Genève 5: 109. 1901 ,Hieracium,,,
+wfo-1200135038,urn:lsid:ipni.org:names:77442692-1,Hieracium furcatum var. minoriceps,Nägeli & Peter,Hierac. Mitt.-Eur. 1: 242. 1885 ,Hieracium,,,
+wfo-1200135039,urn:lsid:ipni.org:names:77442694-1,Hieracium fallax var. mite,Gaudin,Fl. Helv. 5: 80. 1829 ,Hieracium,,,
+wfo-1200135040,urn:lsid:ipni.org:names:77442695-1,Hieracium erythrocarpum var. heterolepium,Bornm. & Zahn,"Pflanzenr. IV, 280(Heft 79): 1042. 1922 ",Hieracium,,,
+wfo-1200135041,urn:lsid:ipni.org:names:77442696-1,Hieracium kerneri var. lavacense,Murr & Zahn,"Syn. Deut. Schweiz. Fl., ed. 3. 2: 1837. 1901 ",Hieracium,,,
+wfo-1200135042,urn:lsid:ipni.org:names:77442700-1,Hieracium flexuosum var. calvescens,Gaudin,Fl. Helv. 5: 95. 1829 ,Hieracium,,,
+wfo-1200135043,urn:lsid:ipni.org:names:77442701-1,Hieracium dubium var. multiflorum,Lej.,Rev. Fl. Spa 167. 1825 ,Hieracium,,,
+wfo-1200135044,urn:lsid:ipni.org:names:77442702-1,Hieracium florentinum var. pseudanadenium,Zahn,Hieracioth. Eur. n.° 220. 1908 ,Hieracium,,,
+wfo-1200142960,urn:lsid:ipni.org:names:77442703-1,Hieracium incisum var. senile,(Arv.-Touv.) Oborny,Exsicc. (Fl. Austro-Hung.) 1901: n.° 3336. ,Hieracium,,Asteraceae Hieracium subincisum Arv.-Touv. var. senile Arv.-Touv.,(Arv.-Touv.)
+wfo-1200135045,urn:lsid:ipni.org:names:77442704-1,Hieracium lachenalii var. jaworinense,Zahn,Notizbl. Bot. Gart. Berlin-Dahlem 9: 417. 1925 ,Hieracium,,,
+wfo-1200135046,urn:lsid:ipni.org:names:77442705-1,Hieracium furcatum var. parpanicum,Nägeli & Peter,Hierac. Mitt.-Eur. 1: 241. 1885 ,Hieracium,,,
+wfo-1200135047,urn:lsid:ipni.org:names:77442706-1,Hieracium inconstrictum var. rigidiforme,Brenner,Acta Soc. Fauna Fl. Fenn. 13(1): 14. 1895 ,Hieracium,,,
+wfo-1200135048,urn:lsid:ipni.org:names:77442708-1,Hieracium fallacinum var. stolonicaule,Zahn,"Pflanzenr. IV, 280(Heft 82): 1497. 1923 ",Hieracium,,,
+wfo-1200135049,urn:lsid:ipni.org:names:77442710-1,Hieracium halleri var. longistylum,Bamb.,Flora 40: 626. 1857 ,Hieracium,,,
+wfo-1200135050,urn:lsid:ipni.org:names:77442711-1,Hieracium lachenalii var. lycopifoliiforme,(Soest & Zahn) Zahn,Syn. Mitteleur. Fl. 12(2): 594. 1934 ,Hieracium,,,(Soest & Zahn)
+wfo-1200142961,urn:lsid:ipni.org:names:77442713-1,Hieracium glaucum var. arvetii,(Verl.) Rouy,Fl. France 9: 289. 1905 ,Hieracium,,Asteraceae Hieracium arvetii Verl.,(Verl.)
+wfo-1200135051,urn:lsid:ipni.org:names:77442714-1,Hieracium elatum var. leptocephalum,Fr.,Suppl. Hierac. Eur. Exs. 1872: n.° 136. ,Hieracium,,,
+wfo-1200135052,urn:lsid:ipni.org:names:77442715-1,Hieracium flexuosum var. intermedium,Gaudin,Fl. Helv. 5: 95. 1829 ,Hieracium,,,
+wfo-1200135053,urn:lsid:ipni.org:names:77442717-1,Hieracium florentinum var. tenellum,Gaudin & Monnard,Syn. Fl. Helv. 679. 1836 ,Hieracium,,,
+wfo-1200135054,urn:lsid:ipni.org:names:77442718-1,Hieracium furcatum var. rubriparietinum,Nägeli & Peter,Hierac. Mitt.-Eur. 1: 244. 1885 ,Hieracium,,,
+wfo-1200135055,urn:lsid:ipni.org:names:77442721-1,Hieracium glaucum var. intermedium,Gaudin,Fl. Helv. 5: 94. 1829 ,Hieracium,,,
+wfo-1200135056,urn:lsid:ipni.org:names:77442723-1,Hieracium florentinum var. fuscibracteum,Nägeli & Peter,Hierac. Mitt.-Eur. 1: 564. 1885 ,Hieracium,,,
+wfo-1200135057,urn:lsid:ipni.org:names:77442726-1,Hieracium florentinum var. turicense,Zahn,"Pflanzenr. IV, 280(Heft 82): 1407. 1923 ",Hieracium,,,
+wfo-1200135058,urn:lsid:ipni.org:names:77442727-1,Hieracium florentinum var. ragnitense,Zahn,"Pflanzenr. IV, 280(Heft 82): 1407. 1923 ",Hieracium,,,
+wfo-1200135059,urn:lsid:ipni.org:names:77442728-1,Hieracium hoppeanum var. submultisetum,Zahn,"Denkschr. Kaiserl. Akad. Wiss., Wien. Math.-Naturwiss. Kl. 94: 200. 1918 ",Hieracium,,,
+wfo-1200135060,urn:lsid:ipni.org:names:77442729-1,Hieracium grandiflorum var. hirsutissimum,Lachen.,Nova Acta Helv. Phys.-Math. 1: 129. 1787 ,Hieracium,,,
+wfo-1200135061,urn:lsid:ipni.org:names:77442731-1,Hieracium fallax var. strigosum,Gaudin,Fl. Helv. 5: 81. 1829 ,Hieracium,,,
+wfo-1200135062,urn:lsid:ipni.org:names:77442734-1,Hieracium lachenalii var. consociatiforme,Zahn,Syn. Mitteleur. Fl. 12(1): 546. 1934 ,Hieracium,,,
+wfo-1200135063,urn:lsid:ipni.org:names:77442735-1,Hieracium glaucum var. maculifolium,Murr,Oesterr. Bot. Z. 45: 393. 1895 ,Hieracium,,,
+wfo-1200135064,urn:lsid:ipni.org:names:77442736-1,Hieracium lachenalii var. pseudoperscissum,Zahn,Syn. Mitteleur. Fl. 12(1): 540. 1934 ,Hieracium,,,
+wfo-1200135065,urn:lsid:ipni.org:names:77442739-1,Hieracium echioides var. hispanicum,Willk.,Prodr. Fl. Hispan. 2: 255. 1865 ,Hieracium,,,
+wfo-1200135066,urn:lsid:ipni.org:names:77442740-1,Hieracium fallax var. glaucum,Gaudin,Fl. Helv. 5: 80. 1829 ,Hieracium,,,
+wfo-1200142962,urn:lsid:ipni.org:names:77442741-1,Hieracium inuloides var. tridentatifolium,Zahn,Mitt. Bad. Bot. Vereins 151-200: 150. 1899 ,Hieracium,,,
+wfo-1200142963,urn:lsid:ipni.org:names:77442742-1,Hieracium inuloides var. lanceolatifolium,Zahn,"Syn. Deut. Schweiz. Fl., ed. 3. 1908. 1901 ",Hieracium,,,
+wfo-1200142964,urn:lsid:ipni.org:names:77442745-1,Hieracium inuloides var. subtridentatum,Zahn,"Syn. Deut. Schweiz. Fl., ed. 3. 1909. 1901 ",Hieracium,,,
+wfo-1200135067,urn:lsid:ipni.org:names:77442746-1,Hieracium furcatum var. hypopolium,Nägeli & Peter,Hierac. Mitt.-Eur. 1: 243. 1885 ,Hieracium,,,
+wfo-1200135068,urn:lsid:ipni.org:names:77442748-1,Hieracium echioides var. begovae,Bornm. & Zahn,Repert. Spec. Nov. Regni Veg. 16: 179. 1919 ,Hieracium,,,
+wfo-1200135069,urn:lsid:ipni.org:names:77442750-1,Hieracium florentinum var. acutifolium,(Vill.) Gaudin,Fl. Helv. 5: 83. 1829 ,Hieracium,,Asteraceae Hieracium acutifolium Vill.,(Vill.)
+wfo-1200135070,urn:lsid:ipni.org:names:77442751-1,Hieracium cynodon var. stelluligerum,Brenner,Acta Soc. Fauna Fl. Fenn. 13(1): 15. 1895 ,Hieracium,,,
+wfo-1200135071,urn:lsid:ipni.org:names:77442752-1,Hieracium divisum var. amblyophyllum,Pau,Bol. Soc. Aragonesa Ci. Nat. 14: 139. 1915 ,Hieracium,,,
+wfo-1200135072,urn:lsid:ipni.org:names:77442753-1,Hieracium florentinum var. beskidarum,Nägeli & Peter,Hierac. Mitt.-Eur. 1: 564. 1885 ,Hieracium,,,
+wfo-1200135073,urn:lsid:ipni.org:names:77442754-1,Hieracium diaphanum var. rupincola,H.Post,Bot. Not. 1844: 121. ,Hieracium,,,
+wfo-1200135074,urn:lsid:ipni.org:names:77442756-1,Hieracium dubium var. strigosum,Hartm.,Handb. Skand. Fl. 299. 1820 ,Hieracium,,,
+wfo-1200135075,urn:lsid:ipni.org:names:77442757-1,Hieracium divisum var. tenerum,Pau,Bol. Soc. Aragonesa Ci. Nat. 14: 139. 1915 ,Hieracium,,,
+wfo-1200135076,urn:lsid:ipni.org:names:77442759-1,Hieracium divisum var. sublaciniatum,Pau,Bol. Soc. Aragonesa Ci. Nat. 14: 139. 1915 ,Hieracium,,,
+wfo-1200142965,urn:lsid:ipni.org:names:77442760-1,Hieracium diaphanoides var. pseudocladophorum,Nyár. & Zahn,Bul. Grad. Bot. Univ. Cluj 8: 75. 1929 ,Hieracium,,,
+wfo-1200135077,urn:lsid:ipni.org:names:77442761-1,Hieracium glaucum var. subuniflorum,Gaudin,Fl. Helv. 5: 93. 1829 ,Hieracium,,,
+wfo-1200135078,urn:lsid:ipni.org:names:77442762-1,Hieracium cymosum var. pseudosabinum,Nägeli & Peter,Hierac. Mitt.-Eur. 1885 ,Hieracium,,,
+wfo-1200135079,urn:lsid:ipni.org:names:77442767-1,Hieracium florentinum var. flocciceps,Zahn,Repert. Spec. Nov. Regni Veg. 16: 180. 1919 ,Hieracium,,,
+wfo-1200135080,urn:lsid:ipni.org:names:77442769-1,Hieracium hoppeanum var. leucocephaloides,Zahn,Syn. Mitteleur. Fl. 12(1): 19. 1922 ,Hieracium,,,
+wfo-1200135081,urn:lsid:ipni.org:names:77442772-1,Hieracium murorum var. nudicaule,Gaudin,Fl. Helv. 5: 105. 1829 ,Hieracium,,,
+wfo-1200135082,urn:lsid:ipni.org:names:77442774-1,Hieracium murorum var. subbifidum,Zahn,"Pflanzenr. IV, 280(Heft 82): 1541. 1923 ",Hieracium,,,
+wfo-1200135083,urn:lsid:ipni.org:names:77442775-1,Hieracium murorum var. marchii,P.Rossi & Zahn,Syn. Mitteleur. Fl. 12(2): 483. 1934 ,Hieracium,,,
+wfo-1200135084,urn:lsid:ipni.org:names:77442777-1,Hieracium murorum var. malacophyllum,Zahn,"Mitth. Thüring. Bot. Vereins n.f., 39: 22. 1930 ",Hieracium,,,
+wfo-1200135085,urn:lsid:ipni.org:names:77442778-1,Hieracium murorum var. acutifolium,Gaudin,Fl. Helv. 5: 104. 1829 ,Hieracium,,,
+wfo-1200135086,urn:lsid:ipni.org:names:77442780-1,Hieracium laevigatum var. terwormense,Zahn,Ned. Kruidk. Arch. 1929: 123. ,Hieracium,,,
+wfo-1200142966,urn:lsid:ipni.org:names:77442783-1,Hieracium murorum var. sylvivagum,(Boreau) Sudre,Hierac. Centr. France 72. 1902 ,Hieracium,,Asteraceae Hieracium sylvivagum Boreau,(Boreau)
+wfo-1200135087,urn:lsid:ipni.org:names:77442789-1,Hieracium murorum var. uniflorum,Gaudin,Fl. Helv. 5: 104. 1829 ,Hieracium,,,
+wfo-1200135088,urn:lsid:ipni.org:names:77442793-1,Hieracium murorum var. cristallinum,Arv.-Touv. & Briq.,Annuaire Conserv. Jard. Bot. Genève 5: 109. 1901 ,Hieracium,,,
+wfo-1200135089,urn:lsid:ipni.org:names:77442796-1,Hieracium murorum var. intermedium,Gaudin,Fl. Helv. 5: 103. 1829 ,Hieracium,,,
+wfo-1200135090,urn:lsid:ipni.org:names:77442797-1,Hieracium lachenalii var. sublachenalii,(Zahn) Zahn,Syn. Mitteleur. Fl. 12(2): 525. 1934 ,Hieracium,,,(Zahn)
+wfo-1200135091,urn:lsid:ipni.org:names:77442799-1,Hieracium murorum var. submerianum,P.Rossi & Zahn,Syn. Mitteleur. Fl. 12(2): 482. 1934 ,Hieracium,,,
+wfo-1200135092,urn:lsid:ipni.org:names:77442800-1,Hieracium lapponicum var. suborarium,(Norrl.) Norrl.,"Exsicc. (Hieracia) 6: n.° 64, 65. 1905 ",Hieracium,,Asteraceae Hieracium suborarium Norrl.,(Norrl.)
+wfo-1200142967,urn:lsid:ipni.org:names:77442801-1,Hieracium murorum var. incisum,Gaudin,Fl. Helv. 5: 103. 1829 ,Hieracium,,,
+wfo-1200135093,urn:lsid:ipni.org:names:77442803-1,Hieracium murorum var. pictum,(Pers.) Gaudin,Prodr. Fl. Monast. Westphal. 236. 1824 ,Hieracium,,Asteraceae Hieracium pictum Pers.,(Pers.)
+wfo-1200135094,urn:lsid:ipni.org:names:77442805-1,Hieracium lamyi var. albipes,Pau,Bol. Soc. Aragonesa Ci. Nat. 14: 139. 1915 ,Hieracium,,,
+wfo-1200135095,urn:lsid:ipni.org:names:77442806-1,Hieracium murorum var. foemina,Gaudin,Fl. Helv. 5: 102. 1829 ,Hieracium,,,
+wfo-1200135096,urn:lsid:ipni.org:names:77442807-1,Hieracium laevigatum var. pseudolevigans,Zahn,"Mitth. Thüring. Bot. Vereins n.f., 39: 50. 1930 ",Hieracium,,,
+wfo-1200142968,urn:lsid:ipni.org:names:77442808-1,Hieracium murorum var. oblongiforme,P.Rossi & Zahn,Syn. Mitteleur. Fl. 12(2): 482. 1934 ,Hieracium,,,
+wfo-1200135097,urn:lsid:ipni.org:names:77442809-1,Hieracium murorum var. pseudopolygonium,Zahn,Syn. Mitteleur. Fl. 12(1): 450. 1931 ,Hieracium,,,
+wfo-1200135098,urn:lsid:ipni.org:names:77442811-1,Hieracium laevigatum var. ozophyes,Bornm. & Zahn,Repert. Spec. Nov. Regni Veg. 33: 376. 1934 ,Hieracium,,,
+wfo-1200135099,urn:lsid:ipni.org:names:77442812-1,Hieracium murorum var. ramosum,Gaudin,Fl. Helv. 5: 103. 1829 ,Hieracium,,,
+wfo-1200135100,urn:lsid:ipni.org:names:77442814-1,Hieracium leucopterum var. meitrichum,Brenner,Acta Soc. Fauna Fl. Fenn. 13(1): 32. 1895 ,Hieracium,,,
+wfo-1200135101,urn:lsid:ipni.org:names:77442815-1,Hieracium leucopterum var. stolonipes,Brenner,Acta Soc. Fauna Fl. Fenn. 13(1): 32. 1895 ,Hieracium,,,
+wfo-1200135102,urn:lsid:ipni.org:names:77442816-1,Hieracium laniferum var. longifurcatum,Pau,Treb. Inst. Catalana Hist. Nat. 1: 35. 1915 ,Hieracium,,,
+wfo-1200135103,urn:lsid:ipni.org:names:77442819-1,Hieracium maculatum var. nudicaulis,Dumort.,Fl. Belg. 62. 1827 ,Hieracium,,,
+wfo-1200135104,urn:lsid:ipni.org:names:77442824-1,Hieracium murorum var. reinsbergense,Bornm. & Zahn,"Mitth. Thüring. Bot. Vereins n.f., 39: 17. 1930 ",Hieracium,,,
+wfo-1200135105,urn:lsid:ipni.org:names:77442825-1,Hieracium leucopterum var. litotrichum,Brenner,Acta Soc. Fauna Fl. Fenn. 13(1): 32. 1895 ,Hieracium,,,
+wfo-1200135106,urn:lsid:ipni.org:names:77442826-1,Hieracium murorum var. subcontractum,Soest & Zahn,Ned. Kruidk. Arch. 1929: 110. ,Hieracium,,,
+wfo-1200142969,urn:lsid:ipni.org:names:77442828-1,Hieracium murorum var. sparsum,Jord. ex Sudre,Hierac. Centr. France 73. 1902 ,Hieracium,,,
+wfo-1200135107,urn:lsid:ipni.org:names:77442829-1,Hieracium murorum var. naegelianum,Bornm. & Zahn,Repert. Spec. Nov. Regni Veg. 16: 297. 1919 ,Hieracium,,,
+wfo-1200135108,urn:lsid:ipni.org:names:77442830-1,Hieracium murorum var. brevidens,Zahn,Syn. Mitteleur. Fl. 12(1): 420. 1931 ,Hieracium,,,
+wfo-1200135109,urn:lsid:ipni.org:names:77442831-1,Hieracium laevigatum var. loquitzense,"Bornm., Schack & Zahn","Mitth. Thüring. Bot. Vereins n.f., 41: 97. 1933 ",Hieracium,,,
+wfo-1200135110,urn:lsid:ipni.org:names:77442832-1,Hieracium murorum var. obscurum,Lengyel & Zahn,Magyar Bot. Lapok 25: 322. 1927 ,Hieracium,,,
+wfo-1200135111,urn:lsid:ipni.org:names:77442834-1,Hieracium megatrichum var. svevorum,Borbás,Balaton Tavának Növényföldr. 355. 1900 ,Hieracium,,,
+wfo-1200135112,urn:lsid:ipni.org:names:77442835-1,Hieracium murorum var. stenocranoides,Lengyel & Zahn,Magyar Bot. Lapok 25: 323. 1927 ,Hieracium,,,
+wfo-1200135113,urn:lsid:ipni.org:names:77442836-1,Hieracium leptophyton var. subcrinitum,Zahn,"Pflanzenr. IV, 280(Heft 82): 1462. 1923 ",Hieracium,,,
+wfo-1200142970,urn:lsid:ipni.org:names:77442837-1,Hieracium latifolium var. brevifrons,Borbás,Magyar Orv. Termész. Vándorgyül. Tört. Vázl. Munk. 202. 1888 ,Hieracium,,,
+wfo-1200135114,urn:lsid:ipni.org:names:77442840-1,Hieracium lawsonii var. eglandulosum,Willk.,Prodr. Fl. Hispan. 2: 261. 1865 ,Hieracium,,,
+wfo-1200135115,urn:lsid:ipni.org:names:77442841-1,Hieracium lachenalii var. valdefastigiatum,Müll.Dornst. & Zahn,Mitt. Vereins Naturwiss. Math. Ulm. 20: 26. 1931 ,Hieracium,,,
+wfo-1200135116,urn:lsid:ipni.org:names:77442843-1,Hieracium murorum var. obtusifolium,Gaudin,Fl. Helv. 5: 102. 1829 ,Hieracium,,,
+wfo-1200142131,urn:lsid:ipni.org:names:77442846-1,Hieracium murorum var. acutifolium,Gaudin,Fl. Helv. 5: 102. 1829 ,Hieracium,,,
+wfo-1200135117,urn:lsid:ipni.org:names:77442848-1,Hieracium murorum var. subincisodentatum,Unknown,"Candollea 2: 65. 1924 , nom. illeg. superfl.",Hieracium,,,
+wfo-1200135118,urn:lsid:ipni.org:names:77442849-1,Hieracium murorum var. subwiesbaurianiforme,Zahn,Syn. Mitteleur. Fl. 12(1): 431. 1931 ,Hieracium,,,
+wfo-1200142971,urn:lsid:ipni.org:names:77442850-1,Hieracium laevigatum var. mixopoliiforme,Zahn,"Ned. Kruidk. Arch. 1929: 125. , nom. illeg. homonym. post.",Hieracium,,,
+wfo-1200135119,urn:lsid:ipni.org:names:77442851-1,Hieracium murorum var. pseudochloroprasinoides,Zahn,"Mitth. Thüring. Bot. Vereins n.f., 39: 21. 1930 ",Hieracium,,,
+wfo-1200135120,urn:lsid:ipni.org:names:77442852-1,Hieracium maculatum var. pinnatifidoides,Zahn,Ned. Kruidk. Arch. 1929: 108. ,Hieracium,,,
+wfo-1200135121,urn:lsid:ipni.org:names:77442854-1,Hieracium montellii var. allostigma,Norrl.,Acta Soc. Fauna Fl. Fenn. 36(4): 106. 1912 ,Hieracium,,,
+wfo-1200135122,urn:lsid:ipni.org:names:77442855-1,Hieracium murorum var. dubiosum,Zahn,Ned. Kruidk. Arch. 1929: 114. ,Hieracium,,,
+wfo-1200135123,urn:lsid:ipni.org:names:77442856-1,Hieracium murorum var. gruis-agri,Bornm. & Zahn,"Mitth. Thüring. Bot. Vereins n.f., 39: 11. 1930 ",Hieracium,,,
+wfo-1200142972,urn:lsid:ipni.org:names:77442860-1,Hieracium leucophaeum var. petrophilum,Godet,Fl. Jura Suppl.: 124. 1869 ,Hieracium,,,
+wfo-1200142132,urn:lsid:ipni.org:names:77442862-1,Hieracium murorum var. uniflorum,Gaudin,Fl. Helv. 5: 102. 1829 ,Hieracium,,,
+wfo-1200135124,urn:lsid:ipni.org:names:77442863-1,Hieracium lamyi var. longifolium,Pau,Bol. Soc. Aragonesa Ci. Nat. 14: 139. 1915 ,Hieracium,,,
+wfo-1200142973,urn:lsid:ipni.org:names:77442864-1,Hieracium murorum var. stenstroemii,(Dahlst.) F.Hanb.,London Cat. Brit. Pl. ed. 9: n.° 952d. 1895 ,Hieracium,,Asteraceae Hieracium stenstroemii Dahlst.,(Dahlst.)
+wfo-1200135125,urn:lsid:ipni.org:names:77442865-1,Hieracium murorum var. laciniatum,Gray,Nat. Arr. Brit. Pl. 2: 422. 1822 ,Hieracium,,,
+wfo-1200135126,urn:lsid:ipni.org:names:77442867-1,Hieracium maculatum var. picturatum,(Boreau) Zahn,Syn. Mitteleur. Fl. 12(2): 503. 1934 ,Hieracium,,Asteraceae Hieracium picturatum Boreau,(Boreau)
+wfo-1200135127,urn:lsid:ipni.org:names:77442868-1,Hieracium morii var. tsugitakaensis,T.Mori,Trans. Nat. Hist. Soc. Formosa 27: 26. 1937 ,Hieracium,,,
+wfo-1200135128,urn:lsid:ipni.org:names:77442869-1,Hieracium lamyi var. celtibericum,Pau,Bol. Soc. Aragonesa Ci. Nat. 14: 139. 1915 ,Hieracium,,,
+wfo-1200135129,urn:lsid:ipni.org:names:77442870-1,Hieracium murorum var. creusense,Arv.-Touv.,Hier. Gall. Hisp. Cat. 327d. 1913 ,Hieracium,,,
+wfo-1200142974,urn:lsid:ipni.org:names:77442871-1,Hieracium lanatum var. andryaloides,(Vill.) P.Fourn.,Quatre Fl. France 1059. 1940 ,Hieracium,,Asteraceae Hieracium andryaloides Vill.,(Vill.)
+wfo-1200135130,urn:lsid:ipni.org:names:77442873-1,Hieracium pilosella var. viride,Gaudin,Fl. Helv. 5: 71. 1829 ,Hieracium,,,
+wfo-1200135131,urn:lsid:ipni.org:names:77442875-1,Hieracium praealtum var. subfallax,Arv.-Touv. & Gaut.,Exsicc. (Hier. Gall. Hisp.) 1902: n.° 821. ,Hieracium,,,
+wfo-1200142975,urn:lsid:ipni.org:names:77442876-1,Hieracium nigrescens var. valpiorae,Zahn,"Fl. Schweiz Exkurs., ed. 2. 2: 314. 1905 ",Hieracium,,,
+wfo-1200135132,urn:lsid:ipni.org:names:77442880-1,Hieracium rigidum var. latifolium,Oborny,Exsicc. (Fl. Austro-Hung.) 1901: n.° 3390. ,Hieracium,,,
+wfo-1200142976,urn:lsid:ipni.org:names:77442885-1,Hieracium prenanthoides var. parvifolium,R.Uechtr.,Fl. Schlesien 280. 1881 ,Hieracium,,,
+wfo-1200142977,urn:lsid:ipni.org:names:77442886-1,Hieracium prenanthoides var. cinereiceps,Zahn,"Fl. Schweiz Exkurs., ed. 2. 2: 320. 1905 ",Hieracium,,,
+wfo-1200135133,urn:lsid:ipni.org:names:77442887-1,Hieracium norvegicum var. diodontum,Stenstr.,Värmländsk. Archierac. 64. 1889 ,Hieracium,,,
+wfo-1200135134,urn:lsid:ipni.org:names:77442888-1,Hieracium rauzense var. subwimmeri,Zahn,"Syn. Mitteleur. Fl. 12(1): 218. 1936 , without a Latin descr.",Hieracium,,,
+wfo-1200142978,urn:lsid:ipni.org:names:77442891-1,Hieracium piliferum var. glanduliferum,(Hoppe) P.Fourn.,Quatre Fl. France 1055. 1940 ,Hieracium,,Asteraceae Hieracium glanduliferum Hoppe,(Hoppe)
+wfo-1200135135,urn:lsid:ipni.org:names:77442896-1,Hieracium piloselloides var. subanadenium,Touton ex Zahn,Syn. Mitteleur. Fl. 12(1): 298. 1929 ,Hieracium,,,
+wfo-1200142979,urn:lsid:ipni.org:names:77442898-1,Hieracium piliferum var. subnivale,(Gren. & Godr.) P.Fourn.,Quatre Fl. France 1055. 1940 ,Hieracium,,Asteraceae Hieracium subnivale Gren. & Godr.,(Gren. & Godr.)
+wfo-1200135136,urn:lsid:ipni.org:names:77442900-1,Hieracium olympicum var. jankae,Boiss.,Fl. Orient. 4: 875. 1875 ,Hieracium,,,
+wfo-1200135137,urn:lsid:ipni.org:names:77442901-1,Hieracium prenanthoides var. subbupleurifolium,Zahn,"Syn. Mitteleur. Fl. 12(1): 290. 1936 , without a Latin descr.",Hieracium,,,
+wfo-1200135138,urn:lsid:ipni.org:names:77442902-1,Hieracium pilosella var. coniosphaera,Zahn,"Denkschr. Kaiserl. Akad. Wiss., Wien. Math.-Naturwiss. Kl. 94: 200. 1918 ",Hieracium,,,
+wfo-1200135139,urn:lsid:ipni.org:names:77442904-1,Hieracium propinquum var. subflagellosum,Sudre,Bull. Géogr. Bot. 23: 83. 1913 ,Hieracium,,,
+wfo-1200135140,urn:lsid:ipni.org:names:77442905-1,Hieracium nobile var. subaequale,Pau ex Marcet,Butl. Inst. Catalana Hist. Nat. 9: 90. 1909 ,Hieracium,,,
+wfo-1200142980,urn:lsid:ipni.org:names:77442906-1,Hieracium prediliense var. prassbergense,Hayek,Fl. Steiermark 2: 775. 1914 ,Hieracium,,,
+wfo-1200135141,urn:lsid:ipni.org:names:77442907-1,Hieracium praecox var. ellrichense,Schack & Zahn,"Mitth. Thüring. Bot. Vereins n.f., 41: 100. 1933 ",Hieracium,,,
+wfo-1200135142,urn:lsid:ipni.org:names:77442908-1,Hieracium pyrenaicum var. blattarioides,(L.) L.,"Syst. Nat., ed. 12. 2: 523. 1767 ",Hieracium,,Asteraceae Hieracium blattarioides L.,(L.)
+wfo-1200135143,urn:lsid:ipni.org:names:77442912-1,Hieracium nobile var. farinosum,Pau ex Marcet,Butl. Inst. Catalana Hist. Nat. 9: 90. 1909 ,Hieracium,,,
+wfo-1200135144,urn:lsid:ipni.org:names:77442913-1,Hieracium oxyodon var. klausenense,Zahn,Syn. Mitteleur. Fl. 12(2): 627. 1934 ,Hieracium,,,
+wfo-1200135145,urn:lsid:ipni.org:names:77442914-1,Hieracium pavichii var. multiglandulosum,Zahn,"Pflanzenr. IV, 280(Heft 82): 1393. 1923 ",Hieracium,,,
+wfo-1200135146,urn:lsid:ipni.org:names:77442916-1,Hieracium polytrichum var. ledebourianum,Bunge,Mém. Acad. Imp. Sci. St.-Pétersbourg Divers Savans 2: 602. 1835 ,Hieracium,,,
+wfo-1200135147,urn:lsid:ipni.org:names:77442918-1,Hieracium odontophyllum var. eriocephalum,Freyn & Sint.,Oesterr. Bot. Z. 42: 342. 1892 ,Hieracium,,,
+wfo-1200135148,urn:lsid:ipni.org:names:77442920-1,Hieracium praealtum var. stoloniferum,Wallr.,Sched. Crit. 412. 1822 ,Hieracium,,,
+wfo-1200135149,urn:lsid:ipni.org:names:77442921-1,Hieracium praealtum var. villarsii,Lindeb.,Skand. Hierac. ed. poster.: 7. 1877 ,Hieracium,,,
+wfo-1200142981,urn:lsid:ipni.org:names:77442924-1,Hieracium pilosella var. pseudopilosella,Ten.,Syll. Pl. Fl. Neapol. 399. 1831 ,Hieracium,,,
+wfo-1200135150,urn:lsid:ipni.org:names:77442928-1,Hieracium phlomoides var. penyalarensis,Pau,Bol. Soc. Aragonesa Ci. Nat. 17: 153. 1918 ,Hieracium,,,
+wfo-1200135151,urn:lsid:ipni.org:names:77442930-1,Hieracium pulchrum var. glabratoides,Murr ex Huter,"Exsicc. (Huter Cat. Pl.) 1890: August, s.n. ",Hieracium,,,
+wfo-1200135152,urn:lsid:ipni.org:names:77442931-1,Hieracium praecox var. pseudoblongum,Touton,Jahrb. Nassauischen Vereins Naturk. 75: 45. 1923 ,Hieracium,,,
+wfo-1200135153,urn:lsid:ipni.org:names:77442933-1,Hieracium praealtum var. hirsutum,Ten.,"Syll. Pl. Fl. Neapol. App. 3, 624. 1833 ",Hieracium,,,
+wfo-1200135154,urn:lsid:ipni.org:names:77442935-1,Hieracium pilosella var. argyrocomum,Fr.,Uppsala Univ. Årsskr. 1862: 12. ,Hieracium,,,
+wfo-1200135155,urn:lsid:ipni.org:names:77442939-1,Hieracium praecox var. floccicymum,Touton,Jahrb. Nassauischen Vereins Naturk. 75: 43. 1923 ,Hieracium,,,
+wfo-1200135156,urn:lsid:ipni.org:names:77442940-1,Hieracium procerum var. pseudobuhsei,Zahn,"Pflanzenr. IV, 280(Heft 82): 1371. 1923 ",Hieracium,,,
+wfo-1200135157,urn:lsid:ipni.org:names:77442941-1,Hieracium pyrenaicum var. acutesquamatum,Pau ex Marcet,Bol. Real Soc. Esp. Hist. Nat. 47: 645. 1949 ,Hieracium,,,
+wfo-1200135158,urn:lsid:ipni.org:names:77442944-1,Hieracium piloselloides var. nigrescens,Favre,Bull. Murith. Soc. Valais. Sci. Nat. 5: 128. 1875 ,Hieracium,,,
+wfo-1200135159,urn:lsid:ipni.org:names:77442945-1,Hieracium praecox var. subdolum,Jord. ex Sudre,Hierac. Centr. France 83. 1902 ,Hieracium,,,
+wfo-1200142982,urn:lsid:ipni.org:names:77442946-1,Hieracium racemosum var. stiriacum,(A.Kern. ex Willk.) Borbás,Magyar Orv. Termész. Nagy Gyül. Tört. Vázl. Munk. 23: 323. 1887 ,Hieracium,,Asteraceae Hieracium stiriacum A.Kern. ex Willk.,(A.Kern. ex Willk.)
+wfo-1200135160,urn:lsid:ipni.org:names:77442950-1,Hieracium propinquum var. gracilentum,Sudre,Bull. Géogr. Bot. 23: 83. 1913 ,Hieracium,,,
+wfo-1200142983,urn:lsid:ipni.org:names:77442954-1,Hieracium nigrescens var. subrhaeticum,Zahn,"Syn. Deut. Schweiz. Fl., ed. 3. 1846. 1901 ",Hieracium,,,
+wfo-1200135161,urn:lsid:ipni.org:names:77442955-1,Hieracium rigidum var. conspicuum,(Boreau) Sudre,Hierac. Centr. France 35. 1902 ,Hieracium,,Asteraceae Hieracium conspicuum Boreau,(Boreau)
+wfo-1200135162,urn:lsid:ipni.org:names:77442958-1,Hieracium pilosella var. peleteriana,(Mérat) Gaudin,Fl. Helv. 5: 71. 1829 ,Hieracium,,Asteraceae Hieracium peleterianum Mérat,(Mérat)
+wfo-1200135163,urn:lsid:ipni.org:names:77442959-1,Hieracium polytrichum var. dentatum,Bunge,Mém. Acad. Imp. Sci. St.-Pétersbourg Divers Savans 2: 602. 1835 ,Hieracium,,,
+wfo-1200142984,urn:lsid:ipni.org:names:77442963-1,Hieracium praealtum var. obscurum,(Rchb.) Froel.,Prodr. 7: 205. 1838 ,Hieracium,,Asteraceae Hieracium obscurum Rchb.,(Rchb.)
+wfo-1200135164,urn:lsid:ipni.org:names:77442964-1,Hieracium pilosella var. geminiflorum,Lej.,Comp. Fl. Belg. 3: 101. 1836 ,Hieracium,,,
+wfo-1200135165,urn:lsid:ipni.org:names:77442965-1,Hieracium polytrichum var. gmelinianum,Bunge,Mém. Acad. Imp. Sci. St.-Pétersbourg Divers Savans 2: 602. 1835 ,Hieracium,,,
+wfo-1200142985,urn:lsid:ipni.org:names:77442970-1,Hieracium nigrescens var. subpumilum,Zahn,"Syn. Deut. Schweiz. Fl., ed. 3. 1844. 1901 ",Hieracium,,,
+wfo-1200135166,urn:lsid:ipni.org:names:77442972-1,Hieracium sabaudum var. glabrum,Gray,Nat. Arr. Brit. Pl. 2: 424. 1822 ,Hieracium,,,
+wfo-1200135167,urn:lsid:ipni.org:names:77442976-1,Hieracium triangulare var. subtriangulare,(Stenstr.) Brenner,Acta Soc. Fauna Fl. Fenn. 25(6): 16. 1903 ,Hieracium,,Asteraceae Hieracium subtriangulare Stenstr.,(Stenstr.)
+wfo-1200135168,urn:lsid:ipni.org:names:77442977-1,Hieracium staticifolium var. uniflorum,Comolli,Fl. Com. 6: 85. 1848 ,Hieracium,,,
+wfo-1200135169,urn:lsid:ipni.org:names:77442980-1,Hieracium sabaudum var. ambiguum,Gaudin,Fl. Helv. 5: 110. 1829 ,Hieracium,,,
+wfo-1200135170,urn:lsid:ipni.org:names:77442981-1,Hieracium sabaudum var. latifolium,Gray,Nat. Arr. Brit. Pl. 2: 424. 1822 ,Hieracium,,,
+wfo-1200135171,urn:lsid:ipni.org:names:77442982-1,Hieracium subalpestre var. lonchotum,Omang,Nyt Mag. Naturvidensk. 48: 133. 1910 ,Hieracium,,,
+wfo-1200135172,urn:lsid:ipni.org:names:77442983-1,Hieracium tornense var. denticulatum,Brenner,Meddeland. Soc. Fauna Fl. Fenn. 28A: 48. 1902 ,Hieracium,,,
+wfo-1200135173,urn:lsid:ipni.org:names:77442987-1,Hieracium sylvaticum var. stenstroemii,(Dahlst.) F.N.Williams,Prodr. Fl. Brit. 3: 135. 1902 ,Hieracium,,Asteraceae Hieracium stenstroemii Dahlst.,(Dahlst.)
+wfo-1200135174,urn:lsid:ipni.org:names:77442991-1,Hieracium robustum var. gaubae,Bornm. & Zahn,Repert. Spec. Nov. Regni Veg. 41: 320. 1937 ,Hieracium,,,
+wfo-1200135175,urn:lsid:ipni.org:names:77442992-1,Hieracium syncomistum var. canicaule,Norrl.,Acta Soc. Fauna Fl. Fenn. 36(4): 70. 1912 ,Hieracium,,,
+wfo-1200135176,urn:lsid:ipni.org:names:77442993-1,Hieracium sabaudum var. pauciflorum,Lej.,Rev. Fl. Spa 168. 1825 ,Hieracium,,,
+wfo-1200135177,urn:lsid:ipni.org:names:77442994-1,Hieracium tommasinianum var. oomorphum,Fiedl. & Zahn,Repert. Spec. Nov. Regni Veg. 39: 373. 1936 ,Hieracium,,,
+wfo-1200135178,urn:lsid:ipni.org:names:77442995-1,Hieracium sabaudum var. humile,Gray,Nat. Arr. Brit. Pl. 2: 424. 1822 ,Hieracium,,,
+wfo-1200135179,urn:lsid:ipni.org:names:77442996-1,Hieracium sabaudum var. valdedecrescens,Zahn,"Syn. Mitteleur. Fl. 12(1): 539. 1938 , without a Latin descr.",Hieracium,,,
+wfo-1200135180,urn:lsid:ipni.org:names:77442997-1,Hieracium sabaudum var. maximum,Gaudin,Fl. Helv. 5: 109. 1829 ,Hieracium,,,
+wfo-1200135181,urn:lsid:ipni.org:names:77442999-1,Hieracium surrejanum var. megalodon,E.F.Linton ex F.Hanb.,J. Bot. 32: 230. 1894 ,Hieracium,,,
+wfo-1200135182,urn:lsid:ipni.org:names:77443001-1,Hieracium strictipes var. subpilulatum,Johanss.,Archieracium-Fl. 96. 1902 ,Hieracium,,,
+wfo-1200135183,urn:lsid:ipni.org:names:77443004-1,Hieracium sabaudum var. sublactucaceifrons,Bornm. & Zahn,"Mitth. Thüring. Bot. Vereins n.f., 39: 55. 1930 ",Hieracium,,,
+wfo-1200142986,urn:lsid:ipni.org:names:77443006-1,Hieracium stelligerum var. albogilvum,Jord. ex Sudre,Hierac. Centr. France 90. 1902 ,Hieracium,,,
+wfo-1200135184,urn:lsid:ipni.org:names:77443008-1,Hieracium sabaudum var. ovatifolium,Wallr.,Sched. Crit. 424. 1822 ,Hieracium,,,
+wfo-1200135185,urn:lsid:ipni.org:names:77443012-1,Hieracium sabaudum var. gallicum,(Jord.) Arv.-Touv.,Bull. Soc. Dauphin. Échange Pl. 1880: 291. ,Hieracium,,Asteraceae Hieracium gallicum Jord.,(Jord.)
+wfo-1200135186,urn:lsid:ipni.org:names:77443013-1,Hieracium sulphureum var. meisneri,Vollm.,Ber. Bayer. Bot. Ges. 14: 143. 1914 ,Hieracium,,,
+wfo-1200135187,urn:lsid:ipni.org:names:77443014-1,Hieracium sabaudum var. mediogermanicum,Bornm. & Zahn,"Mitth. Thüring. Bot. Vereins n.f., 39: 53. 1930 ",Hieracium,,,
+wfo-1200135188,urn:lsid:ipni.org:names:77443022-1,Hieracium sylvaticum var. latifolium,Wallr.,"Sched. Crit. 422. 1822 , not validly publ.",Hieracium,,,
+wfo-1200135189,urn:lsid:ipni.org:names:77443025-1,Hieracium tauschii var. pachycephalum,R.Uechtr.,Fl. Schlesien 282. 1881 ,Hieracium,,,
+wfo-1200142987,urn:lsid:ipni.org:names:77443027-1,Hieracium sabaudum var. latifolium,Gaudin,Fl. Helv. 5: 109. 1829 ,Hieracium,,,
+wfo-1200135190,urn:lsid:ipni.org:names:77443028-1,Hieracium sabaudum var. integrifolium,Lej.,Comp. Fl. Belg. 3: 106. 1836 ,Hieracium,,,
+wfo-1200142988,urn:lsid:ipni.org:names:77443029-1,Hieracium staticifolium var. uniflorum,Gaudin,Fl. Helv. 5: 91. 1829 ,Hieracium,,,
+wfo-1200135191,urn:lsid:ipni.org:names:77443033-1,Hieracium scabiosum var. haematocaulon,Sudre,Bull. Géogr. Bot. 23: 84. 1913 ,Hieracium,,,
+wfo-1200135192,urn:lsid:ipni.org:names:77443034-1,Hieracium sabaudum var. hybridum,Gaudin,Fl. Helv. 5: 109. 1829 ,Hieracium,,,
+wfo-1200135193,urn:lsid:ipni.org:names:77443035-1,Hieracium sabaudum var. oblongifolium,Wallr.,Sched. Crit. 424. 1822 ,Hieracium,,,
+wfo-1200135194,urn:lsid:ipni.org:names:77443038-1,Hieracium sabaudum var. minus,Gaudin,Fl. Helv. 5: 110. 1829 ,Hieracium,,,
+wfo-1200135195,urn:lsid:ipni.org:names:77443041-1,Hieracium sabaudum var. lanceolatum,Gaudin,Fl. Helv. 5: 109. 1829 ,Hieracium,,,
+wfo-1200135196,urn:lsid:ipni.org:names:77443042-1,Hieracium scabiosum var. supravestitum,Sudre,Bull. Géogr. Bot. 23: 84. 1913 ,Hieracium,,,
+wfo-1200135197,urn:lsid:ipni.org:names:77443045-1,Hieracium sylvaticum var. angustifolium,Wallr.,Sched. Crit. 423. 1822 ,Hieracium,,,
+wfo-1200135198,urn:lsid:ipni.org:names:77443046-1,Hieracium sabaudum var. villosum,Gaudin,Fl. Helv. 5: 109. 1829 ,Hieracium,,,
+wfo-1200135199,urn:lsid:ipni.org:names:77443048-1,Hieracium rupicola var. foliiferum,Merino,Fl. Galicia 2: 487. 1906 ,Hieracium,,,
+wfo-1200135200,urn:lsid:ipni.org:names:77443052-1,Hieracium rupicola var. hispanicum,Willk.,Prodr. Fl. Hispan. 2: 267. 1865 ,Hieracium,,,
+wfo-1200142989,urn:lsid:ipni.org:names:77443053-1,Hieracium schmidtii var. semirupicola,Zahn,"Fl. Schweiz Exkurs., ed. 2. 2: 281. 1905 ",Hieracium,,,
+wfo-1200142990,urn:lsid:ipni.org:names:77443054-1,Hieracium sparsum var. peninsulare,Zahn,"Pflanzenr. IV, 280(Heft 79): 1020. 1922 ",Hieracium,,,
+wfo-1200135201,urn:lsid:ipni.org:names:77443055-1,Hieracium schmidtii var. beckeri,Zahn,"Syn. Fl. Germ. Helv., ed. 2. 1778. 1901 ",Hieracium,,,
+wfo-1200135202,urn:lsid:ipni.org:names:77443058-1,Hieracium strictum var. amplidentatum,F.Hanb.,J. Bot. 32: 232. 1894 ,Hieracium,,,
+wfo-1200135203,urn:lsid:ipni.org:names:77443059-1,Hieracium schraderi var. maius,Gaudin,Fl. Helv. 5: 70. 1829 ,Hieracium,,,
+wfo-1200135204,urn:lsid:ipni.org:names:77443061-1,Hieracium tenuiflorum var. perincisum,Arv.-Touv. & Briq.,Annuaire Conserv. Jard. Bot. Genève 3: 141. 1899 ,Hieracium,,,
+wfo-1200135205,urn:lsid:ipni.org:names:77443062-1,Hieracium subramosum var. scyphellum,Omang,Nyt Mag. Naturvidensk. 41: 330. 1903 ,Hieracium,,,
+wfo-1200135206,urn:lsid:ipni.org:names:77443066-1,Hieracium sabaudum var. brevifolium,Wallr.,Sched. Crit. 424. 1822 ,Hieracium,,,
+wfo-1200135207,urn:lsid:ipni.org:names:77443069-1,Hieracium schmidtii var. lingenfelderi,Sch.Bip.,Arch. Fl. 1: 21. 1855 ,Hieracium,,,
+wfo-1200135208,urn:lsid:ipni.org:names:77443071-1,Hieracium sylvaticum var. maculatum,Gray,Nat. Arr. Brit. Pl. 2: 422. 1822 ,Hieracium,,,
+wfo-1200135209,urn:lsid:ipni.org:names:77443072-1,Hieracium vernum var. rubescens,Sudre,Hierac. Centr. France ?. 1902 ,Hieracium,,,
+wfo-1200135210,urn:lsid:ipni.org:names:77443078-1,Hieracium umbellatum var. lineare,Hartm.,Handb. Skand. Fl. 301. 1820 ,Hieracium,,,
+wfo-1200135211,urn:lsid:ipni.org:names:77443079-1,Hieracium vulgatum var. numburgense,Bornm. & Zahn,"Mitth. Thüring. Bot. Vereins n.f., 39: 29. 1930 ",Hieracium,,,
+wfo-1200135212,urn:lsid:ipni.org:names:77443080-1,Hieracium umbellatum var. trachysericeum,Zahn,Repert. Spec. Nov. Regni Veg. 16: 295. 1919 ,Hieracium,,,
+wfo-1200135213,urn:lsid:ipni.org:names:77443083-1,Hieracium umbellatum var. uniflorum,Gaudin,Fl. Helv. 5: 108. 1829 ,Hieracium,,,
+wfo-1200135214,urn:lsid:ipni.org:names:77443084-1,Hieracium tridentatum var. tremedale,Pau,Bol. Soc. Aragonesa Ci. Nat. 9: 60. 1910 ,Hieracium,,,
+wfo-1200142991,urn:lsid:ipni.org:names:77443085-1,Hieracium vulgatum var. percissum,(Boreau) Sudre,Hierac. Centr. France 58. 1902 ,Hieracium,,Asteraceae Hieracium percissum Boreau,(Boreau)
+wfo-1200135215,urn:lsid:ipni.org:names:77443088-1,Hieracium umbellatum var. microcarpum,Pau,Bol. Soc. Aragonesa Ci. Nat. 14: 139. 1915 ,Hieracium,,,
+wfo-1200142992,urn:lsid:ipni.org:names:77443092-1,Hieracium vulgatum var. diaphanum,(Fr.) Hartm.,Handb. Skand. Fl. ed. 3: 187. 1838 ,Hieracium,,Asteraceae Hieracium diaphanum Fr.,(Fr.)
+wfo-1200135216,urn:lsid:ipni.org:names:77443093-1,Hieracium vulgatum var. amblyophyllum,Pau,Bol. Soc. Aragonesa Ci. Nat. 17: 154. 1918 ,Hieracium,,,
+wfo-1200135217,urn:lsid:ipni.org:names:77443094-1,Hieracium vulgatum var. longiorifolium,Pau,Bol. Soc. Aragonesa Ci. Nat. 17: 154. 1918 ,Hieracium,,,
+wfo-1200135218,urn:lsid:ipni.org:names:77443096-1,Hieracium umbellatum var. orthocaulon,Wallr.,Sched. Crit. 425. 1822 ,Hieracium,,,
+wfo-1200135219,urn:lsid:ipni.org:names:77443097-1,Hieracium villosum var. dentatum,Gaudin,Fl. Helv. 5: 97. 1829 ,Hieracium,,,
+wfo-1200135220,urn:lsid:ipni.org:names:77443098-1,Hieracium umbellatum var. gramineum,Gaudin,"Fl. Helv. 5: 108. 1829 , nom. illeg. homonym. post.",Hieracium,,,
+wfo-1200135221,urn:lsid:ipni.org:names:77443101-1,Hieracium umbellatum var. paniculatum,H.Post,Bot. Not. 1844: 123. ,Hieracium,,,
+wfo-1200135222,urn:lsid:ipni.org:names:77443102-1,Hieracium wiesbaurianum var. praticallis,Müll.Dornst. & Zahn,Mitt. Vereins Naturwiss. Math. Ulm. 20: 17. 1931 ,Hieracium,,,
+wfo-1200135223,urn:lsid:ipni.org:names:77443103-1,Hieracium verruculatum var. carduchorum,Hausskn. & Bornm.,"Pflanzenr. IV, 280(Heft 82): 1374. 1923 ",Hieracium,,,
+wfo-1200135224,urn:lsid:ipni.org:names:77443104-1,Hieracium umbellatum var. macrocaulon,Wallr.,Sched. Crit. 425. 1822 ,Hieracium,,,
+wfo-1200135225,urn:lsid:ipni.org:names:77443105-1,Hieracium valdepilosum var. ramosissimum,Gaudin,Fl. Helv. 5: 98. 1829 ,Hieracium,,,
+wfo-1200135226,urn:lsid:ipni.org:names:77443107-1,Hieracium umbellatum var. serotinum,(Host) Koidz.,Bot. Mag. (Tokyo) 24: 95. 1910 ,Hieracium,,Asteraceae Hieracium serotinum Host,(Host)
+wfo-1200135227,urn:lsid:ipni.org:names:77443108-1,Hieracium umbellatum var. glabrum,Gray,Nat. Arr. Brit. Pl. 2: 424. 1822 ,Hieracium,,,
+wfo-1200142993,urn:lsid:ipni.org:names:77443112-1,Hieracium umbellatum var. gramineum,Gray,Nat. Arr. Brit. Pl. 2: 424. 1822 ,Hieracium,,,
+wfo-1200135229,urn:lsid:ipni.org:names:77443113-1,Hieracium villosum var. intermedium,Gaudin,Fl. Helv. 5: 97. 1829 ,Hieracium,,,
+wfo-1200135230,urn:lsid:ipni.org:names:77443114-1,Hieracium villosum var. morisianum,(Rchb.f.) P.Fourn.,Quatre Fl. France 1055. 1940 ,Hieracium,,Asteraceae Hieracium morisianum Rchb.f.,(Rchb.f.)
+wfo-1200135231,urn:lsid:ipni.org:names:77443117-1,Hieracium vulgatum var. ilmanum,Bornm. & Zahn,"Mitth. Thüring. Bot. Vereins n.f., 39: 28. 1930 ",Hieracium,,,
+wfo-1200135232,urn:lsid:ipni.org:names:77443118-1,Hieracium vulgatum var. lycopifoliiforme,Soest & Zahn,Ned. Kruidk. Arch. 1929: 121. ,Hieracium,,,
+wfo-1200135233,urn:lsid:ipni.org:names:77443119-1,Hieracium umbellatum var. arctophilum,Fr.,"Nova Acta Regiae Soc. Sci. Upsal. ser. 2, 14: 178. 1848 ",Hieracium,,,
+wfo-1200135234,urn:lsid:ipni.org:names:77443124-1,Hieracium wiesbaurianum var. ungulae-ferratae,Bornm. & Schack,"Mitth. Thüring. Bot. Vereins n.f., 41: 104. 1933 ",Hieracium,,,
+wfo-1200135235,urn:lsid:ipni.org:names:77443127-1,Hieracium umbellatum var. linearifolium,(DC.) Matsum.,Index Pl. Jap. 2(2): 651. 1912 ,Hieracium,,,(DC.)
+wfo-1200135236,urn:lsid:ipni.org:names:77443128-1,Hieracium vulgatum var. frutectorum,Brenner,Meddeland. Soc. Fauna Fl. Fenn. 18: 95. 1892 ,Hieracium,,,
+wfo-1200135237,urn:lsid:ipni.org:names:77443129-1,Hieracium variicolor var. suborbicans,Brenner,Acta Soc. Fauna Fl. Fenn. 25(6): 16. 1903 ,Hieracium,,,
+wfo-1200135238,urn:lsid:ipni.org:names:77443132-1,Hieracium virenticeps var. appendiculare,Norrl.,Acta Soc. Fauna Fl. Fenn. 36(4): 38. 1912 ,Hieracium,,,
+wfo-1200135239,urn:lsid:ipni.org:names:77443134-1,Hieracium villosum var. anomalum,Neilr.,Fl. Nied.-Oesterr. 1(2): 437. 1858 ,Hieracium,,,
+wfo-1200135240,urn:lsid:ipni.org:names:77443135-1,Hieracium vulgatum var. trebeanum,Bornm. & Zahn,"Mitth. Thüring. Bot. Vereins n.f., 39: 33. 1930 ",Hieracium,,,
+wfo-1200135241,urn:lsid:ipni.org:names:77443136-1,Hieracium variable var. angustilobum,Dahlst.,"Kongl. Svenska Vetensk. Acad. Handl. n.f., 26(3): 27. 1894 ",Hieracium,,,
+wfo-1200135242,urn:lsid:ipni.org:names:77443139-1,Hieracium villosum var. fuliginosum,A.Kern. ex Nägeli & Peter,Hierac. Mitt.-Eur. 2: 98. 1886 ,Hieracium,,,
+wfo-1200135243,urn:lsid:ipni.org:names:77443141-1,Hieracium vulgatum var. grandiceps,Brenner,Meddeland. Soc. Fauna Fl. Fenn. 18: 94. 1892 ,Hieracium,,,
+wfo-1200135244,urn:lsid:ipni.org:names:77443142-1,Hieracium umbellatum var. chrysophthalmum,Mérat,Nouv. Fl. Env. Paris 307. 1812 ,Hieracium,,,
+wfo-1200135246,urn:lsid:ipni.org:names:77443144-1,Hieracium vulgatum var. sciaphilum,R.Uechtr. ex Beck,Fl. Nieder-Österreich 1296. 1893 ,Hieracium,,,
+wfo-1200135247,urn:lsid:ipni.org:names:77443146-1,Hieracium vulgatum var. lanceifolium,Pau,Bol. Soc. Aragonesa Ci. Nat. 17: 154. 1918 ,Hieracium,,,
+wfo-1200135248,urn:lsid:ipni.org:names:77443147-1,Hieracium virenticeps var. virenticaule,Norrl.,Acta Soc. Fauna Fl. Fenn. 36(4): 38. 1912 ,Hieracium,,,
+wfo-1200135249,urn:lsid:ipni.org:names:77443148-1,Hieracium vulgatum var. delicatum,Pau ex Font Quer,Collect. Bot. (Barcelona) 1: 311. 1947 ,Hieracium,,,
+wfo-1200135250,urn:lsid:ipni.org:names:77443149-1,Hieracium vulgatum var. calvipedunculatum,Zahn,"Mitth. Thüring. Bot. Vereins n.f., 39: 36. 1930 ",Hieracium,,,
+wfo-1200135251,urn:lsid:ipni.org:names:77443150-1,Hieracium villosum var. sessilifolium,Gaud.,Syn. Fl. Germ. Helv. 683. 1836 ,Hieracium,,,
+wfo-1200135252,urn:lsid:ipni.org:names:77443151-1,Hieracium vulgatum var. laetiviride,Brenner,Meddeland. Soc. Fauna Fl. Fenn. 18: 95. 1892 ,Hieracium,,,
+wfo-1200135253,urn:lsid:ipni.org:names:77443152-1,Hieracium waldsteinii var. subpilosum,Murr & Zahn,Icon. Fl. Germ. Helv. 19(2): 112. 1907 ,Hieracium,,,
+wfo-1200135254,urn:lsid:ipni.org:names:77443153-1,Hieracium villosum var. bellidifolium,Froel.,Prodr. 7: 228. 1838 ,Hieracium,,,
+wfo-1200135255,urn:lsid:ipni.org:names:77443155-1,Hieracium vulgatum var. apricarium,Brenner,Meddeland. Soc. Fauna Fl. Fenn. 18: 94. 1892 ,Hieracium,,,
+wfo-1200135256,urn:lsid:ipni.org:names:77443156-1,Hieracium villosum var. nudum,Gren. & Godr.,Fl. Fr. 2: 357. 1850 ,Hieracium,,,
+wfo-1200135257,urn:lsid:ipni.org:names:77443157-1,Hieracium umbellatum var. leptocaulon,Wallr.,Sched. Crit. 425. 1822 ,Hieracium,,,
+wfo-1200135258,urn:lsid:ipni.org:names:77443158-1,Hieracium vulgatum var. sublachenalii,Zahn,Ned. Kruidk. Arch. 1929: 119. ,Hieracium,,,
+wfo-1200135259,urn:lsid:ipni.org:names:77443159-1,Hieracium villosum var. uniflorum,Gaudin,Fl. Helv. 5: 97. 1829 ,Hieracium,,,
+wfo-1200135260,urn:lsid:ipni.org:names:77443160-1,Hieracium vulgatum var. pseudumbraticola,Touton,Jahrb. Nassauischen Vereins Naturk. 76(2 Abh.): 9. 1924 ,Hieracium,,,
+wfo-1200142994,urn:lsid:ipni.org:names:77443162-1,Hieracium vulgatum var. argillaceum,(Jord.) Cout.,Fl. Portugal 679. 1913 ,Hieracium,,Asteraceae Hieracium argillaceum Jord.,(Jord.)
+wfo-1200135261,urn:lsid:ipni.org:names:77443163-1,Hieracium wiesbaurianum var. subbasicordatum,Zahn,"Mitth. Thüring. Bot. Vereins n.f., 39: 7. 1930 ",Hieracium,,,
+wfo-1200135262,urn:lsid:ipni.org:names:77443165-1,Hieracium vulgatum var. leniceps,Brenner,Acta Soc. Fauna Fl. Fenn. 13(1): 9. 1895 ,Hieracium,,,
+wfo-1200135263,urn:lsid:ipni.org:names:77443166-1,Hieracium vulgatum var. glandulosius,Brenner,Acta Soc. Fauna Fl. Fenn. 25(6): 12. 1903 ,Hieracium,,,
+wfo-1200135264,urn:lsid:ipni.org:names:77443169-1,Hieracium wiesbaurianum var. furcatum,Bornm. & Zahn,"Mitth. Thüring. Bot. Vereins n.f., 39: 7. 1930 ",Hieracium,,,
+wfo-1200135265,urn:lsid:ipni.org:names:77443170-1,Hieracium umbricola var. pinetorum,Brenner,Meddeland. Soc. Fauna Fl. Fenn. 34: 142. 1908 ,Hieracium,,,
 wfo-1200142998,urn:lsid:ipni.org:names:77443682-1,Hyoseris radiata var. baetica,(Kunze) Pau & Font Quer,Exsicc. (Iter Marocc.) 1928: n.° 426. 1929 ,Hyoseris,,Asteraceae Thlipsocarpus baeticus Kunze,(Kunze)
 wfo-1200135323,urn:lsid:ipni.org:names:77443692-1,Hyoseris radiata var. pusilla,Porta,Nuovo Giorn. Bot. Ital. 19: 311. 1887 ,Hyoseris,,,
 wfo-1200135340,urn:lsid:ipni.org:names:77443812-1,Hypochaeris maculata var. koritnicensis,Dörfl. & Hayek,Oesterr. Bot. Z. 70: 22. 1921 ,Hypochaeris,,,
@@ -271,4 +1198,6 @@ wfo-1200140912,urn:lsid:ipni.org:names:77477956-1,Tragopogon pratensis var. majo
 wfo-1200143643,urn:lsid:ipni.org:names:77477971-1,Tragopogon pratensis var. undulatus,Mérat,Nouv. Fl. Env. Paris 298. 1812 ,Tragopogon,,,
 wfo-1200141660,urn:lsid:ipni.org:names:77481641-1,Willemetia sedoides var. taurica,(Pall.) Moq.,"Ann. Sci. Nat., Bot. sér. 2, 1: 210. 1834 ",Willemetia,,,(Pall.)
 wfo-1200141667,urn:lsid:ipni.org:names:77481680-1,Willemetia sedoides var. ucranica,(Pall.) Moq.,"Ann. Sci. Nat., Bot. sér. 2, 1: 210. 1834 ",Willemetia,,,(Pall.)
+wfo-1200141766,urn:lsid:ipni.org:names:77482049-1,Hieracium stoloniferum subsp. fuciferum,Zahn,"Pflanzenr. IV, 280(Heft 82): 1251. 1923 ",Hieracium,,,
+wfo-1200141773,urn:lsid:ipni.org:names:77482076-1,Hieracium × tinctilingua subsp. schizocymum,Zahn,Hierac. Alp. Mar. 55. 1916 ,Hieracium,,,
 wfo-1200141990,urn:lsid:ipni.org:names:77482627-1,Leontodon autumnalis nothovar. ramosus,Sennen,Bol. Soc. Aragonesa Ci. Nat. 15: 440. 1916 ,Leontodon,,,

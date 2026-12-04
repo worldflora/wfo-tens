@@ -49,7 +49,7 @@ Commelinales executed at: 2026-11-17 10:42:06.025974 - Count: 4
 Dipsacales executed at: 2026-11-17 10:42:06.187070 - Count: 2
 PPG executed at: 2026-11-17 10:42:06.216161 - Count: 236
 Caryophyllales executed at: 2026-11-17 10:42:06.273195 - Count: 3402
-Cichorieae executed at: 2026-11-17 10:42:06.311141 - Count: 273
+Cichorieae executed at: 2026-11-17 10:42:06.311141 - Count: 1202
 Boraginales executed at: 2026-11-17 10:42:06.337233 - Count: 606
 Oxalidales executed at: 2026-11-17 10:42:06.360234 - Count: 5
 gct executed at: 2026-11-17 10:42:07.935360 - Count: 3957
