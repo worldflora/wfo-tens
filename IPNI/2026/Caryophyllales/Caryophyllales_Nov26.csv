@@ -1,0 +1,584 @@
+WFOID,IPNID,scientificName,authorship,namePublishedin,Family,nomenclaturalStatus,originalName,originalNameAuthor
+wfo-1000096755,urn:lsid:ipni.org:names:77484423-1,Stellaria baileyii,"Sindhu Arya, Harsh Singh & Rogimon",Phytotaxa 783(1): 77. 2026 [3 Nov 2026] ,Caryophyllaceae,,,
+wfo-1200145544,urn:lsid:ipni.org:names:77484466-1,Punotia lagopus subsp. malyana,(Rausch) Ostolaza,"Cactus Perú, ed. 2. 228. 2019 [Oct 2019] , as 'malyanus'",Cactaceae,,Cactaceae Tephrocactus malyanus Rausch,(Rausch)
+wfo-1200145545,urn:lsid:ipni.org:names:77484467-1,Espostoa calva subsp. cremnophila,(Hoxey) Ostolaza,"Cactus Perú, ed. 2. 312. 2019 [Oct 2019] ",Cactaceae,,Cactaceae Espostoa cremnophila Hoxey,(Hoxey)
+wfo-1200145546,urn:lsid:ipni.org:names:77484468-1,Loxanthocereus acanthurus subsp. canetensis,(Rauh & Backeb.) Ostolaza,"Cactus Perú, ed. 2. 364. 2019 [Oct 2019] ",Cactaceae,,Cactaceae Loxanthocereus canetensis Rauh & Backeb.,(Rauh & Backeb.)
+wfo-1200145556,urn:lsid:ipni.org:names:77484597-1,Acantholimon echinus f. distica,Mobayen,Rev. Taxon. Acanthol. 216. 1964 ,Plumbaginaceae,,,
+wfo-1200145557,urn:lsid:ipni.org:names:77484655-1,Acanthophyllum sarawschanicum f. coloratum,Preobr. ex Schischk.,"Fl. USSR 6: 799. 1936 , not validly publ.",Caryophyllaceae,,,
+wfo-1200145561,urn:lsid:ipni.org:names:77484998-1,Achyranthes aspera f. albida,Maire & Weiller,"Fl. Afrique N. 8: 219. 1962 , without a Latin descr.",Amaranthaceae,,,
+wfo-1200145563,urn:lsid:ipni.org:names:77485038-1,Achyranthes aspera f. annua,(Dinter) Cavaco,"Mém. Mus. Natl. Hist. Nat., B, Bot. 13: 122. 1962 ",Amaranthaceae,,Amaranthaceae Achyranthes annua Dinter,(Dinter)
+wfo-1200148253,urn:lsid:ipni.org:names:77485053-1,Achyranthes aspera f. viridescens,Suess.,"Occas. Pap. Bernice Pauahi Bishop Mus. 12(2): 5. 1936 , nom. illeg. homonym. post.",Amaranthaceae,,,
+wfo-1200145571,urn:lsid:ipni.org:names:77485301-1,Aellenia glauca f. reducta,Aellen,Verh. Naturf. Ges. Basel 61: 184. 1950 ,Chenopodiaceae,,,
+wfo-1200145576,urn:lsid:ipni.org:names:77485416-1,Agrostemma githago f. exilis,Bolzon,Bull. Soc. Bot. Ital. 1911: 56. ,Caryophyllaceae,,,
+wfo-1200145645,urn:lsid:ipni.org:names:77485885-1,Alsine recurva f. biguerrensis,Pau,Bol. Soc. Aragonesa Ci. Nat. 15: 63. 1916 ,Caryophyllaceae,,,
+wfo-1200145647,urn:lsid:ipni.org:names:77485891-1,Alternanthera bettzickiana f. typica,Voss,"Vilm. Blumengärtn., ed. 3. 1: 869. 1895 , not validly publ.",Amaranthaceae,,,
+wfo-1200145649,urn:lsid:ipni.org:names:77485893-1,Alsine biflora f. rosea,Montell,Memoranda Soc. Fauna Fl. Fenn. 21: 167. 1945 ,Caryophyllaceae,,,
+wfo-1200145652,urn:lsid:ipni.org:names:77485901-1,Alsine rubella f. glaberrima,Montell,Memoranda Soc. Fauna Fl. Fenn. 10: 381. 1935 ,Caryophyllaceae,,,
+wfo-1200145655,urn:lsid:ipni.org:names:77485904-1,Alsine procumbens f. angustifolia,Strobl,Oesterr. Bot. Z. 35: 213. 1885 ,Caryophyllaceae,,,
+wfo-1200145661,urn:lsid:ipni.org:names:77485914-1,Alsine austriaca f. grignensis,(Rchb.) Fiori,Fl. Anal. Italia 1: 343. 1898 ,Caryophyllaceae,,Caryophyllaceae Tryphane grignensis Rchb.,(Rchb.)
+wfo-1200148273,urn:lsid:ipni.org:names:77485915-1,Alsine lanceolata f. condensata,Bolzon,Bull. Soc. Bot. Ital. 1902: 28. ,Caryophyllaceae,,,
+wfo-1200145664,urn:lsid:ipni.org:names:77485920-1,Alsine graminifolia f. subglabra,Beck,Ann. K. K. Naturhist. Hofmus. 6: 324. 1891 ,Caryophyllaceae,,,
+wfo-1200145667,urn:lsid:ipni.org:names:77485925-1,Alsine graminifolia f. glaberrima,Vis.,Fl. Dalmat. 3: 178. 1852 ,Caryophyllaceae,,,
+wfo-1200145672,urn:lsid:ipni.org:names:77485939-1,Amaranthus hybridus f. acicularis,Suess.,Mitt. Bot. Staatssamml. München 1: 4. 1950 ,Amaranthaceae,,,
+wfo-1200145673,urn:lsid:ipni.org:names:77485952-1,Amaranthus caudatus f. oblongotepalus,Suess.,Mitt. Bot. Staatssamml. München 1: 71. 1951 ,Amaranthaceae,,,
+wfo-1200145676,urn:lsid:ipni.org:names:77485974-1,Amaranthus gangeticus f. splendens,Voss,"Vilm. Blumengärtn., ed. 3. 1: 868. 1895 ",Amaranthaceae,,,
+wfo-1200145679,urn:lsid:ipni.org:names:77485983-1,Amaranthus scleranthoides f. hoodensis,B.L.Rob. & Greenm.,"Amer. J. Sci. ser. 3, 50: 140. 1895 ",Amaranthaceae,,,
+wfo-1200148276,urn:lsid:ipni.org:names:77485997-1,Amaranthus caudatus f. alopecurus,(Moq.) Thell.,Syn. Mitteleur. Fl. 5(1): 234. 1914 ,Amaranthaceae,,Amaranthaceae Amaranthus caudatus L. var. alopecurus Moq.,(Moq.)
+wfo-1200145686,urn:lsid:ipni.org:names:77486001-1,Amaranthus angustifolius f. nanus,(Moq.) Thell.,Syn. Mitteleur. Fl. 5(1): 307. 1914 ,Amaranthaceae,,Amaranthaceae Amaranthus blitum L. var. nanus Moq.,(Moq.)
+wfo-1200145693,urn:lsid:ipni.org:names:77486016-1,Amaranthus blitum f. prostratus,Gaudin,Fl. Helv. 6: 147. 1830 ,Amaranthaceae,,,
+wfo-1200145722,urn:lsid:ipni.org:names:77486337-1,Arenaria stygia f. olympica,Stoj. & Jordanov,God. Sofiisk. Univ. Fiz.-Mat. Fak. 34: 174. 1938 ,Caryophyllaceae,,,
+wfo-1200145726,urn:lsid:ipni.org:names:77486354-1,Arenaria ciliata f. multicaulis-grandiflora,Gaudin,Fl. Helv. 3: 570. 1828 ,Caryophyllaceae,,,
+wfo-1200148284,urn:lsid:ipni.org:names:77486363-1,Arenaria ciliata f. multicaulis,(Wahlenb.) Bolzon,"Nuovo Giorn. Bot. Ital. n.s., 20: 304. 1913 ",Caryophyllaceae,,Caryophyllaceae Arenaria ciliata L. var. multicaulis Wahlenb.,(Wahlenb.)
+wfo-1200145730,urn:lsid:ipni.org:names:77486373-1,Arenaria cerastioides f. gracilis,Alleiz.,Herb. Alg. 8. 1922 ,Caryophyllaceae,,,
+wfo-1200148286,urn:lsid:ipni.org:names:77486386-1,Arenaria cerastioides f. prostrata,Pau,Exsicc. (Iter Marocc.) 1927: n.° 163. 1928 ,Caryophyllaceae,,,
+wfo-1200148288,urn:lsid:ipni.org:names:77486404-1,Arenaria grandiflora f. incrassata,(Lange) Rothm.,Bol. Real Soc. Esp. Hist. Nat. 34: 148. 1934 ,Caryophyllaceae,,Caryophyllaceae Arenaria incrassata Lange,(Lange)
+wfo-1200145735,urn:lsid:ipni.org:names:77486452-1,Armeria maritima f. conquensis,Bernis,Anales Inst. Bot. Cavanilles 14: 261. 1957 ,Plumbaginaceae,,,
+wfo-1200145740,urn:lsid:ipni.org:names:77486510-1,Armeria vulgaris f. bodamica,F.Petri,Gen. Armeriae 40. 1863 ,Plumbaginaceae,,,
+wfo-1200145741,urn:lsid:ipni.org:names:77486516-1,Armeria maritima f. originaria,Bernis,"Anales Inst. Bot. Cavanilles 11: 189. 1953 , not validly publ.",Plumbaginaceae,,,
+wfo-1200145742,urn:lsid:ipni.org:names:77486520-1,Armeria maritima f. spectabilis,Bernis,Anales Inst. Bot. Cavanilles 11: 189. 1953 ,Plumbaginaceae,,,
+wfo-1200148291,urn:lsid:ipni.org:names:77486522-1,Armeria alpina f. nana,Bolozon,Bull. Soc. Bot. Ital. 1910: 74. ,Plumbaginaceae,,,
+wfo-1200145784,urn:lsid:ipni.org:names:77486833-1,Atriplex tatarica f. sporadum,Halácsy,Consp. Fl. Graec. 3: 49. 1904 ,Chenopodiaceae,,,
+wfo-1200148298,urn:lsid:ipni.org:names:77486839-1,Atriplex patula f. macrodira,(Guss.) Bolzon,Bull. Soc. Bot. Ital. 1901: 77. ,Chenopodiaceae,,Chenopodiaceae Atriplex macrodira Guss.,(Guss.)
+wfo-1200145789,urn:lsid:ipni.org:names:77486871-1,Atriplex stocksii f. socotrana,(Vierh.) Vierh.,"Denkschr. Kaiserl. Akad. Wiss., Wien. Math.-Naturwiss. Kl. 71: 338. 1907 ",Chenopodiaceae,,Chenopodiaceae Atriplex socotrana Vierh.,(Vierh.)
+wfo-1200145790,urn:lsid:ipni.org:names:77486882-1,Atriplex dimorphostegia f. bracteosa,(Trautv.) Iljin,Fl. URSS 6: 72. 1936 ,Chenopodiaceae,,Chenopodiaceae Atriplex bracteosa Trautv.,(Trautv.)
+wfo-1200145793,urn:lsid:ipni.org:names:77486926-1,Behen vulgaris f. fallacinus,Gușul.,Fl. Republ. Popul. Român. 2: 664. 1953 ,Caryophyllaceae,,,
+wfo-1200145794,urn:lsid:ipni.org:names:77486959-1,Behen csereii f. elatior,Gușul.,Fl. Republ. Popul. Român. 2: 664. 1953 ,Caryophyllaceae,,,
+wfo-1200145796,urn:lsid:ipni.org:names:77486979-1,Behen csereii f. tenella,Gușul.,Fl. Republ. Popul. Român. 2: 664. 1953 ,Caryophyllaceae,,,
+wfo-1200145797,urn:lsid:ipni.org:names:77487030-1,Behen vulgaris f. intermedius,Gușul.,Fl. Republ. Popul. Român. 2: 664. 1953 ,Caryophyllaceae,,,
+wfo-1200145798,urn:lsid:ipni.org:names:77487033-1,Behen vulgaris f. grandifolius,Gușul.,Fl. Republ. Popul. Român. 2: 664. 1953 ,Caryophyllaceae,,,
+wfo-1200148302,urn:lsid:ipni.org:names:77487063-1,Beta vulgaris f. cicla,(L.) Backer,"Fl. Males., Ser. 1, Spermat. 4: 100. 1949 ",Chenopodiaceae,,Chenopodiaceae Beta vulgaris L. var. cicla L.,(L.)
+wfo-1200145799,urn:lsid:ipni.org:names:77487081-1,Beta vulgaris f. rapa,(Dumort.) Backer,"Fl. Males., Ser. 1, Spermat. 4: 100. 1949 ",Chenopodiaceae,,Chenopodiaceae Beta rapa Dumort.,(Dumort.)
+wfo-1200148306,urn:lsid:ipni.org:names:77487148-1,Bistorta vivipara f. roessleri,(Beck) Kitag.,Lin. Fl. Manshur. 176. 1939 ,Polygonaceae,,,(Beck)
+wfo-1200145817,urn:lsid:ipni.org:names:77487247-1,Bougainvillea patagonica f. microbracteata,Heimerl,"Denkschr. Kaiserl. Akad. Wiss., Wien. Math.-Naturwiss. Kl. 70: 122. 1901 ",Nyctaginaceae,,,
+wfo-1200145818,urn:lsid:ipni.org:names:77487262-1,Bougainvillea patagonica f. eubracteata,Heimerl,"Denkschr. Kaiserl. Akad. Wiss., Wien. Math.-Naturwiss. Kl. 70: 122. 1901 , not validly publ.",Nyctaginaceae,,,
+wfo-1200145820,urn:lsid:ipni.org:names:77487298-1,Bougainvillea spinosa f. parviflora,(Phil.) Heimerl,Annuaire Conserv. Jard. Bot. Genève 17: 233. 1913 ,Nyctaginaceae,,Nyctaginaceae Tricycla spinosa Cav. var. parviflora Phil.,(Phil.)
+wfo-1200145821,urn:lsid:ipni.org:names:77487305-1,Boerhavia diffusa f. subhirsuta,Heimerl,Bull. Herb. Boissier 5(App. 3): 67. 1897 ,Nyctaginaceae,,,
+wfo-1200145824,urn:lsid:ipni.org:names:77487314-1,Boerhavia schinzii f. villosa,Heimerl,Verh. Bot. Vereins Prov. Brandenburg 31: 223. 1890 ,Nyctaginaceae,,,
+wfo-1200145825,urn:lsid:ipni.org:names:77487316-1,Boerhavia schinzii f. angustata,Heimerl,Verh. Bot. Vereins Prov. Brandenburg 31: 223. 1890 ,Nyctaginaceae,,,
+wfo-1200148326,urn:lsid:ipni.org:names:77487812-1,Calligonum murex f. pallidum,Litv.,Spisok Rast. Gerb. Russk. Fl. Bot. Muz. Rossiisk. Akad. Nauk 8: 6. 1922 ,Polygonaceae,,,
+wfo-1200148368,urn:lsid:ipni.org:names:77489264-1,Cerastium alpinum f. lanatum,(Lam.) Bolzon,"Nuovo Giorn. Bot. Ital. n.s., 21: 178. 1914 ",Caryophyllaceae,,Caryophyllaceae Cerastium lanatum Lam.,(Lam.)
+wfo-1200145936,urn:lsid:ipni.org:names:77489245-1,Cerastium arvense f. glanduliferum,Vacc.,Cat. Pl. Vall. Aoste 86. 1904 ,Caryophyllaceae,,,
+wfo-1200148372,urn:lsid:ipni.org:names:77489321-1,Cerastium vagans f. fulvum,(Lowe) Möschl,Agron. Lusit. 13: 40. 1951 ,Caryophyllaceae,,Caryophyllaceae Cerastium vagans Lowe var. fulvum Lowe,(Lowe)
+wfo-1200148373,urn:lsid:ipni.org:names:77489338-1,Cerastium vulgatum f. glandulosum,Brenner,"Not. Sällsk. Fauna Fl. Fenn. Förh. 11(n.s. 8): 447. 1871 , nom. illeg. homonym. post.",Caryophyllaceae,,,
+wfo-1200145952,urn:lsid:ipni.org:names:77489293-1,Centemopsis kirkii f. intermedia,Suess.,Mitt. Bot. Staatssamml. München 1: 4. 1950 ,Amaranthaceae,,,
+wfo-1200145953,urn:lsid:ipni.org:names:77489297-1,Cerastium atlanticum f. longipedunculatum,Pau,Exsicc. (Iter Marocc.) 1929: n.° 126. 1930 ,Caryophyllaceae,,,
+wfo-1200145955,urn:lsid:ipni.org:names:77489306-1,Cerastium campanulatum f. ciliatum,Formánek,Verh. Naturf. Vereins Brünn 38: 224. 1900 ,Caryophyllaceae,,,
+wfo-1200145956,urn:lsid:ipni.org:names:77489309-1,Cerastium arvense f. canescens,Vacc.,Cat. Pl. Vall. Aoste 86. 1904 ,Caryophyllaceae,,,
+wfo-1200148374,urn:lsid:ipni.org:names:77489358-1,Cerastium dinaricum f. hekuravense,(Javorka) Niketić,Endem. Predst. Roda Cerastium JI Evr. 52. 2007 ,Caryophyllaceae,,Caryophyllaceae Cerastium hekuravense Javorka,(Javorka)
+wfo-1200145959,urn:lsid:ipni.org:names:77489323-1,Cerastium purpurascens f. ensifolium,Möschl,"Sitzungsber. Österr. Akad. Wiss., Math.-Naturwiss. Kl., Abt. 1, Biol. 175: 198. 1966 ",Caryophyllaceae,,,
+wfo-1200148375,urn:lsid:ipni.org:names:77489397-1,Cerastium pumilum f. crassifolium,Merino,Fl. Galicia 1: 242. 1909 ,Caryophyllaceae,,,
+wfo-1200145960,urn:lsid:ipni.org:names:77489348-1,Cerastium glutinosum f. pumilum,(Curtis) Bolzon,Bull. Soc. Bot. Ital. 1900: 282. ,Caryophyllaceae,,Caryophyllaceae Cerastium pumilum Curtis,(Curtis)
+wfo-1200148376,urn:lsid:ipni.org:names:77489410-1,Cerastium moesiacum f. adamovicii,(Velen.) Hayek,Repert. Spec. Nov. Regni Veg. Beih. 30(1): 207. 1924 ,Caryophyllaceae,,Caryophyllaceae Cerastium moesiacum Friv. var. adamovicii Velen.,(Velen.)
+wfo-1200145961,urn:lsid:ipni.org:names:77489359-1,Cerastium moesiacum f. thacium,Hayek,"Repert. Spec. Nov. Regni Veg. Beih. 30(1): 207. 1924 , nom. illeg. superfl.",Caryophyllaceae,,,
+wfo-1200145962,urn:lsid:ipni.org:names:77489393-1,Cerastium vulgare f. caespitosum,(Neuman) Neuman,Sver. Fl. 541. 1901 ,Caryophyllaceae,,Caryophyllaceae Cerastium vulgatum L. var. caespitosum Neuman,(Neuman)
+wfo-1200148377,urn:lsid:ipni.org:names:77489516-1,Chenopodium acuminatum f. ovatum,(Fenzl) Aellen,Fl. URSS 6: 56. 1936 ,Chenopodiaceae,,Chenopodiaceae Chenopodium acuminatum Willd. var. ovatum Fenzl,(Fenzl)
+wfo-1200145963,urn:lsid:ipni.org:names:77489398-1,Cerastium semidecandrum f. majus,Brenner,Not. Sällsk. Fauna Fl. Fenn. Förh. 11(n.s. 8): 447. 1871 ,Caryophyllaceae,,,
+wfo-1200145964,urn:lsid:ipni.org:names:77489406-1,Cerastium trigynum f. tetragynum,Bolzon,Bull. Soc. Bot. Ital. 1912: 84. ,Caryophyllaceae,,,
+wfo-1200145965,urn:lsid:ipni.org:names:77489408-1,Cerastium moesiacum f. dimoniei,Borza,Bot. Közlem. 12: 57. 1913 ,Caryophyllaceae,,,
+wfo-1200148379,urn:lsid:ipni.org:names:77489522-1,Chenopodium vulvaria f. microphyllum,(Moq.) Bolzon,"Nuovo Giorn. Bot. Ital. n.s., 20: 318. 1913 ",Chenopodiaceae,,Chenopodiaceae Chenopodium vulvaria L. var. microphyllum Moq.,(Moq.)
+wfo-1200145969,urn:lsid:ipni.org:names:77489518-1,Chenopodium hircinum f. lonchiphyllum,Murr,Syn. Mitteleur. Fl. 5(1): 85. 1914 ,Chenopodiaceae,,,
+wfo-1200148380,urn:lsid:ipni.org:names:77489524-1,Chenopodium album f. integrifolium,Wimm. & Grab.,Fl. Siles. 1: 237. 1827 ,Chenopodiaceae,,,
+wfo-1200145970,urn:lsid:ipni.org:names:77489521-1,Chenopodium glaucum f. paschale,Fuentes,"Bol. Mus. Nac. Hist. Nat., Santiago de Chile 5(2): 332. 1913 ",Chenopodiaceae,,,
+wfo-1200148381,urn:lsid:ipni.org:names:77489540-1,Chenopodium album f. viridescens,(St.-Amans) Regel,"Mém. Acad. Imp. Sci. Saint Pétersbourg, Sér. 7. 4(4): 122. 1861 ",Chenopodiaceae,,Chenopodiaceae Chenopodium album L. var. viridescens St.-Amans,(St.-Amans)
+wfo-1200148382,urn:lsid:ipni.org:names:77489563-1,Chenopodium rubrum f. nanum,Neuman,Bot. Not. 1896: 288. ,Chenopodiaceae,,,
+wfo-1200145971,urn:lsid:ipni.org:names:77489527-1,Chenopodium multifidum f. typicum,Aellen,"Amer. Midl. Naturalist 30: 49. 1943 , not validly publ.",Chenopodiaceae,,,
+wfo-1200145972,urn:lsid:ipni.org:names:77489528-1,Chenopodium album f. oblongifolium,Wimm. & Grab.,Fl. Siles. 1: 236. 1827 ,Chenopodiaceae,,,
+wfo-1200145978,urn:lsid:ipni.org:names:77489553-1,Chenopodium album f. pseudofilicifolium,Regel,"Mém. Acad. Imp. Sci. Saint Pétersbourg, Sér. 7. 4(4): 121. 1861 ",Chenopodiaceae,,,
+wfo-1200145982,urn:lsid:ipni.org:names:77489562-1,Chenopodium hircinum f. dubium,A.Ludw.,Syn. Mitteleur. Fl. 5(1): 86. 1914 ,Chenopodiaceae,,,
+wfo-1200145985,urn:lsid:ipni.org:names:77489581-1,Chenopodium polyspermum f. purpurascens,H.Post,Bot. Not. 1844: 142. ,Chenopodiaceae,,,
+wfo-1200145988,urn:lsid:ipni.org:names:77489603-1,Chenopodium album f. murorum,Wimm. & Grab.,Fl. Siles. 1: 236. 1827 ,Chenopodiaceae,,,
+wfo-1200148398,urn:lsid:ipni.org:names:77490056-1,Corispermum elongatum f. tenuifolium,(Maxim.) Regel,"Mém. Acad. Imp. Sci. Saint Pétersbourg, Sér. 7. 4(4): 122. 1861 ",Chenopodiaceae,,Chenopodiaceae Corispermum elongatum Bunge ex Maxim. var. tenuifolium Maxim.,(Maxim.)
+wfo-1200146028,urn:lsid:ipni.org:names:77490015-1,Corispermum leptopterum f. purpurascens,Iljin,Izv. Glavn. Bot. Sada S.S.S.R. 28: 654. 1929 ,Chenopodiaceae,,,
+wfo-1200146030,urn:lsid:ipni.org:names:77490024-1,Corispermum tibeticum f. undulatum,Iljin,Izv. Glavn. Bot. Sada S.S.S.R. 28: 644. 1929 ,Chenopodiaceae,,,
+wfo-1200146031,urn:lsid:ipni.org:names:77490032-1,Corispermum tibeticum f. integerrimum,Iljin,Izv. Glavn. Bot. Sada S.S.S.R. 28: 644. 1929 ,Chenopodiaceae,,,
+wfo-1200146034,urn:lsid:ipni.org:names:77490051-1,Corispermum hyssopifolium f. virgatum,F.Zimm.,Syn. Mitteleur. Fl. 5(1): 173. 1913 ,Chenopodiaceae,,,
+wfo-1200148401,urn:lsid:ipni.org:names:77490064-1,Corispermum elongatum f. intermedium,(Maxim.) Regel,"Mém. Acad. Imp. Sci. Saint Pétersbourg, Sér. 7. 4(4): 122. 1861 ",Chenopodiaceae,,Chenopodiaceae Corispermum elongatum Bunge ex Maxim. var. intermedium Maxim.,(Maxim.)
+wfo-1200148402,urn:lsid:ipni.org:names:77490089-1,Corispermum puberulum f. lissocarpum,(Kitag.) Kitag.,J. Jap. Bot. 34: 5. 1959 ,Chenopodiaceae,,Chenopodiaceae Corispermum puberulum Iljin var. lissocarpum Kitag.,(Kitag.)
+wfo-1200146039,urn:lsid:ipni.org:names:77490070-1,Corispermum membranaceum f. virgatum,Iljin,Izv. Glavn. Bot. Sada S.S.S.R. 28: 652. 1929 ,Chenopodiaceae,,,
+wfo-1200146040,urn:lsid:ipni.org:names:77490088-1,Corispermum aralo-caspicum f. apterum,Iljin,Izv. Glavn. Bot. Sada S.S.S.R. 28: 638. 1929 ,Chenopodiaceae,,,
+wfo-1200146041,urn:lsid:ipni.org:names:77490101-1,Corispermum aralo-caspicum f. gracile,Iljin,Izv. Glavn. Bot. Sada S.S.S.R. 28: 638. 1929 ,Chenopodiaceae,,,
+wfo-1200148426,urn:lsid:ipni.org:names:77490972-1,Dianthus chinensis f. heddewigii,(Hend. ex J.Dix) T.Moore,Proc. Roy. Hort. Soc. London 1: 313. 1860 ,Caryophyllaceae,,Caryophyllaceae Dianthus chinensis L. var. heddewigii Hend. ex J.Dix,(Hend. ex J.Dix)
+wfo-1200148427,urn:lsid:ipni.org:names:77490985-1,Dianthus attenuatus f. sabuletorum,(Willk.) Willk.,Linnaea 30: 90. 1859 ,Caryophyllaceae,,Caryophyllaceae Dianthus attenuatus Sm. var. sabuletorum Willk.,(Willk.)
+wfo-1200146126,urn:lsid:ipni.org:names:77490922-1,Dianthus hispanicus f. phyllolepis,Pau,Anales Soc. Esp. Hist. Nat. 27: 424. 1899 ,Caryophyllaceae,,,
+wfo-1200146127,urn:lsid:ipni.org:names:77490934-1,Dianthus serotinus f. dolomiticus,Novák,"Věstn. Ceské Společn. Nauk, Tř. Mat.-Přír. 1921-1922(2): 3. 1923 ",Caryophyllaceae,,,
+wfo-1200146128,urn:lsid:ipni.org:names:77490955-1,Dianthus hispanicus f. brachycalyx,Pau,Anales Soc. Esp. Hist. Nat. 27: 424. 1899 ,Caryophyllaceae,,,
+wfo-1200146129,urn:lsid:ipni.org:names:77490957-1,Dianthus attenuatus f. brachyphyllus,Willk.,Linnaea 30: 91. 1859 ,Caryophyllaceae,,,
+wfo-1200146130,urn:lsid:ipni.org:names:77490961-1,Dianthus attenuatus f. sclerophyllus,Willk.,Linnaea 30: 90. 1859 ,Caryophyllaceae,,,
+wfo-1200146131,urn:lsid:ipni.org:names:77490970-1,Dianthus carthusianorum f. pumilus,Vacc.,Cat. Pl. Vall. Aoste 61. 1904 ,Caryophyllaceae,,,
+wfo-1200146133,urn:lsid:ipni.org:names:77490982-1,Dianthus chinensis f. imperialis,T.Moore,Proc. Roy. Hort. Soc. London 1: 313. 1860 ,Caryophyllaceae,,,
+wfo-1200146134,urn:lsid:ipni.org:names:77490989-1,Dianthus multiceps f. notabilis,Sennen,"Bol. Soc. Aragonesa Ci. Nat. 25: 207. 1926 , nom. nud.",Caryophyllaceae,,,
+wfo-1200146135,urn:lsid:ipni.org:names:77491003-1,Dianthus attenuatus f. leptophyllus,Willk.,Linnaea 30: 91. 1859 ,Caryophyllaceae,,,
+wfo-1200148446,urn:lsid:ipni.org:names:77491207-1,Echinocereus enneacanthus f. carnosus,(Rümpler) K.Schum. ex Schelle,Handb. Kakteenkult. 126. 1907 ,Cactaceae,,Cactaceae Echinocereus carnosus Rümpler,(Rümpler)
+wfo-1200148449,urn:lsid:ipni.org:names:77491257-1,Echinopsilon sedoides f. tauricus,(Pall.) Iljin,Fl. RSS Ucr. 4: 351. 1952 ,Chenopodiaceae,,Chenopodiaceae Suaeda sedifolia Pall. var. taurica Pall.,(Pall.)
+wfo-1200146168,urn:lsid:ipni.org:names:77491248-1,Drymaria laxiflora f. pauciflora,Kuntze,Revis. Gen. Pl. 1: 50. 1891 ,Caryophyllaceae,,,
+wfo-1200148452,urn:lsid:ipni.org:names:77491287-1,Echinopsilon sedoides f. ucranicus,(Pall.) Iljin,Fl. RSS Ucr. 4: 351. 1952 ,Chenopodiaceae,,Chenopodiaceae Suaeda sedifolia Pall. var. ucranica Pall.,(Pall.)
+wfo-1200146187,urn:lsid:ipni.org:names:77491640-1,Eriocactus leninghausii f. apelii,Heinrich,Kakteenkunde 1940: 1. ,Cactaceae,,,
+wfo-1200148485,urn:lsid:ipni.org:names:77492380-1,Frankenia pulverulenta f. corymbosa,Batt.,Fl. Algérie Dicot.: 107. 1888 ,Frankeniaceae,,,
+wfo-1200148487,urn:lsid:ipni.org:names:77492812-1,Goniolimon speciosum f. alpinum,Herder,Bull. Soc. Imp. Naturalistes Moscou 41(I): 396. 1868 ,Plumbaginaceae,,,
+wfo-1200146228,urn:lsid:ipni.org:names:77492354-1,Frankenia hirsuta f. tomentosa,Merino,Fl. Galicia 1: 192. 1905 ,Frankeniaceae,,,
+wfo-1200148489,urn:lsid:ipni.org:names:77493083-1,Gypsophila perfoliata f. latifolia,(Maxim.) Regel,"Mém. Acad. Imp. Sci. Saint Pétersbourg, Sér. 7. 4(4): 26. 1861 ",Caryophyllaceae,,Caryophyllaceae Gypsophila perfoliata L. var. latifolia Maxim.,(Maxim.)
+wfo-1200148490,urn:lsid:ipni.org:names:77493088-1,Gypsophila spergulifolia f. serbica,Griseb.,Mem. Reale Ist. Veneto Sci. 15: 15. 1870 ,Caryophyllaceae,,,
+wfo-1200146250,urn:lsid:ipni.org:names:77493057-1,Gypsophila spergulifolia f. albanica,Griseb.,"Mem. Reale Ist. Veneto Sci. 15: 15. 1870 , not validly publ.",Caryophyllaceae,,,
+wfo-1200146259,urn:lsid:ipni.org:names:77493323-1,Hermbstaedtia elegans f. bilobata,Suess.,Mitt. Bot. Staatssamml. München 1: 192. 1953 ,Amaranthaceae,,,
+wfo-1200146263,urn:lsid:ipni.org:names:77493351-1,Hermbstaedtia elegans f. irregularis,Suess.,Mitt. Bot. Staatssamml. München 1: 192. 1953 ,Amaranthaceae,,,
+wfo-1200146334,urn:lsid:ipni.org:names:77493572-1,Holosteum umbellatum f. praecox,Bolzon,Bull. Soc. Bot. Ital. 1912: 81. ,Caryophyllaceae,,,
+wfo-1200148542,urn:lsid:ipni.org:names:77494328-1,Kochia scoparia f. littorea,(Makino) Kitam.,Acta Phytotax. Geobot. 20: 206. 1962 ,Chenopodiaceae,,Chenopodiaceae Kochia scoparia (L.) Schrad. var. littorea Makino,(Makino)
+wfo-1200146443,urn:lsid:ipni.org:names:77494291-1,Kochia prostrata f. humifusa,Krylov,Fl. Zapadnoi Sibiri 4: 916. 1930 ,Chenopodiaceae,,,
+wfo-1200148569,urn:lsid:ipni.org:names:77495110-1,Loeflingia hispanica f. pentandra,(Cav.) Batt.,Fl. Algérie Dicot.: 163. 1888 ,Caryophyllaceae,,Caryophyllaceae Loeflingia pentandra Cav.,(Cav.)
+wfo-1200148570,urn:lsid:ipni.org:names:77495111-1,Loeflingia hispanica f. faurei,(Maire) Maire,Fl. Afrique N. 9: 86. 1963 ,Caryophyllaceae,,Caryophyllaceae Loeflingia hispanica L. var. faurei Maire,(Maire)
+wfo-1200148571,urn:lsid:ipni.org:names:77495127-1,Loeflingia hispanica f. saharae,(Batt.) Maire,Fl. Afrique N. 9: 85. 1963 ,Caryophyllaceae,,Caryophyllaceae Loeflingia hispanica L. var. saharae Batt.,(Batt.)
+wfo-1200148573,urn:lsid:ipni.org:names:77495339-1,Lychnis miqueliana f. plena,(Makino) Okuyama,J. Jap. Bot. 30: 43. 1955 ,Caryophyllaceae,,Caryophyllaceae Lychnis miqueliana Rohrb. var. plena Makino,(Makino)
+wfo-1200146505,urn:lsid:ipni.org:names:77495310-1,Lychnis miqueliana f. argyrata,M.Mizush.,J. Jap. Bot. 30: 95. 1955 ,Caryophyllaceae,,,
+wfo-1200146506,urn:lsid:ipni.org:names:77495317-1,Lychnis flos-cuculi f. micropetala,Neuman,Bot. Not. 1896: 89. ,Caryophyllaceae,,,
+wfo-1200146508,urn:lsid:ipni.org:names:77495380-1,Lychnis flos-cuculi f. nana,Bolzon,Bull. Soc. Bot. Ital. 1908: 6. ,Caryophyllaceae,,,
+wfo-1200146509,urn:lsid:ipni.org:names:77495384-1,Lychnis alba f. obtusifolia,Cuatrec.,Cavanillesia 3: 14. 1930 ,Caryophyllaceae,,,
+wfo-1200146544,urn:lsid:ipni.org:names:77495695-1,Melandrium platyphyllum f. involucrata,(Franch.) Hand.-Mazz.,Symb. Sin. 7: 204. 1929 ,Caryophyllaceae,,,(Franch.)
+wfo-1200146545,urn:lsid:ipni.org:names:77495712-1,Melandrium keiskei f. albescens,(Takeda) Honda,Nom. Pl. Japonic. 510. 1939 ,Caryophyllaceae,,,(Takeda)
+wfo-1200146546,urn:lsid:ipni.org:names:77495756-1,Melandrium keiskei f. leucanthum,(Takeda) T.Yamaz.,J. Jap. Bot. 30: 94. 1955 ,Caryophyllaceae,,,(Takeda)
+wfo-1200146550,urn:lsid:ipni.org:names:77496177-1,Minuartia rupestris f. usneoides,(Rchb.) Schinz & Thell.,"Fl. Schweiz Exkurs., ed. 3. 2: 107. 1914 ",Caryophyllaceae,,Caryophyllaceae Sabulina lanceolata Rchb. var. usneoides Rchb.,(Rchb.)
+wfo-1200146555,urn:lsid:ipni.org:names:77496207-1,Minuartia geniculata f. villosissima,Faure & Maire,Bull. Soc. Hist. Nat. Afrique N. 29: 410. 1938 ,Caryophyllaceae,,,
+wfo-1200146557,urn:lsid:ipni.org:names:77496213-1,Moehringia ciliata f. polygonoides,(Wulfen) Bolzon,"Nuovo Giorn. Bot. Ital. n.s., 21: 178. 1914 ",Caryophyllaceae,,Caryophyllaceae Arenaria polygonoides Wulfen,(Wulfen)
+wfo-1200146558,urn:lsid:ipni.org:names:77496216-1,Montia fontana f. spathulata,H.Lindb.,Meddeland. Soc. Fauna Fl. Fenn. 27: 21. 1901 ,Portulacaceae,,,
+wfo-1200146559,urn:lsid:ipni.org:names:77496223-1,Minuartia procumbens f. glaucovirens,H.Lindb.,"Acta Soc. Sci. Fenn., Ser. B, Opera Biol. 1(2): 46. 1932 ",Caryophyllaceae,,,
+wfo-1200148583,urn:lsid:ipni.org:names:77496254-1,Minuartia macrocarpa f. yezoalpina,(H.Hara) Inagaki & Toyok.,Rep. Taisetsuzan Inst. Sci. 1: 7. 1962 ,Caryophyllaceae,,Caryophyllaceae Minuartia macrocarpa Ostenf. var. yezoalpina H.Hara,(H.Hara)
+wfo-1200146561,urn:lsid:ipni.org:names:77496244-1,Minuartia geniculata f. filifolia,Caball.,Discurso Apertura Curso Acad. 1935-1936: 79. ,Caryophyllaceae,,,
+wfo-1200146562,urn:lsid:ipni.org:names:77496247-1,Minuartia tenuifolia f. laevipes,Faure & Maire,Bull. Soc. Hist. Nat. Afrique N. 29: 410. 1938 ,Caryophyllaceae,,,
+wfo-1200148585,urn:lsid:ipni.org:names:77496259-1,Mirabilis jalapa f. dichlamydomorpha,(Makino) Hiyama,J. Jap. Bot. 36: 62. 1961 ,Nyctaginaceae,,Nyctaginaceae Mirabilis jalapa L. var. dichlamydomorpha Makino,(Makino)
+wfo-1200148586,urn:lsid:ipni.org:names:77496272-1,Minuartia setacea f. puberula,Kleopow,Sched. Herb. Fl. Ucr. 1: 12. 1934 ,Caryophyllaceae,,,
+wfo-1200148597,urn:lsid:ipni.org:names:77496426-1,Noaea mucronata f. humilis,(Boiss.) Aellen,Mitt. Basler Bot. Ges. 1(1): 12. 1953 ,Chenopodiaceae,,Chenopodiaceae Noaea spinosissima Moq. var. humilis Boiss.,(Boiss.)
+wfo-1200146610,urn:lsid:ipni.org:names:77497116-1,Oxygonum alatum f. subcarnosum,Schinz,"Bull. Herb. Boissier sér. 2, 1: 871. 1901 ",Polygonaceae,,,
+wfo-1200146612,urn:lsid:ipni.org:names:77497119-1,Oxygonum alatum f. pinnatificum,Schinz,"Bull. Herb. Boissier sér. 2, 1: 871. 1901 ",Polygonaceae,,,
+wfo-1200146613,urn:lsid:ipni.org:names:77497127-1,Oxygonum alatum f. latelanceolatum,Schinz,"Bull. Herb. Boissier sér. 2, 1: 871. 1901 ",Polygonaceae,,,
+wfo-1200146617,urn:lsid:ipni.org:names:77497156-1,Oxygonum alatum f. linearilanceolatum,Schinz,"Bull. Herb. Boissier sér. 2, 1: 871. 1901 ",Polygonaceae,,,
+wfo-1200148626,urn:lsid:ipni.org:names:77497480-1,Persicaria longiseta f. albiflora,(Honda) Masam.,"Sci. Rep. Kanazawa Univ., Biol. 2(2): 79. 1954 ",Polygonaceae,,Polygonaceae Persicaria blumei (Meisn.) H.Gross var. albiflora Honda,(Honda)
+wfo-1200148628,urn:lsid:ipni.org:names:77497507-1,Persicaria amphibia f. terrestris,(Leyss.) Kitag.,Rep. Exped. Manchoukuo Sect. IV 4: 76. 1936 ,Polygonaceae,,Polygonaceae Polygonum amphibium L. var. terrestre Leyss.,(Leyss.)
+wfo-1200146665,urn:lsid:ipni.org:names:77497474-1,Pfaffia laurifolia f. denticulata,O.Stützer,Repert. Spec. Nov. Regni Veg. Beih. 88: 11. 1935 ,Amaranthaceae,,,
+wfo-1200146667,urn:lsid:ipni.org:names:77497486-1,Persicaria hydropiper f. angustissima,(Makino) Araki,J. Jap. Bot. 27: 257. 1952 ,Polygonaceae,,,(Makino)
+wfo-1200146669,urn:lsid:ipni.org:names:77497493-1,Persicaria yokusaiana f. albiflora,(Iwata) H.Hara,J. Jap. Bot. 17: 338. 1941 ,Polygonaceae,,Polygonaceae Persicaria posumbu (Buch.-Ham. ex D.Don) H.Gross var. albiflora Iwata,(Iwata)
+wfo-1200146670,urn:lsid:ipni.org:names:77497501-1,Persicaria posumbu f. stenophylla,(Makino) H.Hara,Fl. E. Himalaya 634. 1966 ,Polygonaceae,,Polygonaceae Polygonum yokusaianum Makino var. stenophyllum Makino,(Makino)
+wfo-1200146671,urn:lsid:ipni.org:names:77497509-1,Persicaria nepalensis f. adenothrix,(Nakai) Hiyama,J. Jap. Bot. 37: 96. 1962 ,Polygonaceae,,Polygonaceae Polygonum alatum (D.Don) Buch.-Ham. ex Spreng. var. adenothrix Nakai,(Nakai)
+wfo-1200146672,urn:lsid:ipni.org:names:77497510-1,Persicaria pubescens f. macrantha,M.Mizush.,J. Jap. Bot. 33: 145. 1958 ,Polygonaceae,,,
+wfo-1200146673,urn:lsid:ipni.org:names:77497511-1,Persicaria erectominor f. viridiflora,I.Ito,J. Jap. Bot. 31: 177. 1956 ,Polygonaceae,,,
+wfo-1200146674,urn:lsid:ipni.org:names:77497512-1,Persicaria longiseta f. brevifolia,(Makino) Hiyama,J. Jap. Bot. 37: 28. 1962 ,Polygonaceae,,Polygonaceae Polygonum blumei Meisn. var. brevifolium Makino,(Makino)
+wfo-1200146675,urn:lsid:ipni.org:names:77497514-1,Persicaria conspicua f. macrantha,(Makino) Hiyama,J. Jap. Bot. 37: 29. 1962 ,Polygonaceae,,Polygonaceae Polygonum japonicum Meisn. var. macranthum Makino,(Makino)
+wfo-1200146676,urn:lsid:ipni.org:names:77497515-1,Persicaria longiseta f. divaricatiramosa,Hiyama,J. Jap. Bot. 37: 28. 1962 ,Polygonaceae,,,
+wfo-1200146677,urn:lsid:ipni.org:names:77497519-1,Persicaria sieboldii f. viridialba,Honda,Bot. Mag. (Tokyo) 53: 100. 1939 ,Polygonaceae,,,
+wfo-1200146678,urn:lsid:ipni.org:names:77497524-1,Persicaria sieboldii f. pilosa,H.Hara,J. Jap. Bot. 9: 126. 1933 ,Polygonaceae,,,
+wfo-1200148633,urn:lsid:ipni.org:names:77497552-1,Persicaria yokusaiana f. stenophylla,(Makino) Hiyama,J. Jap. Bot. 37: 29. 1962 ,Polygonaceae,,Polygonaceae Polygonum yokusaianum Makino var. stenophyllum Makino,(Makino)
+wfo-1200148634,urn:lsid:ipni.org:names:77497557-1,Persicaria hydropiper f. scabrida,(H.Hara) Hiyama,J. Jap. Bot. 37: 95. 1962 ,Polygonaceae,,Polygonaceae Persicaria hydropiper (L.) Delarbre var. scabrida H.Hara,(H.Hara)
+wfo-1200146679,urn:lsid:ipni.org:names:77497541-1,Persicaria sagittata f. tomentosa,(H.Hara) H.Hara,"J. Fac. Sci. Univ. Tokyo, Sect. 3, Bot. 6(2): 38. 1952 ",Polygonaceae,,Polygonaceae Persicaria sieboldii Ohki var. tomentosa H.Hara,(H.Hara)
+wfo-1200146680,urn:lsid:ipni.org:names:77497545-1,Persicaria sagittata f. pilosa,(H.Hara) H.Hara,"J. Fac. Sci. Univ. Tokyo, Sect. 3, Bot. 6(2): 38. 1952 ",Polygonaceae,,,(H.Hara)
+wfo-1200148635,urn:lsid:ipni.org:names:77497560-1,Persicaria pubescens f. acuminata,(Franch. & Sav.) Hiyama,J. Jap. Bot. 37: 96. 1962 ,Polygonaceae,,Polygonaceae Polygonum hydropiper L. var. acuminatum Franch. & Sav.,(Franch. & Sav.)
+wfo-1200146681,urn:lsid:ipni.org:names:77497551-1,Persicaria hydropiper f. viridis,Araki,J. Jap. Bot. 27: 258. 1952 ,Polygonaceae,,,
+wfo-1200148659,urn:lsid:ipni.org:names:77498382-1,Polygonum lapathifolium f. nodosum,(Pers.) Regel,"Mém. Acad. Imp. Sci. Saint Pétersbourg, Sér. 7. 4(4): 125. 1861 ",Polygonaceae,,Polygonaceae Polygonum nodosum Pers.,(Pers.)
+wfo-1200148660,urn:lsid:ipni.org:names:77498409-1,Polygonum aviculare f. erectum,(L.) Regel,"Mém. Acad. Imp. Sci. Saint Pétersbourg, Sér. 7. 4(4): 127. 1861 , nom. illeg. homonym. post.",Polygonaceae,,Polygonaceae Polygonum erectum L.,(L.)
+wfo-1200148661,urn:lsid:ipni.org:names:77498439-1,Polygonum amphibium f. aquaticum,(Leyss.) Regel,"Mém. Acad. Imp. Sci. Saint Pétersbourg, Sér. 7. 4(4): 124. 1861 ",Polygonaceae,,Polygonaceae Polygonum amphibium L. var. aquaticum Leyss.,(Leyss.)
+wfo-1200148662,urn:lsid:ipni.org:names:77498442-1,Polygonum aviculare f. littorale,Lindm.,"Bot. Not. 1896: 75. , nom. illeg.",Polygonaceae,,,
+wfo-1200148663,urn:lsid:ipni.org:names:77498443-1,Polygonum cuspidatum f. compactum,(Hook.f.) Nakai,J. Coll. Sci. Imp. Univ. Tokyo 31: 173. 1911 ,Polygonaceae,,Polygonaceae Polygonum compactum Hook.f.,(Hook.f.)
+wfo-1200148664,urn:lsid:ipni.org:names:77498459-1,Polygonum amphibium f. terrestre,(Leyss.) Regel,"Mém. Acad. Imp. Sci. Saint Pétersbourg, Sér. 7. 4(4): 124. 1861 ",Polygonaceae,,Polygonaceae Polygonum amphibium L. var. terrestre Leyss.,(Leyss.)
+wfo-1200146815,urn:lsid:ipni.org:names:77498372-1,Polygonum aviculare f. rigidum,J.G.Laurell,Bot. Not. 1898: 100. ,Polygonaceae,,,
+wfo-1200148666,urn:lsid:ipni.org:names:77498474-1,Portulaca grandiflora f. aurantiaca,(Sweet) Kuntze,Revis. Gen. Pl. 3(2): 15. 1898 ,Portulacaceae,,Portulacaceae Portulaca grandiflora Hook. var. aurantiaca Sweet,(Sweet)
+wfo-1200146817,urn:lsid:ipni.org:names:77498384-1,Polygonum polymorphum f. glabrescens,Takeda,Bot. Mag. (Tokyo) 24: 176. 1910 ,Polygonaceae,,,
+wfo-1200146818,urn:lsid:ipni.org:names:77498390-1,Polygonum convolvulus f. filiformis,Bolzon,"Nuovo Giorn. Bot. Ital. n.s., 20: 318. 1913 ",Polygonaceae,,,
+wfo-1200146819,urn:lsid:ipni.org:names:77498391-1,Polygonum amphibium f. serrulatum,H.Rosend.,Bot. Not. 1892: 206. ,Polygonaceae,,,
+wfo-1200146820,urn:lsid:ipni.org:names:77498398-1,Polygonum divaricatum f. scabridum,Regel,"Mém. Acad. Imp. Sci. Saint Pétersbourg, Sér. 7. 4(4): 125. 1861 ",Polygonaceae,,,
+wfo-1200148668,urn:lsid:ipni.org:names:77498488-1,Polygonum strigosum f. sanguineum,(Peter) Peter,Repert. Spec. Nov. Regni Veg. Beih. 40(2): 189. 1932 ,Polygonaceae,,Polygonaceae Polygonum strigosum R.Br. var. sanguineum Peter,(Peter)
+wfo-1200146823,urn:lsid:ipni.org:names:77498419-1,Polygonum polymorphum f. glaberrimum,Takeda,Bot. Mag. (Tokyo) 24: 176. 1910 ,Polygonaceae,,,
+wfo-1200146825,urn:lsid:ipni.org:names:77498432-1,Polygonum lapathifolium f. maximum,Regel,"Mém. Acad. Imp. Sci. Saint Pétersbourg, Sér. 7. 4(4): 124. 1861 ",Polygonaceae,,,
+wfo-1200146826,urn:lsid:ipni.org:names:77498434-1,Polygonum longisetum f. albiflorum,(Honda) Ohwi,Bull. Natl. Sci. Mus. Tokyo 33: 71. 1953 ,Polygonaceae,,Polygonaceae Persicaria blumei (Meisn.) H.Gross var. albiflora Honda,(Honda)
+wfo-1200148670,urn:lsid:ipni.org:names:77498504-1,Polygonum tomentosum f. angustifolium,De Wild.,Contr. Fl. Katanga Suppl. 3: 103. 1930 ,Polygonaceae,,,
+wfo-1200146827,urn:lsid:ipni.org:names:77498447-1,Polygonum debile f. purpurea,N.Yonez.,J. Phytogeogr. Taxon. 33: 56. 1985 ,Polygonaceae,,,
+wfo-1200146828,urn:lsid:ipni.org:names:77498449-1,Polygonum sagittatum f. luxurians,Korsh.,Trudy Imp. S.-Peterburgsk. Bot. Sada 12: 383. 1892 ,Polygonaceae,,,
+wfo-1200146829,urn:lsid:ipni.org:names:77498458-1,Polygonum pacificum f. velutinum,(Kitag.) Kitag.,Neolin. Fl. Manshur. 229. 1979 ,Polygonaceae,,Polygonaceae Bistorta pacifica Kom. f. velutina Kitag.,(Kitag.)
+wfo-1200146830,urn:lsid:ipni.org:names:77498461-1,Polygonum hydropiper f. angustissimum,Makino,Bot. Mag. (Tokyo) 17: 149. 1903 ,Polygonaceae,,,
+wfo-1200146832,urn:lsid:ipni.org:names:77498464-1,Polycarpaea corymbosa f. intermedia,Balle,"Fl. Congo Belge 2: 147. 1951 , without a Latin descr.",Caryophyllaceae,,,
+wfo-1200146834,urn:lsid:ipni.org:names:77498468-1,Polygonum polymorphum f. pilosum,Takeda,Bot. Mag. (Tokyo) 24: 176. 1910 ,Polygonaceae,,,
+wfo-1200146835,urn:lsid:ipni.org:names:77498470-1,Polygonum polymorphum f. pubescens,Takeda,Bot. Mag. (Tokyo) 24: 176. 1910 ,Polygonaceae,,,
+wfo-1200146837,urn:lsid:ipni.org:names:77498480-1,Polygonum serrulatum f. polystachyum,Peter,Repert. Spec. Nov. Regni Veg. Beih. 40(2): 189. 1932 ,Polygonaceae,,,
+wfo-1200146838,urn:lsid:ipni.org:names:77498481-1,Polygonum viviparum f. nanum,Bolzon,Bull. Soc. Bot. Ital. 1910: 74. ,Polygonaceae,,,
+wfo-1200146839,urn:lsid:ipni.org:names:77498482-1,Polygonum viviparum f. roessleri,Beck,Icon. Fl. Germ. Helv. 24: 84. 1907 ,Polygonaceae,,,
+wfo-1200148683,urn:lsid:ipni.org:names:77500129-1,Pseudostellaria heterophylla f. puberula,(Ohwi) Mizush.,Bull. Bot. Surv. India 7: 67. 1956 ,Caryophyllaceae,,Caryophyllaceae Pseudostellaria heterophylla (Miq.) Pax var. puberula Ohwi,(Ohwi)
+wfo-1200146858,urn:lsid:ipni.org:names:77500100-1,Psilotrichum africanum f. intermedium,Suess.,Mitt. Bot. Staatssamml. München 1: 7. 1950 ,Amaranthaceae,,,
+wfo-1200148715,urn:lsid:ipni.org:names:77500685-1,Reynoutria japonica f. hastata,"(Honda, Nakai & N.Ui) Hiyama",J. Jap. Bot. 36: 95. 1961 ,Polygonaceae,,Polygonaceae Reynoutria japonica Houtt. var. hastata (Nakai ex N.Ui) Honda,"(Honda, Nakai & N.Ui)"
+wfo-1200146938,urn:lsid:ipni.org:names:77500696-1,Reynoutria japonica f. rosea,Satomi,J. Geobot. 11: 52. 1962 ,Polygonaceae,,,
+wfo-1200146943,urn:lsid:ipni.org:names:77500728-1,Reaumuria hypericoides f. hyrcanica,(Jaub. & Spach) Regel & Mlok.,Fl. Caucas. Crit. 3(9): 80. 1906 ,Tamaricaceae,,Tamaricaceae Reaumuria hyrcanica Jaub. & Spach,(Jaub. & Spach)
+wfo-1200146989,urn:lsid:ipni.org:names:77500832-1,Rheum palmatum f. rubiflorum,Stapf,Bot. Mag. 153: t. 9200. 1927 ,Polygonaceae,,,
+wfo-1200148797,urn:lsid:ipni.org:names:77503575-1,Sagina linnaei f. macrocarpa,(Rchb.) Unknown,Fl. Anal. Italia 1(2): 340. 1898 ,Caryophyllaceae,,Caryophyllaceae Spergella macrocarpa Rchb.,(Rchb.)
+wfo-1200148798,urn:lsid:ipni.org:names:77503595-1,Sagina apetala f. capillaris,Lange,Vidensk. Meddel. Naturhist. Foren. Kjøbenhavn 1864: 299. 1865 ,Caryophyllaceae,,,
+wfo-1200148799,urn:lsid:ipni.org:names:77503600-1,Rumex acetosella f. multifidus,(L.) Murb.,Bot. Not. 1899: 41. ,Polygonaceae,,Polygonaceae Rumex multifidus L.,(L.)
+wfo-1200148800,urn:lsid:ipni.org:names:77503602-1,Rumex scutatus f. glaucus,(Jacq.) Bolzon,Bull. Soc. Bot. Ital. 1911: 55. ,Polygonaceae,,Polygonaceae Rumex glaucus Jacq.,(Jacq.)
+wfo-1200148801,urn:lsid:ipni.org:names:77503607-1,Sagina apetala f. obtusisepala,Thell.,Bull. Géogr. Bot. 24: 8. 1915 ,Caryophyllaceae,,,
+wfo-1200148802,urn:lsid:ipni.org:names:77503626-1,Sagina apetala f. ciliata,(Fries) Bolzon,Bull. Soc. Bot. Ital. 1900: 282. ,Caryophyllaceae,,Caryophyllaceae Sagina ciliata Fries,(Fries)
+wfo-1200148803,urn:lsid:ipni.org:names:77503630-1,Sagina procumbens f. bryoides,(Froel. ex Rchb.) Unknown,Fl. Anal. Italia 1(2): 340. 1898 ,Caryophyllaceae,,Caryophyllaceae Sagina bryoides Froel. ex Rchb.,(Froel. ex Rchb.)
+wfo-1200147103,urn:lsid:ipni.org:names:77503560-1,Sagina maritima f. brachyphylla,Holmb.,Bot. Not. 1900: 71. ,Caryophyllaceae,,,
+wfo-1200147104,urn:lsid:ipni.org:names:77503561-1,Rumex obtusifolius f. microdontus,Hausskn.,"Mitth. Thüring. Bot. Vereins n.f., 1: 32. 1891 ",Polygonaceae,,,
+wfo-1200147105,urn:lsid:ipni.org:names:77503565-1,Rumex acetosa f. pygmaeus,Bolzon,"Nuovo Giorn. Bot. Ital. n.s., 20: 304. 1913 ",Polygonaceae,,,
+wfo-1200147108,urn:lsid:ipni.org:names:77503573-1,Sagina apetala f. rosulata,Thell.,"Fl. Schweiz Exkurs., ed. 2. 2: 71. 1905 ",Caryophyllaceae,,,
+wfo-1200147109,urn:lsid:ipni.org:names:77503576-1,Rumex stenophyllus f. sachalinensis,Regel,"Index Seminum (LE, Petropolitanus) 1864(Suppl.): 21. 1865 ",Polygonaceae,,,
+wfo-1200147110,urn:lsid:ipni.org:names:77503578-1,Sagina nivalis f. congesta,Lindblom,Bot. Not. 1845: 66. ,Caryophyllaceae,,,
+wfo-1200147111,urn:lsid:ipni.org:names:77503579-1,Rumex giganteus f. coccineus,Fosberg,Occas. Pap. Bernice Pauahi Bishop Mus. 24: 16. 1969 ,Polygonaceae,,,
+wfo-1200147112,urn:lsid:ipni.org:names:77503580-1,Sagina nivalis f. laxa,Lindblom,Bot. Not. 1845: 66. ,Caryophyllaceae,,,
+wfo-1200147113,urn:lsid:ipni.org:names:77503581-1,Rumex domesticus f. callosus,Hiitonen,Suom. Kasvio (Otava) 298. 1933 ,Polygonaceae,,,
+wfo-1200147115,urn:lsid:ipni.org:names:77503583-1,Rumex obtusifolius f. micranthus,Hausskn.,"Mitth. Thüring. Bot. Vereins n.f., 1: 32. 1891 ",Polygonaceae,,,
+wfo-1200147119,urn:lsid:ipni.org:names:77503604-1,Sagina abyssinica f. apetala,Hauman,"Bull. Acad. Roy. Sci. Belgique, Cl. Sci. sér. 5, 19: 704. 1933 ",Caryophyllaceae,,,
+wfo-1200147121,urn:lsid:ipni.org:names:77503615-1,Sagina taquetii f. maritima,(Makino) Ohwi,Acta Phytotax. Geobot. 11: 251. 1942 ,Caryophyllaceae,,,(Makino)
+wfo-1200147122,urn:lsid:ipni.org:names:77503617-1,Sagina nevadensis f. glanduligera,H.Lindb.,"Acta Soc. Sci. Fenn., Ser. B, Opera Biol. 1(2): 48. 1932 ",Caryophyllaceae,,,
+wfo-1200147123,urn:lsid:ipni.org:names:77503629-1,Sagina taquetii f. viatica,Ohwi,Acta Phytotax. Geobot. 11: 251. 1942 ,Caryophyllaceae,,,
+wfo-1200147124,urn:lsid:ipni.org:names:77503631-1,Rumex lacustris f. terrestris,Rech.f.,"Publ. Field Mus. Nat. Hist., Bot. Ser. 17(1): 66. 1937 ",Polygonaceae,,,
+wfo-1200147125,urn:lsid:ipni.org:names:77503633-1,Rumex scutatus f. monstrosus,Meisn.,Prodr. 14: 70. 1856 ,Polygonaceae,,,
+wfo-1200147127,urn:lsid:ipni.org:names:77503644-1,Sagina linnaei f. maritima,Makino,"Somoku-Dzusetsu, ed. 3. 2: 614. 1910 ",Caryophyllaceae,,,
+wfo-1200147128,urn:lsid:ipni.org:names:77503648-1,Rumex domesticus f. microcalyx,Murb. & Nilsson,Bot. Not. 1899: 14. ,Polygonaceae,,,
+wfo-1200148817,urn:lsid:ipni.org:names:77503882-1,Saponaria officinalis f. pleniflora,Zapał.,Consp. Fl. Galic. Crit. 3: 123. 1911 ,Caryophyllaceae,,,
+wfo-1200147163,urn:lsid:ipni.org:names:77503745-1,Salsola praecox f. elegantissima,(Iljin) Iljin,Fl. URSS 6: 166. 1936 ,Chenopodiaceae,,Chenopodiaceae Salsola elegantissima Iljin,(Iljin)
+wfo-1200148852,urn:lsid:ipni.org:names:77504559-1,Silene bipartita f. parviflora,Willk.,Icon. Descr. Pl. Nov. 1: 45. 1854 ,Caryophyllaceae,,,
+wfo-1200148853,urn:lsid:ipni.org:names:77504560-1,Silene pseudoatocion f. oranensis,Batt.,Fl. Algérie Dicot.: 138. 1888 ,Caryophyllaceae,,,
+wfo-1200148854,urn:lsid:ipni.org:names:77504563-1,Silene graminifolia f. parviflora,(Fenzl) Regel & Tiling,Fl. Ajan. 68. 1858 ,Caryophyllaceae,,Caryophyllaceae Silene graminifolia Otth var. parviflora Fenzl,(Fenzl)
+wfo-1200148855,urn:lsid:ipni.org:names:77504566-1,Silene nocturna f. brachypetala,(Robill. & Castagne ex DC.) Maire,Fl. Afrique N. 10: 66. 1963 ,Caryophyllaceae,,Caryophyllaceae Silene brachypetala Robill. & Castagne ex DC.,(Robill. & Castagne ex DC.)
+wfo-1200148856,urn:lsid:ipni.org:names:77504577-1,Silene repens f. apoiensis,(H.Hara) Kitam.,Acta Phytotax. Geobot. 20: 205. 1962 ,Caryophyllaceae,,Caryophyllaceae Silene repens Patrin var. apoiensis H.Hara,(H.Hara)
+wfo-1200148857,urn:lsid:ipni.org:names:77504580-1,Silene cucubalus f. lancifolia,(Rouy) Maire,Fl. Afrique N. 10: 34. 1963 ,Caryophyllaceae,,Caryophyllaceae Silene vulgaris (Moench) Garcke var. lancifolia Rouy,(Rouy)
+wfo-1200148858,urn:lsid:ipni.org:names:77504599-1,Silene vulgaris f. lancifolia,(Rouy) Maire,Bull. Soc. Hist. Nat. Afrique N. 23: 169. 1932 ,Caryophyllaceae,,Caryophyllaceae Silene vulgaris (Moench) Garcke var. lancifolia Rouy,(Rouy)
+wfo-1200148859,urn:lsid:ipni.org:names:77504602-1,Silene jeniseensis f. dasyphylla,(Turcz.) Schischk.,Fl. URSS 6: 628. 1936 ,Caryophyllaceae,,Caryophyllaceae Silene dasyphylla Turcz.,(Turcz.)
+wfo-1200148861,urn:lsid:ipni.org:names:77504628-1,Silene acaulis f. balcanica,Hayek & Vierh.,"Denkschr. Kaiserl. Akad. Wiss., Wien. Math.-Naturwiss. Kl. 94: 142. 1918 ",Caryophyllaceae,,,
+wfo-1200148862,urn:lsid:ipni.org:names:77504633-1,Silene graminifolia f. tenuis,(Willd.) Regel,"Mém. Acad. Imp. Sci. Saint Pétersbourg, Sér. 7. 4(4): 26. 1861 ",Caryophyllaceae,,Caryophyllaceae Silene tenuis Willd.,(Willd.)
+wfo-1200148863,urn:lsid:ipni.org:names:77504634-1,Silene repens f. vulgaris,(Turcz.) Regel,"Mém. Acad. Imp. Sci. Saint Pétersbourg, Sér. 7. 4(4): 27. 1861 ",Caryophyllaceae,,Caryophyllaceae Silene repens Patrin var. vulgaris Turcz.,(Turcz.)
+wfo-1200147238,urn:lsid:ipni.org:names:77504561-1,Silene laeta f. megalantha,Maire,Cavanillesia 3: 51. 1930 ,Caryophyllaceae,,,
+wfo-1200148865,urn:lsid:ipni.org:names:77504645-1,Silene marginata f. hirtella,Hayek,"Denkschr. Kaiserl. Akad. Wiss., Wien. Math.-Naturwiss. Kl. 94: 142. 1918 ",Caryophyllaceae,,,
+wfo-1200147239,urn:lsid:ipni.org:names:77504564-1,Silene vulgaris f. colorata,(Hampe) Hayek,Repert. Spec. Nov. Regni Veg. Beih. 30(1): 257. 1924 ,Caryophyllaceae,,Caryophyllaceae Silene inflata Sm. var. colorata Hampe,(Hampe)
+wfo-1200147240,urn:lsid:ipni.org:names:77504565-1,Silene graminifolia f. vulgaris,(Turcz.) Regel & Tiling,Fl. Ajan. 68. 1858 ,Caryophyllaceae,,Caryophyllaceae Silene jenisea Poir. var. vulgaris Turcz.,(Turcz.)
+wfo-1200147242,urn:lsid:ipni.org:names:77504572-1,Silene vulgaris f. rubriflora,(Boiss.) Jahand. & Maire,Cat. Pl. Maroc 2: 220. 1932 ,Caryophyllaceae,,Caryophyllaceae Silene inflata Sm. var. rubriflora Boiss.,(Boiss.)
+wfo-1200147243,urn:lsid:ipni.org:names:77504574-1,Silene rupestris f. latifolia,Bolzon,Bull. Soc. Bot. Ital. 1903: 41. ,Caryophyllaceae,,,
+wfo-1200147244,urn:lsid:ipni.org:names:77504575-1,Silene repens f. alpina,Kom.,Fl. Kamtchatka 2: 106. 1929 ,Caryophyllaceae,,,
+wfo-1200147245,urn:lsid:ipni.org:names:77504578-1,Silene rigidula f. major,Hausskn.,"Mitth. Thüring. Bot. Vereins n.f., 5: 52. 1893 ",Caryophyllaceae,,,
+wfo-1200147246,urn:lsid:ipni.org:names:77504581-1,Silene tagadirtensis f. brevipedunculata,Emb. & Maire,Pl. Marocc. Nov. 3: 2. 1930 ,Caryophyllaceae,,,
+wfo-1200147247,urn:lsid:ipni.org:names:77504583-1,Silene aucheriana f. stenophylla,Bornm.,"Bull. Herb. Boissier sér. 2, 5: 118. 1905 ",Caryophyllaceae,,,
+wfo-1200147248,urn:lsid:ipni.org:names:77504586-1,Silene conica f. uniflora,Bolzon,Bull. Soc. Bot. Ital. 1912: 81. ,Caryophyllaceae,,,
+wfo-1200147249,urn:lsid:ipni.org:names:77504587-1,Silene vulgaris f. rhiphaea,(Pau & Font Quer) Jahand. & Maire,Cat. Pl. Maroc 2: 220. 1932 ,Caryophyllaceae,,Caryophyllaceae Silene venosa Asch. var. rhiphaea Pau & Font Quer,(Pau & Font Quer)
+wfo-1200147251,urn:lsid:ipni.org:names:77504591-1,Silene waldsteinii f. media,(Velen.) Stoj. & Jordanov,God. Sofiisk. Univ. Fiz.-Mat. Fak. 34: 178. 1938 ,Caryophyllaceae,,Caryophyllaceae Silene macropoda Velen. var. media Velen.,(Velen.)
+wfo-1200147252,urn:lsid:ipni.org:names:77504593-1,Silene jeniseensis f. parviflora,(Turcz.) Schischk.,Fl. URSS 6: 628. 1936 ,Caryophyllaceae,,Caryophyllaceae Silene jenisea Poir. var. parviflora Turcz.,(Turcz.)
+wfo-1200147253,urn:lsid:ipni.org:names:77504596-1,Silene jeniseensis f. setifolia,(Turcz.) Schischk.,Fl. URSS 6: 628. 1936 ,Caryophyllaceae,,Caryophyllaceae Silene jenisea Poir. var. setifolia Turcz.,(Turcz.)
+wfo-1200147254,urn:lsid:ipni.org:names:77504598-1,Silene cucubalus f. sersuensis,(Pomel) Emb. & Maire,Cat. Pl. Maroc 4: 985. 1941 ,Caryophyllaceae,,Caryophyllaceae Silene sersuensis Pomel,(Pomel)
+wfo-1200147255,urn:lsid:ipni.org:names:77504604-1,Silene chlorifolia f. macrocalyx,Bornm.,"Beih. Bot. Centralbl., Abt. 2. 28: 144. 1911 ",Caryophyllaceae,,,
+wfo-1200147256,urn:lsid:ipni.org:names:77504607-1,Silene laeta f. micrantha,Maire,Cavanillesia 3: 51. 1930 ,Caryophyllaceae,,,
+wfo-1200147257,urn:lsid:ipni.org:names:77504609-1,Silene jeniseensis f. latifolia,(Turcz.) Schischk.,Fl. URSS 6: 628. 1936 ,Caryophyllaceae,,Caryophyllaceae Silene jenisea Poir. var. latifolia Turcz.,(Turcz.)
+wfo-1200147258,urn:lsid:ipni.org:names:77504610-1,Silene graminifolia f. setifolia,(Turcz.) Regel & Tiling,Fl. Ajan. 67. 1858 ,Caryophyllaceae,,Caryophyllaceae Silene jenisea Poir. var. setifolia Turcz.,(Turcz.)
+wfo-1200147259,urn:lsid:ipni.org:names:77504616-1,Silene keiskei f. minor,Takeda,Bot. Mag. (Tokyo) 24: 63. 1910 ,Caryophyllaceae,,,
+wfo-1200147260,urn:lsid:ipni.org:names:77504622-1,Silene quadridentata f. biloba,Novák,Preslia 5: 95. 1927 ,Caryophyllaceae,,,
+wfo-1200147261,urn:lsid:ipni.org:names:77504623-1,Silene cucubalus f. rubriflora,Emb. & Maire,Cat. Pl. Maroc 4: 985. 1941 ,Caryophyllaceae,,,
+wfo-1200147263,urn:lsid:ipni.org:names:77504625-1,Silene vulgaris f. sersuensis,(Pomel) Jahand. & Maire,Cat. Pl. Maroc 2: 220. 1932 ,Caryophyllaceae,,Caryophyllaceae Silene sersuensis Pomel,(Pomel)
+wfo-1200147264,urn:lsid:ipni.org:names:77504627-1,Silene armeria f. minor,Bolzon,Bull. Soc. Bot. Ital. 1911: 56. ,Caryophyllaceae,,,
+wfo-1200147267,urn:lsid:ipni.org:names:77504639-1,Silene armeria f. ramosissima,Bolzon,Bull. Soc. Bot. Ital. 1911: 56. ,Caryophyllaceae,,,
+wfo-1200148875,urn:lsid:ipni.org:names:77504860-1,Spergula fimbriata f. tenuis,(Ball) Maire,Fl. Afrique N. 9: 99. 1963 ,Caryophyllaceae,,Caryophyllaceae Spergula fimbriata (Boiss. & Reut.) Pit. & Proust var. tenuis Ball,(Ball)
+wfo-1200148876,urn:lsid:ipni.org:names:77504877-1,Spergularia media f. heterosperma,Batt.,"Fl. Algérie Dicot.: 161. 1888 , nom. illeg. homonym. post.",Caryophyllaceae,,,
+wfo-1200147269,urn:lsid:ipni.org:names:77504646-1,Silene cucubalus f. rhiphaea,(Pau & Font Quer) Emb. & Maire,Cat. Pl. Maroc 4: 985. 1941 ,Caryophyllaceae,,Caryophyllaceae Silene venosa Asch. var. rhiphaea Pau & Font Quer,(Pau & Font Quer)
+wfo-1200147270,urn:lsid:ipni.org:names:77504648-1,Silene nocturna f. longipedunculata,H.Lindb.,"Acta Soc. Sci. Fenn., Ser. B, Opera Biol. 1(2): 51. 1932 ",Caryophyllaceae,,,
+wfo-1200147273,urn:lsid:ipni.org:names:77504656-1,Silene laxiflora f. guedirensis,(Pau) Maire,Fl. Afrique N. 10: 95. 1963 ,Caryophyllaceae,,Caryophyllaceae Silene guedirensis Pau,(Pau)
+wfo-1200148878,urn:lsid:ipni.org:names:77505046-1,Stellaria diversiflora f. yakumontana,(Masam.) M.Mizush.,J. Jap. Bot. 26: 8. 1951 ,Caryophyllaceae,,Caryophyllaceae Stellaria diandra Maxim. var. yakumontana Masam.,(Masam.)
+wfo-1200148882,urn:lsid:ipni.org:names:77505089-1,Stellaria uchiyamana f. apetala,Kitam.,Acta Phytotax. Geobot. 20: 205. 1962 ,Caryophyllaceae,,,
+wfo-1200148884,urn:lsid:ipni.org:names:77505100-1,Stellaria fenzlii f. glaberrima,(H.Hara) M.Mizush.,J. Jap. Bot. 40: 251. 1965 ,Caryophyllaceae,,Caryophyllaceae Stellaria fenzlii Regel var. glaberrima H.Hara,(H.Hara)
+wfo-1200148885,urn:lsid:ipni.org:names:77505102-1,Stellaria glauca f. virens,(Fenzl) Regel,"Mém. Acad. Imp. Sci. Saint Pétersbourg, Sér. 7. 4(4): 29. 1861 ",Caryophyllaceae,,Caryophyllaceae Stellaria glauca Salisb. var. virens Fenzl,(Fenzl)
+wfo-1200147290,urn:lsid:ipni.org:names:77504859-1,Spergularia fimbriata f. albiflora,H.Lindb.,"Acta Soc. Sci. Fenn., Ser. B, Opera Biol. 1(2): 49. 1932 ",Caryophyllaceae,,,
+wfo-1200148886,urn:lsid:ipni.org:names:77505120-1,Stellaria holostea f. apetala,Rostr.,Bot. Tidsskr. 14: 118. 1884 ,Caryophyllaceae,,,
+wfo-1200147291,urn:lsid:ipni.org:names:77504866-1,Spergula fimbriata f. albiflora,(H.Lindb.) Maire,Cat. Pl. Maroc 3: 876. 1934 ,Caryophyllaceae,,,(H.Lindb.)
+wfo-1200147292,urn:lsid:ipni.org:names:77504870-1,Spergularia marina f. longicaulis,(Pomel) Batt.,Fl. Algérie Dicot.: 161. 1888 ,Caryophyllaceae,,Caryophyllaceae Spergularia longicaulis Pomel,(Pomel)
+wfo-1200147295,urn:lsid:ipni.org:names:77504893-1,Spergularia marina f. microcarpa,Batt.,Fl. Algérie Dicot.: 161. 1888 ,Caryophyllaceae,,,
+wfo-1200147296,urn:lsid:ipni.org:names:77504895-1,Spinacia turkestanica f. rugosa,(Popov) Iljin,Fl. URSS 6: 76. 1936 ,Chenopodiaceae,,,(Popov)
+wfo-1200147299,urn:lsid:ipni.org:names:77504921-1,Spergularia media f. macrorhiza,Batt.,Fl. Algérie Dicot.: 162. 1888 ,Caryophyllaceae,,,
+wfo-1200147301,urn:lsid:ipni.org:names:77504933-1,Spinacia turkestanica f. laevis,(Popov) Iljin,Fl. URSS 6: 76. 1936 ,Chenopodiaceae,,,(Popov)
+wfo-1200147302,urn:lsid:ipni.org:names:77504936-1,Spinacia tetrandra f. rugosa,Popov,Exsicc. (Fl. As. Med.) n.° 230. ,Chenopodiaceae,,,
+wfo-1200147303,urn:lsid:ipni.org:names:77504943-1,Spinacia tetrandra f. cyclostegia,Bornm.,"Bull. Herb. Boissier sér. 2, 8: 236. 1908 ",Chenopodiaceae,,,
+wfo-1200147304,urn:lsid:ipni.org:names:77504950-1,Spinacia tetrandra f. laevis,Popov,Exsicc. (Fl. As. Med.) n.° 230. ,Chenopodiaceae,,,
+wfo-1200147306,urn:lsid:ipni.org:names:77504978-1,Stellaria alsine f. atlantica,(Jahand. & Maire) Maire,Fl. Afrique N. 9: 185. 1963 ,Caryophyllaceae,,Caryophyllaceae Stellaria uliginosa Murray var. atlantica Jahand. & Maire,(Jahand. & Maire)
+wfo-1200147309,urn:lsid:ipni.org:names:77505015-1,Statice beaumierana f. leucocalyx,Maire,Bull. Soc. Hist. Nat. Afrique N. 18: 10. 1927 ,Plumbaginaceae,,,
+wfo-1200147312,urn:lsid:ipni.org:names:77505040-1,Stellaria diversiflora f. robusta,M.Mizush.,J. Jap. Bot. 26: 7. 1951 ,Caryophyllaceae,,,
+wfo-1200147313,urn:lsid:ipni.org:names:77505043-1,Stellaria diversiflora f. angustifolia,M.Mizush.,J. Jap. Bot. 26: 8. 1951 ,Caryophyllaceae,,,
+wfo-1200147315,urn:lsid:ipni.org:names:77505055-1,Stellaria palustris f. ramosa,C.G.Westerl.,Bot. Not. 1904: 23. ,Caryophyllaceae,,,
+wfo-1200147316,urn:lsid:ipni.org:names:77505058-1,Stellaria mannii f. apetala,H.Perrier,Fl. Madagasc. 73: 8. 1950 ,Caryophyllaceae,,,
+wfo-1200147317,urn:lsid:ipni.org:names:77505063-1,Stellaria rugegensis f. parvipetala,Balle,"Fl. Congo Belge 2: 134. 1951 , without a Latin descr.",Caryophyllaceae,,,
+wfo-1200147318,urn:lsid:ipni.org:names:77505065-1,Sunania filiformis f. glabrata,(Matsuda) H.Hara,J. Jap. Bot. 37: 329. 1962 ,Polygonaceae,,,(Matsuda)
+wfo-1200147320,urn:lsid:ipni.org:names:77505069-1,Sunania filiformis f. albiflora,(Hiyama) H.Hara,J. Jap. Bot. 37: 329. 1962 ,Polygonaceae,,Polygonaceae Tovara filiformis Nakai f. albiflora Hiyama,(Hiyama)
+wfo-1200147323,urn:lsid:ipni.org:names:77505079-1,Sunania filiformis f. amabilis,(Hiyama) H.Hara,J. Jap. Bot. 37: 329. 1962 ,Polygonaceae,,,(Hiyama)
+wfo-1200147324,urn:lsid:ipni.org:names:77505084-1,Sunania filiformis f. trichorachis,(Hiyama) H.Hara,J. Jap. Bot. 37: 329. 1962 ,Polygonaceae,,,(Hiyama)
+wfo-1200147325,urn:lsid:ipni.org:names:77505086-1,Stellaria graminea f. grandis,C.G.Westerl.,Bot. Not. 1904: 25. ,Caryophyllaceae,,,
+wfo-1200147326,urn:lsid:ipni.org:names:77505087-1,Stellaria media f. pachyphylla,Brenner,Meddeland. Soc. Fauna Fl. Fenn. 32: 70. 1906 ,Caryophyllaceae,,,
+wfo-1200147328,urn:lsid:ipni.org:names:77505091-1,Sunania filiformis f. smaragdina,(Nakai ex Maekawa) H.Hara,J. Jap. Bot. 37: 329. 1962 ,Polygonaceae,,Polygonaceae Tovara smaragdina Nakai ex Maekawa,(Nakai ex Maekawa)
+wfo-1200147331,urn:lsid:ipni.org:names:77505108-1,Stellaria graminea f. longisepala,C.G.Westerl.,Bot. Not. 1906: 32. ,Caryophyllaceae,,,
+wfo-1200147334,urn:lsid:ipni.org:names:77505147-1,Sunania filiformis f. variegata,(Salter ex J.Dix & Rosher) H.Hara,J. Jap. Bot. 37: 329. 1962 ,Polygonaceae,,,(Salter ex J.Dix & Rosher)
+wfo-1200147362,urn:lsid:ipni.org:names:77505561-1,Tovara filiformis f. trichorachis,Hiyama,J. Jap. Bot. 36: 125. 1961 ,Polygonaceae,,,
+wfo-1200147368,urn:lsid:ipni.org:names:77505609-1,Trianthema crystallinum f. suberosum,A.Terracc.,Annuario Reale Ist. Bot. Roma 5: 108. 1893 ,Aizoaceae,,,
+wfo-1200147372,urn:lsid:ipni.org:names:77505622-1,Tovara filiformis f. variegata,(Salter ex J.Dix & Rosher) Nakai,J. Jap. Bot. 18: 220. 1942 ,Polygonaceae,,,(Salter ex J.Dix & Rosher)
+wfo-1200147373,urn:lsid:ipni.org:names:77505625-1,Tovara filiformis f. amabilis,Hiyama,J. Jap. Bot. 36: 125. 1961 ,Polygonaceae,,,
+wfo-1200147377,urn:lsid:ipni.org:names:77505648-1,Trianthema crystallinum f. obscurum,Armari,Annuario Reale Ist. Bot. Roma 8: 144-162. 1904 ,Aizoaceae,,,
+wfo-1200147384,urn:lsid:ipni.org:names:77505863-1,Tunica illyrica f. albida,Maire,Bull. Soc. Hist. Nat. Afrique N. 31: 100. 1940 ,Caryophyllaceae,,,
+wfo-1200147391,urn:lsid:ipni.org:names:77505944-1,Tunica saxifraga f. rigida,Bolzon,Bull. Soc. Bot. Ital. 1902: 28. ,Caryophyllaceae,,,
+wfo-1200147423,urn:lsid:ipni.org:names:77506557-1,Volkensinia prostrata f. lanceolata,Suess.,Mitt. Bot. Staatssamml. München 1: 77. 1955 ,Amaranthaceae,,,
+wfo-1200147425,urn:lsid:ipni.org:names:77506580-1,Viscaria media f. subalpina,Svanlund,Bot. Not. 1886: 7. ,Caryophyllaceae,,,
+wfo-1200147426,urn:lsid:ipni.org:names:77506584-1,Viscaria alpina f. apetala,Simmons,Fl. Veg. Kiruna 89. 1910 ,Caryophyllaceae,,,
+wfo-1200147427,urn:lsid:ipni.org:names:77506585-1,Viscaria media f. subvulgaris,Svanlund,Bot. Not. 1886: 7. ,Caryophyllaceae,,,
+wfo-1200147430,urn:lsid:ipni.org:names:77506595-1,Viscaria alpina f. chrysochloa,Böcher,Fl. Greenland ed. 2: 140. 1968 ,Caryophyllaceae,,,
+wfo-1200148945,urn:lsid:ipni.org:names:77506862-1,Alsine laricifolia subvar. glandulosa,(W.D.J.Koch) Rouy & Foucaud,Fl. France 3: 280. 1896 ,Caryophyllaceae,,Caryophyllaceae Alsine laricifolia Crantz var. glandulosa W.D.J.Koch,(W.D.J.Koch)
+wfo-1200148951,urn:lsid:ipni.org:names:77506987-1,Armeria maritima subvar. juniperifoliata,Bernis,Anales Inst. Bot. Cavanilles 14: 352. 1957 ,Plumbaginaceae,,,
+wfo-1200147459,urn:lsid:ipni.org:names:77506972-1,Armeria maritima subvar. sublittorea,Bernis,"Bol. Soc. Brot. sér. 2, 23: 249. 1950 ",Plumbaginaceae,,,
+wfo-1200147460,urn:lsid:ipni.org:names:77506973-1,Armeria atlantica subvar. major,Batt.,Fl. Algérie Dicot.: 738. 1890 ,Plumbaginaceae,,,
+wfo-1200147461,urn:lsid:ipni.org:names:77506977-1,Armeria chouletteana subvar. pulchra,Batt.,Fl. Algérie Dicot.: 738. 1890 ,Plumbaginaceae,,,
+wfo-1200147463,urn:lsid:ipni.org:names:77506988-1,Armeria chouletteana subvar. ferruginea,Batt.,Fl. Algérie Dicot.: 738. 1890 ,Plumbaginaceae,,,
+wfo-1200147464,urn:lsid:ipni.org:names:77506990-1,Armeria cariensis subvar. tempskyana,(Degen & Dörfl.) Bornm.,"Denkschr. Akad. Wiss. Wien, Math.-Naturwiss. Kl. 1928: 98. ",Plumbaginaceae,,Plumbaginaceae Statice rumelica (Boiss.) Degen & Dörfl. var. tempskyana Degen & Dörfl.,(Degen & Dörfl.)
+wfo-1200147465,urn:lsid:ipni.org:names:77507008-1,Armeria atlantica subvar. fibrosa,(Pomel) Batt.,Fl. Algérie Dicot.: 738. 1890 ,Plumbaginaceae,,Plumbaginaceae Armeria fibrosa Pomel,(Pomel)
+wfo-1200147466,urn:lsid:ipni.org:names:77507010-1,Armeria maritima subvar. asturica,Bernis,Anales Inst. Bot. Cavanilles 12: 271. 1957 ,Plumbaginaceae,,,
+wfo-1200147468,urn:lsid:ipni.org:names:77507034-1,Armeria maritima subvar. burgalensis,(Sennen & Elías) Bernis,Anales Inst. Bot. Cavanilles 11: 188. 1953 ,Plumbaginaceae,,Plumbaginaceae Armeria burgalensis Sennen & Elías,(Sennen & Elías)
+wfo-1200147469,urn:lsid:ipni.org:names:77507035-1,Arenaria grandiflora subvar. glandulosa,Sauvage,Collect. Bot. (Barcelona) 7: 1093. 1968 ,Caryophyllaceae,,,
+wfo-1200147470,urn:lsid:ipni.org:names:77507045-1,Armeria maritima subvar. monchiquensis,Bernis,"Bol. Soc. Brot. sér. 2, 23: 250. 1950 ",Plumbaginaceae,,,
+wfo-1200147473,urn:lsid:ipni.org:names:77507058-1,Armeria cariensis subvar. rhodopaea,(Velen.) Bornm.,Beitr. Fl. Mazed. 3: 98. 1928 ,Plumbaginaceae,,Plumbaginaceae Armeria majellensis Boiss. var. rhodopaea Velen.,(Velen.)
+wfo-1200148975,urn:lsid:ipni.org:names:77507269-1,Chenopodium foetidum subvar. resediforme,(Murr) Asch. & Graebn.,Syn. Mitteleur. Fl. 5(1): 24. 1913 ,Chenopodiaceae,,Chenopodiaceae Chenopodium foetidum Lam. subsp. resediforme Murr,(Murr)
+wfo-1200148977,urn:lsid:ipni.org:names:77507285-1,Cerastium semidecandrum subvar. abortivum,Coss. & Germ.,Fl. Descr. Anal. Paris éd. 2: 49. 1861 ,Caryophyllaceae,,,
+wfo-1200147501,urn:lsid:ipni.org:names:77507301-1,Cerastium glomeratum subvar. confertum,Rouy & Foucaud,Fl. France 3: 213. 1896 ,Caryophyllaceae,,,
+wfo-1200147517,urn:lsid:ipni.org:names:77507351-1,Cerastium atlanticum subvar. apetalum,Maire,Bull. Soc. Hist. Nat. Afrique N. 19: 35. 1928 ,Caryophyllaceae,,,
+wfo-1200147518,urn:lsid:ipni.org:names:77507357-1,Celosia trigyna subvar. triangularis,Suess.,Mitt. Bot. Staatssamml. München 1: 75. 1951 ,Amaranthaceae,,,
+wfo-1200147540,urn:lsid:ipni.org:names:77507447-1,Cyathula schimperiana subvar. subfusca,Suess.,Mitt. Bot. Staatssamml. München 1: 190. 1953 ,Amaranthaceae,,,
+wfo-1200149039,urn:lsid:ipni.org:names:77508023-1,Minuartia tenuifolia subvar. laevipes,(Faure & Maire) Maire,Fl. Afrique N. 9: 252. 1963 ,Caryophyllaceae,,,(Faure & Maire)
+wfo-1200147622,urn:lsid:ipni.org:names:77507923-1,Lychnis coeli-rosa subvar. subaspera,Maire,Bull. Soc. Hist. Nat. Afrique N. 24: 205. 1933 ,Caryophyllaceae,,,
+wfo-1200147632,urn:lsid:ipni.org:names:77508016-1,Minuartia tenuifolia subvar. viscidula,(Thuill.) Maire,Fl. Afrique N. 9: 252. 1963 ,Caryophyllaceae,,Caryophyllaceae Arenaria viscidula Thuill.,(Thuill.)
+wfo-1200147659,urn:lsid:ipni.org:names:77508192-1,Polygonum thunbergii subvar. eciliolatum,H.Lév.,Bull. Soc. Bot. France 51: 423. 1904 ,Polygonaceae,,,
+wfo-1200149090,urn:lsid:ipni.org:names:77508979-1,Statice armeria subvar. elongata,Hoffm.,Deutschl. Fl. Bot. Taschenb. 3: 150. 1800 ,Plumbaginaceae,,,
+wfo-1200149091,urn:lsid:ipni.org:names:77508981-1,Silene gallica subvar. agrestina,(Jord. & Fourr.) Asch. & Graebn.,Syn. Mitteleur. Fl. 5(2): 99. 1920 ,Caryophyllaceae,,Caryophyllaceae Silene agrestina Jord. & Fourr.,(Jord. & Fourr.)
+wfo-1200149092,urn:lsid:ipni.org:names:77508986-1,Silene gallica subvar. bohemica,(Jord. & Fourr.) Asch. & Graebn.,Syn. Mitteleur. Fl. 5(2): 99. 1920 ,Caryophyllaceae,,Caryophyllaceae Silene bohemica Jord. & Fourr.,(Jord. & Fourr.)
+wfo-1200147693,urn:lsid:ipni.org:names:77508885-1,Rumex bucephalophorus subvar. hirtus,Maire,Bull. Soc. Hist. Nat. Afrique N. 31: 39. 1940 ,Polygonaceae,,,
+wfo-1200149097,urn:lsid:ipni.org:names:77509035-1,Spergula salina subvar. halophila,(Bunge ex Ledeb.) Maire & Weiller,Fl. Afrique N. 9: 112. 1963 ,Caryophyllaceae,,Caryophyllaceae Arenaria halophila Bunge ex Ledeb.,(Bunge ex Ledeb.)
+wfo-1200147696,urn:lsid:ipni.org:names:77508911-1,Rumex bucephalophorus subvar. glaber,Maire,Bull. Soc. Hist. Nat. Afrique N. 31: 39. 1940 ,Polygonaceae,,,
+wfo-1200149098,urn:lsid:ipni.org:names:77509050-1,Silene gallica subvar. rosella,(Jord. & Fourr.) Asch. & Graebn.,Syn. Mitteleur. Fl. 5(2): 99. 1920 ,Caryophyllaceae,,Caryophyllaceae Silene rosella Jord. & Fourr.,(Jord. & Fourr.)
+wfo-1200149099,urn:lsid:ipni.org:names:77509052-1,Silene gallica subvar. modesta,(Rouy & Foucaud) Asch. & Graebn.,Syn. Mitteleur. Fl. 5(2): 99. 1920 ,Caryophyllaceae,,Caryophyllaceae Silene gallica L. var. modesta Rouy & Foucaud,(Rouy & Foucaud)
+wfo-1200147699,urn:lsid:ipni.org:names:77508928-1,Rumex bucephalophorus subvar. hirtivalvis,Maire,Bull. Soc. Hist. Nat. Afrique N. 31: 38. 1940 ,Polygonaceae,,,
+wfo-1200149100,urn:lsid:ipni.org:names:77509065-1,Tunica prolifera subvar. pubescens,Rouy & Foucaud,Fl. France 3: 160. 1896 ,Caryophyllaceae,,,
+wfo-1200147702,urn:lsid:ipni.org:names:77508947-1,Rumex bucephalophorus subvar. glabrivalvis,Maire,Bull. Soc. Hist. Nat. Afrique N. 31: 38. 1940 ,Polygonaceae,,,
+wfo-1200149101,urn:lsid:ipni.org:names:77509066-1,Tunica prolifera subvar. laevicaulis,Rouy & Foucaud,Fl. France 3: 160. 1896 ,Caryophyllaceae,,,
+wfo-1200147704,urn:lsid:ipni.org:names:77508959-1,Silene mekinensis subvar. micrantha,Jahand. & Maire,Bull. Soc. Hist. Nat. Afrique N. 22: 37. 1931 ,Caryophyllaceae,,,
+wfo-1200147708,urn:lsid:ipni.org:names:77508980-1,Spergula arvensis subvar. compacta,Pit.,Iles Canaries 124. 1909 ,Caryophyllaceae,,,
+wfo-1200149109,urn:lsid:ipni.org:names:77509198-1,Dianthus plumarius subsp. pseudopraecox,(Novák) Letz,Malá Fl. Slov. 746. 2026 [2 Nov 2026] ,Caryophyllaceae,,Caryophyllaceae Dianthus plumarius L. f. pseudopraecox Novák,(Novák)
+wfo-1200147712,urn:lsid:ipni.org:names:77509002-1,Spergula fimbriata subvar. glabrifolia,(H.Lindb.) Maire,Cat. Pl. Maroc 3: 876. 1934 ,Caryophyllaceae,,Caryophyllaceae Spergularia fimbriata Boiss. & Reut. var. glabrifolia H.Lindb.,(H.Lindb.)
+wfo-1200147715,urn:lsid:ipni.org:names:77509022-1,Silene coeli-rosa subvar. speciosa,(Pomel) Maire,Fl. Afrique N. 10: 45. 1963 ,Caryophyllaceae,,Caryophyllaceae Lychnidia coeli-rosa Pomel var. speciosa Pomel,(Pomel)
+wfo-1200149117,urn:lsid:ipni.org:names:77509338-1,Alsine tenuifolia proles confertiflora,(Fenzl) Rouy & Foucaud,Fl. France 3: 278. 1896 ,Caryophyllaceae,,Caryophyllaceae Alsine tenuifolia Crantz var. confertiflora Fenzl,(Fenzl)
+wfo-1200149118,urn:lsid:ipni.org:names:77509341-1,Alsine tenuifolia proles arvatica,(C.Presl) Rouy & Foucaud,Fl. France 3: 278. 1896 ,Caryophyllaceae,,Caryophyllaceae Arenaria arvatica C.Presl,(C.Presl)
+wfo-1200149120,urn:lsid:ipni.org:names:77509350-1,Amaranthus angustifolius proles silvestris,(Tourn. ex Vill.) Thell.,Syn. Mitteleur. Fl. 5(1): 300. 1914 ,Amaranthaceae,,Amaranthaceae Amaranthus silvestris Tourn. ex Vill.,(Tourn. ex Vill.)
+wfo-1200149126,urn:lsid:ipni.org:names:77509366-1,Amaranthus angustifolius proles polygonoides,(Moq.) Thell.,Syn. Mitteleur. Fl. 5(1): 308. 1914 ,Amaranthaceae,,Amaranthaceae Amaranthus blitum L. var. polygonoides Moq.,(Moq.)
+wfo-1000096812,urn:lsid:ipni.org:names:77509225-1,Silene souliei,(F.N.Williams) Lidén,Edinburgh J. Bot. 83-2072: 5. 2026 20 Oct 2026 ,Caryophyllaceae,,Caryophyllaceae Melandrium souliei F.N.Williams,(F.N.Williams)
+wfo-1000096813,urn:lsid:ipni.org:names:77509226-1,Silene qomolangmaensis,(Tsui & P.Ke ex L.H.Zhou) Lidén,Edinburgh J. Bot. 83-2072: 6. 2026 20 Oct 2026 ,Caryophyllaceae,,Caryophyllaceae Melandrium qomolangmaense Tsui & P.Ke ex L.H.Zhou,(Tsui & P.Ke ex L.H.Zhou)
+wfo-1000096814,urn:lsid:ipni.org:names:77509227-1,Silene manandharii,Lidén,Edinburgh J. Bot. 83-2072: 8. 2026 20 Oct 2026 ,Caryophyllaceae,,,
+wfo-1000096815,urn:lsid:ipni.org:names:77509228-1,Silene deae,Lidén,Edinburgh J. Bot. 83-2072: 10. 2026 20 Oct 2026 ,Caryophyllaceae,,,
+wfo-1000096816,urn:lsid:ipni.org:names:77509229-1,Silene pollicaris,Lidén,Edinburgh J. Bot. 83-2072: 12. 2026 20 Oct 2026 ,Caryophyllaceae,,,
+wfo-1000096817,urn:lsid:ipni.org:names:77509230-1,Silene kaliantha,Lidén,Edinburgh J. Bot. 83-2072: 16. 2026 20 Oct 2026 ,Caryophyllaceae,,,
+wfo-1000096818,urn:lsid:ipni.org:names:77509231-1,Silene ischnopetala,(F.N.Williams) Lidén,Edinburgh J. Bot. 83-2072: 24. 2026 20 Oct 2026 ,Caryophyllaceae,,Caryophyllaceae Hedona ischnopetala F.N.Williams,(F.N.Williams)
+wfo-1200147751,urn:lsid:ipni.org:names:77509314-1,Alsine recurva proles thevenaei,(Reut. ex H.J.Coste) Rouy & Foucaud,Fl. France 3: 268. 1896 ,Caryophyllaceae,,Caryophyllaceae Alsine thevenaei Reut. ex H.J.Coste,(Reut. ex H.J.Coste)
+wfo-1200149136,urn:lsid:ipni.org:names:77509416-1,Alsine verna proles gerardi,(Willd.) Rouy & Foucaud,Fl. France 3: 270. 1896 ,Caryophyllaceae,,Caryophyllaceae Arenaria gerardii Willd.,(Willd.)
+wfo-1200147753,urn:lsid:ipni.org:names:77509345-1,Alsine maritima proles atheniensis,(Asch.) Samp.,Herb. Port. Ap.: 6. 1914 ,Caryophyllaceae,,Caryophyllaceae Spergularia atheniensis Asch.,(Asch.)
+wfo-1200149139,urn:lsid:ipni.org:names:77509434-1,Arenaria serpyllifolia proles marschlinsii,(W.D.J.Koch) Rouy & Foucaud,Fl. France 3: 241. 1896 ,Caryophyllaceae,,Caryophyllaceae Arenaria marschlinsii W.D.J.Koch,(W.D.J.Koch)
+wfo-1200149144,urn:lsid:ipni.org:names:77509467-1,Arenaria serpyllifolia proles lloydii,(Jord.) Rouy & Foucaud,Fl. France 3: 240. 1896 ,Caryophyllaceae,,Caryophyllaceae Arenaria lloydii Jord.,(Jord.)
+wfo-1200149145,urn:lsid:ipni.org:names:77509471-1,Armeria maritima proles duriuscula,(Bab.) Rouy,Fl. France 10: 167. 1908 ,Plumbaginaceae,,Plumbaginaceae Armeria duriuscula Bab.,(Bab.)
+wfo-1200147758,urn:lsid:ipni.org:names:77509375-1,Alsine maritima proles urbica,(Leffler) Samp.,Lista Esp. Herb. Port. Ap. 2: 6. 1914 ,Caryophyllaceae,,Caryophyllaceae Lepigonum caninum Leffler var. urbicum Leffler,(Leffler)
+wfo-1200147759,urn:lsid:ipni.org:names:77509376-1,Alsine atheniensis proles marina,(L.) Samp.,Lista Esp. Herb. Port. 79. 1913 ,Caryophyllaceae,,Caryophyllaceae Arenaria rubra  var. marina L.,(L.)
+wfo-1200147760,urn:lsid:ipni.org:names:77509380-1,Alsine atheniensis proles urbica,(Leffler) Samp.,Lista Esp. Herb. Port. 19. 1913 ,Caryophyllaceae,,Caryophyllaceae Lepigonum caninum Leffler var. urbicum Leffler,(Leffler)
+wfo-1200149149,urn:lsid:ipni.org:names:77509496-1,Arenaria tetraquetra proles pyrenaica,(Boiss.) Rouy & Foucaud,Fl. France 3: 253. 1896 ,Caryophyllaceae,,Caryophyllaceae Arenaria tetraquetra L. var. pyrenaica Boiss.,(Boiss.)
+wfo-1200147761,urn:lsid:ipni.org:names:77509391-1,Alsine rostrata proles densiflora,Rouy & Foucaud,Fl. France 3: 272. 1896 ,Caryophyllaceae,,,
+wfo-1200147762,urn:lsid:ipni.org:names:77509395-1,Alsine verna proles recurva,(All.) Samp.,Ann. Sci. Acad. Polytecn. Porto 5: 49. 1909 ,Caryophyllaceae,,Caryophyllaceae Arenaria recurva All.,(All.)
+wfo-1200149154,urn:lsid:ipni.org:names:77509526-1,Amaranthus blitum proles ascendens,(Loisel.) Thell.,Syn. Mitteleur. Fl. 5(1): 321. 1914 ,Amaranthaceae,,Amaranthaceae Amaranthus ascendens Loisel.,(Loisel.)
+wfo-1200149615,urn:lsid:ipni.org:names:77509531-1,Amaranthus lividus proles ascendens,(Loisel.) Thell.,Syn. Mitteleur. Fl. 5(1): 231. 1914 ,Amaranthaceae,,Amaranthaceae Amaranthus ascendens Loisel.,(Loisel.)
+wfo-1200147765,urn:lsid:ipni.org:names:77509426-1,Alsine rostrata proles lanuginosa,(H.J.Coste) Rouy & Foucaud,Fl. France 3: 273. 1896 ,Caryophyllaceae,,Caryophyllaceae Alsine lanuginosa H.J.Coste,(H.J.Coste)
+wfo-1200149155,urn:lsid:ipni.org:names:77509542-1,Atriplex hortensis proles microtheca,(Moq.) Rouy,Fl. France 12: 28. 1910 ,Chenopodiaceae,,,(Moq.)
+wfo-1200147767,urn:lsid:ipni.org:names:77509431-1,Alsine rostrata proles petraea,(Jord.) Rouy & Foucaud,Fl. France 3: 273. 1896 ,Caryophyllaceae,,Caryophyllaceae Alsine petraea Jord.,(Jord.)
+wfo-1200147768,urn:lsid:ipni.org:names:77509437-1,Armeria rigida proles bupleuroides,(Gren. & Godr.) Rouy,Fl. France 10: 174. 1908 ,Plumbaginaceae,,Plumbaginaceae Armeria bupleuroides Gren. & Godr.,(Gren. & Godr.)
+wfo-1200147769,urn:lsid:ipni.org:names:77509438-1,Armeria rigida proles praecox,(Jord.) Rouy,Fl. France 10: 174. 1908 ,Plumbaginaceae,,Plumbaginaceae Armeria praecox Jord.,(Jord.)
+wfo-1200147772,urn:lsid:ipni.org:names:77509465-1,Armeria maritima proles expansa,(Wallr.) Rouy,Fl. France 10: 167. 1908 ,Plumbaginaceae,,Plumbaginaceae Armeria expansa Wallr.,(Wallr.)
+wfo-1200147773,urn:lsid:ipni.org:names:77509482-1,Arenaria conimbricensis proles littorea,Samp.,Bol. Soc. Brot. 24: 26. 1909 ,Caryophyllaceae,,,
+wfo-1200149168,urn:lsid:ipni.org:names:77509590-1,Atriplex patula proles littoralis,Rouy,Fl. France 12: 35. 1910 ,Chenopodiaceae,,,
+wfo-1200147776,urn:lsid:ipni.org:names:77509527-1,Arenaria ciliata proles jurana,Rouy & Foucaud,Fl. France 3: 248. 1896 ,Caryophyllaceae,,,
+wfo-1200147783,urn:lsid:ipni.org:names:77509569-1,Atriplex patula proles delilei,Rouy,Fl. France 12: 27. 1910 ,Chenopodiaceae,,,
+wfo-1200149208,urn:lsid:ipni.org:names:77509750-1,Cerastium pumilum proles glutinosum,(Wahlenb.) Rouy & Foucaud,Fl. France 3: 215. 1896 ,Caryophyllaceae,,Caryophyllaceae Cerastium viscosum Pollich var. glutinosum Wahlenb.,(Wahlenb.)
+wfo-1200149209,urn:lsid:ipni.org:names:77509751-1,Corrigiola telephiifolia proles imbricata,(Lapeyr.) Rouy,Fl. France 12: 11. 1910 ,Molluginaceae,,Molluginaceae Corrigiola imbricata Lapeyr.,(Lapeyr.)
+wfo-1200149214,urn:lsid:ipni.org:names:77509759-1,Cerastium pumilum proles pallens,Rouy & Foucaud,"Fl. France 3: 216. 1896 , not validly publ.",Caryophyllaceae,,,
+wfo-1200149215,urn:lsid:ipni.org:names:77509760-1,Cerastium latifolium proles uniflorum,(Thom. ex Rchb.) Rouy & Foucaud,Fl. France 3: 210. 1896 ,Caryophyllaceae,,Caryophyllaceae Cerastium uniflorum Thom. ex Rchb.,(Thom. ex Rchb.)
+wfo-1200149220,urn:lsid:ipni.org:names:77509766-1,Cerastium pumilum proles fallax,(Guss.) Rouy & Foucaud,Fl. France 3: 217. 1896 ,Caryophyllaceae,,Caryophyllaceae Cerastium fallax Guss.,(Guss.)
+wfo-1200149236,urn:lsid:ipni.org:names:77509806-1,Cerastium pumilum proles tetrandrum,(Gren.) Rouy & Foucaud,Fl. France 3: 217. 1896 ,Caryophyllaceae,,Caryophyllaceae Cerastium pumilum Curtis var. tetrandrum Gren.,(Gren.)
+wfo-1200149243,urn:lsid:ipni.org:names:77509829-1,Chenopodium urbicum proles microspermum,(Wallr.) Rouy,Fl. France 12: 43. 1910 ,Chenopodiaceae,,Chenopodiaceae Chenopodium microspermum Wallr.,(Wallr.)
+wfo-1200149245,urn:lsid:ipni.org:names:77509838-1,Dianthus attenuatus proles maritimus,(Rouy) Rouy,Fl. France 3: 180. 1896 ,Caryophyllaceae,,Caryophyllaceae Dianthus attenuatus Sm. var. maritimus Rouy,(Rouy)
+wfo-1200147830,urn:lsid:ipni.org:names:77509792-1,Corion radicans proles capillaceum,(Kindb.) Merino,Fl. Galicia 1: 518. 1905 ,Caryophyllaceae,,Caryophyllaceae Lepigonum capillaceum Kindb.,(Kindb.)
+wfo-1200149247,urn:lsid:ipni.org:names:77509841-1,Dianthus carthusianorum proles vaginatus,(Chaix) Rouy & Foucaud,Fl. France 3: 166. 1896 ,Caryophyllaceae,,Caryophyllaceae Dianthus vaginatus Chaix,(Chaix)
+wfo-1200149250,urn:lsid:ipni.org:names:77509849-1,Dianthus serratus proles sallentii,Sennen,Bull. Géogr. Bot. 24: 236. 1914 ,Caryophyllaceae,,,
+wfo-1200149251,urn:lsid:ipni.org:names:77509853-1,Dianthus attenuatus proles catalaunicus,(Willk. & Costa) Rouy & Foucaud,Fl. France 3: 179. 1896 ,Caryophyllaceae,,Caryophyllaceae Dianthus attenuatus Sm. var. catalaunicus Willk. & Costa,(Willk. & Costa)
+wfo-1200149254,urn:lsid:ipni.org:names:77509857-1,Dianthus pungens proles insignitus,(Timb.-Lagr.) Cadevall,Fl. Catalunya 1: 287. 1913 ,Caryophyllaceae,,,(Timb.-Lagr.)
+wfo-1200149255,urn:lsid:ipni.org:names:77509860-1,Dianthus seguieri proles gautieri,(Sennen) Sennen,Bol. Soc. Aragonesa Ci. Nat. 11: 185. 1912 ,Caryophyllaceae,,Caryophyllaceae Dianthus gautieri Sennen,(Sennen)
+wfo-1200149259,urn:lsid:ipni.org:names:77509891-1,Dianthus graniticus proles marizii,(Samp.) Samp.,Man. Fl. Port. 295. 1911 ,Caryophyllaceae,,Caryophyllaceae Dianthus graniticus Jord. var. marizii Samp.,(Samp.)
+wfo-1200147836,urn:lsid:ipni.org:names:77509828-1,Cherleria geniculata proles herniariifolia,(Desf.) Samp.,Lista Esp. Herb. Port. 82. 1913 ,Caryophyllaceae,,Caryophyllaceae Arenaria herniarifolia Desf.,(Desf.)
+wfo-1200149264,urn:lsid:ipni.org:names:77509908-1,Dianthus subacaulis proles brachyanthus,Rouy & Foucaud,Fl. France 3: 191. 1896 ,Caryophyllaceae,,,
+wfo-1200147842,urn:lsid:ipni.org:names:77509843-1,Dianthus caesius proles pulchellus,(Pers.) Rouy & Foucaud,Fl. France 3: 175. 1896 ,Caryophyllaceae,,Caryophyllaceae Dianthus pulchellus Pers.,(Pers.)
+wfo-1200149267,urn:lsid:ipni.org:names:77509915-1,Dianthus furcatus proles pedemontanus,Rouy & Foucaud,Fl. France 3: 188. 1896 ,Caryophyllaceae,,,
+wfo-1200147845,urn:lsid:ipni.org:names:77509850-1,Dianthus sylvaticus proles collinus,Rouy & Foucaud,Fl. France 3: 168. 1896 ,Caryophyllaceae,,,
+wfo-1200149270,urn:lsid:ipni.org:names:77509922-1,Dianthus serratus proles insignitus,(Timb.-Lagr.) Rouy & Foucaud,Fl. France 3: 189. 1896 ,Caryophyllaceae,,,(Timb.-Lagr.)
+wfo-1200147846,urn:lsid:ipni.org:names:77509855-1,Dianthus carthusianorum proles ceretanus,Sennen,Bol. Soc. Iber. Ci. Nat. 25: 147. 1926 ,Caryophyllaceae,,,
+wfo-1200147849,urn:lsid:ipni.org:names:77509869-1,Dianthus deltoides proles nuriae,Sennen & Pau,Treb. Inst. Catalana Hist. Nat. 17: 83. 1917 ,Caryophyllaceae,,,
+wfo-1200147855,urn:lsid:ipni.org:names:77509883-1,Dianthus subacaulis proles occidentalis,(Willk.) Samp.,Man. Fl. Port. 293. 1911 ,Caryophyllaceae,,Caryophyllaceae Dianthus hispanicus Asso var. occidentalis Willk.,(Willk.)
+wfo-1200147861,urn:lsid:ipni.org:names:77509928-1,Dianthus seguieri proles costei,Sennen,Bull. Géogr. Bot. 24: 237. 1914 ,Caryophyllaceae,,,
+wfo-1200149342,urn:lsid:ipni.org:names:77510340-1,Moenchia erecta proles octandra,(Ziz ex Mert. & W.D.J.Koch) Samp.,Bol. Soc. Brot. 24: 25. 1909 ,Caryophyllaceae,,Caryophyllaceae Sagina octandra Ziz ex Mert. & W.D.J.Koch,(Ziz ex Mert. & W.D.J.Koch)
+wfo-1200149351,urn:lsid:ipni.org:names:77510400-1,Moehringia dasyphylla proles sedifolia,Rouy & Foucaud,Fl. France 3: 259. 1896 ,Caryophyllaceae,,,
+wfo-1200147919,urn:lsid:ipni.org:names:77510312-1,Limonium confusum proles laxissimum,(Rouy) P.Fourn.,Quatre Fl. France 721. 1937 ,Plumbaginaceae,,Plumbaginaceae Statice laxissima Rouy,(Rouy)
+wfo-1200147930,urn:lsid:ipni.org:names:77510372-1,Melandrium album proles macrocarpum,(Boiss. & Reut.) Samp.,Man. Fl. Port. 302. 1911 ,Caryophyllaceae,,Caryophyllaceae Lychnis macrocarpa Boiss. & Reut.,(Boiss. & Reut.)
+wfo-1200147932,urn:lsid:ipni.org:names:77510377-1,Melandrium macrocarpum proles catalaunicum,Sennen,Bol. Soc. Aragonesa Ci. Nat. 15: 224. 1916 ,Caryophyllaceae,,,
+wfo-1200147936,urn:lsid:ipni.org:names:77510391-1,Moehringia dasyphylla proles burnatii,Rouy & Foucaud,Fl. France 3: 259. 1896 ,Caryophyllaceae,,,
+wfo-1200149375,urn:lsid:ipni.org:names:77510542-1,Polycarpon tetraphyllum proles alsinifolium,(Biv.) Rouy & Foucaud,Fl. France 3: 313. 1896 ,Caryophyllaceae,,Caryophyllaceae Hagaea alsinifolia Biv.,(Biv.)
+wfo-1200149376,urn:lsid:ipni.org:names:77510543-1,Polygonum lapathifolium proles nodosum,(Pers.) Rouy,Fl. France 12: 99. 1910 ,Polygonaceae,,Polygonaceae Polygonum nodosum Pers.,(Pers.)
+wfo-1200149377,urn:lsid:ipni.org:names:77510545-1,Polygonum aviculare proles monspeliense,(Thiéb.-Bern. ex Pers.) Rouy,Fl. France 12: 114. 1910 ,Polygonaceae,,Polygonaceae Polygonum monspeliense Thiéb.-Bern. ex Pers.,(Thiéb.-Bern. ex Pers.)
+wfo-1200149378,urn:lsid:ipni.org:names:77510546-1,Polygonum aviculare proles rurivagum,(Jord. ex Boreau) Rouy,Fl. France 12: 114. 1910 ,Polygonaceae,,Polygonaceae Polygonum rurivagum Jord. ex Boreau,(Jord. ex Boreau)
+wfo-1200149379,urn:lsid:ipni.org:names:77510548-1,Polygonum persicaria proles biforme,(Wahlenb.) Rouy,Fl. France 12: 97. 1910 ,Polygonaceae,,Polygonaceae Polygonum biforme Wahlenb.,(Wahlenb.)
+wfo-1200149380,urn:lsid:ipni.org:names:77510551-1,Polygonum aviculare proles neglectum,(Besser) Rouy,Fl. France 12: 113. 1910 ,Polygonaceae,,Polygonaceae Polygonum neglectum Besser,(Besser)
+wfo-1200149381,urn:lsid:ipni.org:names:77510557-1,Polygonum lapathifolium proles secondaireanum,Sennen,Exsicc. (Pl. Espagne) 1924: n.° 5043. 1925 ,Polygonaceae,,,
+wfo-1200149382,urn:lsid:ipni.org:names:77510560-1,Polygonum aviculare proles microspermum,(Jord. ex Boreau) Rouy,Fl. France 12: 113. 1910 ,Polygonaceae,,Polygonaceae Polygonum microspermum Jord. ex Boreau,(Jord. ex Boreau)
+wfo-1200149384,urn:lsid:ipni.org:names:77510580-1,Polygonum persicaria proles agreste,(Fr.) Rouy,Fl. France 12: 97. 1910 ,Polygonaceae,,Polygonaceae Polygonum persicaria L. subsp. agreste Fr.,(Fr.)
+wfo-1200149389,urn:lsid:ipni.org:names:77510608-1,Polygonum persicaria proles ruderale,(Meisn.) Rouy,Fl. France 12: 98. 1910 ,Polygonaceae,,Polygonaceae Polygonum persicaria L. var. ruderale Meisn.,(Meisn.)
+wfo-1200149393,urn:lsid:ipni.org:names:77510618-1,Polygonum lapathifolium proles pallidum,(With.) Rouy,Fl. France 12: 99. 1910 ,Polygonaceae,,Polygonaceae Polygonum pallidum With.,(With.)
+wfo-1200149394,urn:lsid:ipni.org:names:77510620-1,Polycnemum arvense proles majus,(A.Braun ex Bogenh.) Rouy,Fl. France 12: 19. 1910 ,Chenopodiaceae,,Chenopodiaceae Polycnemum majus A.Braun ex Bogenh.,(A.Braun ex Bogenh.)
+wfo-1200147951,urn:lsid:ipni.org:names:77510566-1,Polygonum lapathifolium proles turgidum,(Thuill.) Rouy,Fl. France 12: 100. 1910 ,Polygonaceae,,Polygonaceae Polygonum turgidum Thuill.,(Thuill.)
+wfo-1200147953,urn:lsid:ipni.org:names:77510593-1,Portulaca pilosa proles tuberosa,(Roxb.) R.Geesink,Blumea 17: 296. 1969 ,Portulacaceae,,Portulacaceae Portulaca tuberosa Roxb.,(Roxb.)
+wfo-1200149411,urn:lsid:ipni.org:names:77511034-1,Salicornia herbacea proles annua,(Sm.) Rouy,Fl. France 12: 58. 1910 ,Chenopodiaceae,,Chenopodiaceae Salicornia annua Sm.,(Sm.)
+wfo-1200149412,urn:lsid:ipni.org:names:77511037-1,Rumex acetosa proles vinealis,(Timb.-Lagr. & Jeanb.) Rouy,Fl. France 12: 87. 1910 ,Polygonaceae,,Polygonaceae Rumex vinealis Timb.-Lagr. & Jeanb.,(Timb.-Lagr. & Jeanb.)
+wfo-1200149415,urn:lsid:ipni.org:names:77511062-1,Rumex acetosella proles angiocarpus,(Murb.) Rouy,Fl. France 12: 82. 1910 ,Polygonaceae,,Polygonaceae Rumex angiocarpus Murb.,(Murb.)
+wfo-1200149419,urn:lsid:ipni.org:names:77511085-1,Salicornia herbacea proles prostrata,Rouy,"Fl. France 12: 58. 1910 , nom. illeg.",Chenopodiaceae,,,
+wfo-1200149421,urn:lsid:ipni.org:names:77511119-1,Salsola kali proles gmelinii,Rouy,Fl. France 12: 65. 1910 ,Chenopodiaceae,,,
+wfo-1200149422,urn:lsid:ipni.org:names:77511127-1,Rumex acetosa proles papillaris,(Boiss. & Reut.) Rouy,Fl. France 12: 87. 1910 ,Polygonaceae,,Polygonaceae Rumex papillaris Boiss. & Reut.,(Boiss. & Reut.)
+wfo-1200149426,urn:lsid:ipni.org:names:77511144-1,Silene cucubalus proles breviflora,(Rouy) Rouy & Foucaud,Fl. France 3: 106. 1896 ,Caryophyllaceae,,Caryophyllaceae Silene cucubalus Wibel var. breviflora Rouy,(Rouy)
+wfo-1200149431,urn:lsid:ipni.org:names:77511157-1,Silene ciliata proles elegans,(Brot.) Samp.,Man. Fl. Port. 301. 1911 ,Caryophyllaceae,,Caryophyllaceae Silene elegans Brot.,(Brot.)
+wfo-1200149432,urn:lsid:ipni.org:names:77511158-1,Silene boryi proles duriensis,(Samp.) Samp.,Man. Fl. Port. 301. 1911 ,Caryophyllaceae,,Caryophyllaceae Silene boryi Boiss. var. duriensis Samp.,(Samp.)
+wfo-1200147973,urn:lsid:ipni.org:names:77511059-1,Salicornia europaea proles annua,(Sm.) Rouy,Fl. France 12: 58. 1910 ,Chenopodiaceae,,Chenopodiaceae Salicornia annua Sm.,(Sm.)
+wfo-1200147977,urn:lsid:ipni.org:names:77511100-1,Rumex montanus proles amplexicaulis,(Lapeyr.) Rouy,Fl. France 12: 84. 1910 ,Polygonaceae,,Polygonaceae Rumex amplexicaulis Lapeyr.,(Lapeyr.)
+wfo-1200149439,urn:lsid:ipni.org:names:77511179-1,Silene vallesia proles graminea,(Vis. ex Rchb.) Rouy & Foucaud,Fl. France 3: 123. 1896 ,Caryophyllaceae,,Caryophyllaceae Silene graminea Vis. ex Rchb.,(Vis. ex Rchb.)
+wfo-1200149442,urn:lsid:ipni.org:names:77511190-1,Silene cucubalus proles alpina,Rouy & Foucaud,Fl. France 3: 108. 1896 ,Caryophyllaceae,,,
+wfo-1200149445,urn:lsid:ipni.org:names:77511202-1,Silene pratensis proles divaricata,(Rchb.) Samp.,Bol. Soc. Brot. 24: 25. 1909 ,Caryophyllaceae,,Caryophyllaceae Lychnis divaricata Rchb.,(Rchb.)
+wfo-1200149446,urn:lsid:ipni.org:names:77511203-1,Silene cucubalus proles stenocalyx,(F.Gérard) Rouy & Foucaud,Fl. France 3: 105. 1896 ,Caryophyllaceae,,Caryophyllaceae Silene cucubalus Wibel var. stenocalyx F.Gérard,(F.Gérard)
+wfo-1200149447,urn:lsid:ipni.org:names:77511208-1,Silene cucubalus proles glareosa,(Jord.) Rouy & Foucaud,Fl. France 3: 106. 1896 ,Caryophyllaceae,,Caryophyllaceae Silene glareosa Jord.,(Jord.)
+wfo-1200149449,urn:lsid:ipni.org:names:77511210-1,Spergularia atheniensis proles salinaria,(Samp.) Samp.,Ann. Sci. Nat. (Oporto) 10: 22. 1906 ,Caryophyllaceae,,Caryophyllaceae Spergularia atheniensis Asch. var. salinaria Samp.,(Samp.)
+wfo-1200149450,urn:lsid:ipni.org:names:77511212-1,Silene otites proles pseudotites,(Besser ex Rchb.) Rouy & Foucaud,Fl. France 3: 141. 1896 ,Caryophyllaceae,,Caryophyllaceae Silene pseudotites Besser ex Rchb.,(Besser ex Rchb.)
+wfo-1200149451,urn:lsid:ipni.org:names:77511213-1,Silene acaulis proles bryoides,(Jord.) Rouy & Foucaud,Fl. France 3: 129. 1896 ,Caryophyllaceae,,Caryophyllaceae Silene bryoides Jord.,(Jord.)
+wfo-1200149452,urn:lsid:ipni.org:names:77511216-1,Silene acaulis proles exscapa,(All.) Rouy & Foucaud,Fl. France 3: 130. 1896 ,Caryophyllaceae,,Caryophyllaceae Silene exscapa All.,(All.)
+wfo-1200147987,urn:lsid:ipni.org:names:77511165-1,Spergularia colorata proles rupicola,(Lebel) Samp.,Man. Fl. Port. 284. 1911 ,Caryophyllaceae,,Caryophyllaceae Spergularia rupicola Lebel,(Lebel)
+wfo-1200149453,urn:lsid:ipni.org:names:77511219-1,Spergula arvensis proles chieusseana,(Pomel) Rouy,Fl. France 3: 379. 1896 ,Caryophyllaceae,,Caryophyllaceae Spergula chieusseana Pomel,(Pomel)
+wfo-1200149454,urn:lsid:ipni.org:names:77511220-1,Silene nocturna proles permixta,(Jord.) Rouy & Foucaud,Fl. France 3: 116. 1896 ,Caryophyllaceae,,Caryophyllaceae Silene permixta Jord.,(Jord.)
+wfo-1200149455,urn:lsid:ipni.org:names:77511223-1,Silene nocturna proles brachypetala,(Robill. & Castagne ex DC.) Rouy & Foucaud,Fl. France 3: 116. 1896 ,Caryophyllaceae,,Caryophyllaceae Silene brachypetala Robill. & Castagne ex DC.,(Robill. & Castagne ex DC.)
+wfo-1200147989,urn:lsid:ipni.org:names:77511174-1,Silene cucubalus proles boraeana,Rouy & Foucaud,Fl. France 3: 106. 1896 ,Caryophyllaceae,,,
+wfo-1200149458,urn:lsid:ipni.org:names:77511229-1,Silene venosa proles maritima,(With.) Samp.,Man. Fl. Port. 297. 1911 ,Caryophyllaceae,,Caryophyllaceae Silene maritima With.,(With.)
+wfo-1200147994,urn:lsid:ipni.org:names:77511192-1,Spergularia colorata proles purpurea,(Pers.) Samp.,"Bol. Soc. Brot. 24: 26. 1909 , nom. superfl.",Caryophyllaceae,,Caryophyllaceae Arenaria purpurea Pers.,(Pers.)
+wfo-1200149462,urn:lsid:ipni.org:names:77511242-1,Statice limonium proles serotina,(Rchb.) Rouy,Fl. France 10: 162. 1908 ,Plumbaginaceae,,Plumbaginaceae Statice serotina Rchb.,(Rchb.)
+wfo-1200147997,urn:lsid:ipni.org:names:77511205-1,Spergula morisonii proles linicola,(Boreau) Rouy & Foucaud,Fl. France 3: 299. 1896 ,Caryophyllaceae,,Caryophyllaceae Spergula linicola Boreau,(Boreau)
+wfo-1200149469,urn:lsid:ipni.org:names:77511266-1,Spergularia colorata proles rupicoloides,Samp.,Bol. Soc. Brot. 24: 26. 1909 ,Caryophyllaceae,,,
+wfo-1200149470,urn:lsid:ipni.org:names:77511267-1,Stellaria media proles apetala,(Ucria) Rouy & Foucaud,Fl. France 3: 230. 1896 ,Caryophyllaceae,,Caryophyllaceae Stellaria apetala Ucria,(Ucria)
+wfo-1200149471,urn:lsid:ipni.org:names:77511270-1,Spergularia rupicola proles australis,(Samp.) Samp.,Ann. Sci. Acad. Polytecn. Porto 27: 161. 1904 ,Caryophyllaceae,,Caryophyllaceae Spergularia rupicola Lebel var. australis Samp.,(Samp.)
+wfo-1200147999,urn:lsid:ipni.org:names:77511217-1,Silene cucubalus proles maritima,(With.) Rouy & Foucaud,"Fl. France 3: 107. 1896 , nom. illeg. homonym. post.",Caryophyllaceae,,Caryophyllaceae Silene maritima With.,(With.)
+wfo-1200149472,urn:lsid:ipni.org:names:77511274-1,Stellaria media proles catalaunica,Sennen & Pau,Treb. Inst. Catalana Hist. Nat. 3: 86. 1917 ,Caryophyllaceae,,,
+wfo-1200149475,urn:lsid:ipni.org:names:77511310-1,Stellaria media proles neglecta,(Lej.) Rouy & Foucaud,Fl. France 3: 229. 1896 ,Caryophyllaceae,,Caryophyllaceae Alsine neglecta Lej.,(Lej.)
+wfo-1200149476,urn:lsid:ipni.org:names:77511320-1,Statice filicaulis proles marizii,(Debeaux) Samp.,Man. Fl. Port. 365. 1912 ,Plumbaginaceae,,Plumbaginaceae Armeria eriophila Willk. var. marizii Debeaux,(Debeaux)
+wfo-1200149478,urn:lsid:ipni.org:names:77511385-1,Tunica prolifera proles velutina,(Guss.) Rouy & Foucaud,Fl. France 3: 160. 1896 ,Caryophyllaceae,,Caryophyllaceae Dianthus velutinus Guss.,(Guss.)
+wfo-1200148002,urn:lsid:ipni.org:names:77511234-1,Statice limonium proles nigricans,(Lafont) Rouy,Fl. France 10: 162. 1908 ,Plumbaginaceae,,Plumbaginaceae Statice nigricans Lafont,(Lafont)
+wfo-1200149479,urn:lsid:ipni.org:names:77511388-1,Tunica prolifera proles nanteuilii,(Burnat) Rouy & Foucaud,Fl. France 3: 160. 1896 ,Caryophyllaceae,,Caryophyllaceae Dianthus nanteuillii Burnat,(Burnat)
+wfo-1200148005,urn:lsid:ipni.org:names:77511247-1,Spergularia modesta proles urbica,(Leffler) Samp.,"Bol. Soc. Brot. 24: 27. 1909 , nom. superfl.",Caryophyllaceae,,Caryophyllaceae Lepigonum caninum Leffler var. urbicum Leffler,(Leffler)
+wfo-1200148007,urn:lsid:ipni.org:names:77511252-1,Statice articulata proles contortirameum,(Mabille) Rouy,Fl. France 10: 144. 1908 ,Plumbaginaceae,,Plumbaginaceae Statice contortiramea Mabille,(Mabille)
+wfo-1200148008,urn:lsid:ipni.org:names:77511259-1,Spergularia rubra proles polysperma,Sennen,Bol. Soc. Iber. Ci. Nat. 25: 218. 1926 ,Caryophyllaceae,,,
+wfo-1200148009,urn:lsid:ipni.org:names:77511263-1,Statice bahusiensis proles rariflora,(Drejer) Rouy,Fl. France 10: 164. 1908 ,Plumbaginaceae,,Plumbaginaceae Statice rariflora Drejer,(Drejer)
+wfo-1200148010,urn:lsid:ipni.org:names:77511273-1,Spergularia modesta proles marina,(L.) Samp.,Bol. Soc. Brot. 24: 27. 1909 ,Caryophyllaceae,,Caryophyllaceae Arenaria rubra  var. marina L.,(L.)
+wfo-1200148011,urn:lsid:ipni.org:names:77511302-1,Spergularia dillenii proles salina,(J.Presl) Rouy & Foucaud,Fl. France 3: 304. 1896 ,Caryophyllaceae,,Caryophyllaceae Spergularia salina J.Presl,(J.Presl)
+wfo-1200148016,urn:lsid:ipni.org:names:77511318-1,Spergularia modesta proles atheniensis,(Asch.) Samp.,"Bol. Soc. Brot. 24: 27. 1909 , nom. illeg. homonym. post.",Caryophyllaceae,,Caryophyllaceae Spergularia atheniensis Asch.,(Asch.)
+wfo-1200148073,urn:lsid:ipni.org:names:77511659-1,Chenopodium hircinum subf. denticulatum,A.Ludw.,Syn. Mitteleur. Fl. 5(1): 86. 1914 ,Chenopodiaceae,,,
+wfo-1200148077,urn:lsid:ipni.org:names:77511683-1,Chenopodium hircinum subf. angustatum,A.Ludw.,Syn. Mitteleur. Fl. 5(1): 86. 1914 ,Chenopodiaceae,,,
+wfo-1200148099,urn:lsid:ipni.org:names:77511830-1,Chenopodium album convar. leucocarpum,Alef.,Landw. Fl. 276. 1866 ,Chenopodiaceae,,,
+wfo-1200148100,urn:lsid:ipni.org:names:77511836-1,Beta vulgaris convar. cruenta,Alef.,Landw. Fl. 279. 1866 ,Chenopodiaceae,,,
+wfo-1200149543,urn:lsid:ipni.org:names:77511916-1,Beta vulgaris convar. cicla,(L.) Alef.,Landw. Fl. 278. 1866 ,Chenopodiaceae,,Chenopodiaceae Beta vulgaris L. var. cicla L.,(L.)
+wfo-1200148108,urn:lsid:ipni.org:names:77511864-1,Spinacia oleracea convar. acutifolia,Alef.,Landw. Fl. 273. 1866 ,Chenopodiaceae,,,
+wfo-1200149547,urn:lsid:ipni.org:names:77512003-1,Arenaria capillaris lusus glandulosa,Regel,Bull. Soc. Imp. Naturalistes Moscou 35(I): 250. 1862 ,Caryophyllaceae,,,
+wfo-1200149548,urn:lsid:ipni.org:names:77512045-1,Cerastium alpinum lusus hirsutum,Regel,"Bull. Soc. Imp. Naturalistes Moscou 35(I): 323. 1862 , nom. illeg. homonym. post.",Caryophyllaceae,,,
+wfo-1200148112,urn:lsid:ipni.org:names:77511881-1,Spinacia oleracea convar. rotundifolia,Alef.,Landw. Fl. 274. 1866 ,Chenopodiaceae,,,
+wfo-1200149552,urn:lsid:ipni.org:names:77512071-1,Gypsophila acutifolia lusus angustifolia,(Fenzl) Regel,Bull. Soc. Imp. Naturalistes Moscou 34(II): 535. 1862 ,Caryophyllaceae,,Caryophyllaceae Gypsophila acutifolia Spreng. var. angustifolia Fenzl,(Fenzl)
+wfo-1200149555,urn:lsid:ipni.org:names:77512115-1,Cerastium alpinum lusus lanatum,(Lam.) Regel,Bull. Soc. Imp. Naturalistes Moscou 35(I): 324. 1862 ,Caryophyllaceae,,Caryophyllaceae Cerastium lanatum Lam.,(Lam.)
+wfo-1200149559,urn:lsid:ipni.org:names:77512156-1,Gypsophila acutifolia lusus latifolia,(Fenzl) Regel,Bull. Soc. Imp. Naturalistes Moscou 34(II): 536. 1862 ,Caryophyllaceae,,Caryophyllaceae Gypsophila acutifolia Spreng. var. latifolia Fenzl,(Fenzl)
+wfo-1200148117,urn:lsid:ipni.org:names:77511899-1,Chenopodium album convar. melanocarpum,Alef.,Landw. Fl. 276. 1866 ,Chenopodiaceae,,,
+wfo-1200149565,urn:lsid:ipni.org:names:77512266-1,Silene graminifolia lusus subglabra,Regel,Bull. Soc. Imp. Naturalistes Moscou 34(II): 549. 1862 ,Caryophyllaceae,,,
+wfo-1200148122,urn:lsid:ipni.org:names:77511943-1,Alsine verna lusus leptophylla,Regel,Bull. Soc. Imp. Naturalistes Moscou 35(I): 226. 1862 ,Caryophyllaceae,,,
+wfo-1200148123,urn:lsid:ipni.org:names:77511958-1,Arenaria capillaris lusus communis,Regel,Bull. Soc. Imp. Naturalistes Moscou 35(I): 251. 1862 ,Caryophyllaceae,,,
+wfo-1200148124,urn:lsid:ipni.org:names:77511961-1,Arenaria capillaris lusus pygmaea,Regel,Bull. Soc. Imp. Naturalistes Moscou 35(I): 249. 1862 ,Caryophyllaceae,,,
+wfo-1200149568,urn:lsid:ipni.org:names:77512318-1,Stellaria borealis lusus crispa,(Cham. & Schltdl.) Regel,Bull. Soc. Imp. Naturalistes Moscou 35(I): 278. 1862 ,Caryophyllaceae,,Caryophyllaceae Stellaria crispa Cham. & Schltdl.,(Cham. & Schltdl.)
+wfo-1200148125,urn:lsid:ipni.org:names:77511972-1,Alsine macrocarpa lusus subfalcata,Regel,Bull. Soc. Imp. Naturalistes Moscou 35(I): 240. 1862 ,Caryophyllaceae,,,
+wfo-1200148127,urn:lsid:ipni.org:names:77511988-1,Alsine macrocarpa lusus brevipedunculata,Regel,Bull. Soc. Imp. Naturalistes Moscou 35(I): 238. 1862 ,Caryophyllaceae,,,
+wfo-1200148128,urn:lsid:ipni.org:names:77511998-1,Arenaria capillaris lusus alpina,Regel,Bull. Soc. Imp. Naturalistes Moscou 35(I): 252. 1862 ,Caryophyllaceae,,,
+wfo-1200148129,urn:lsid:ipni.org:names:77512001-1,Alsine verna lusus parviflora,Regel,Bull. Soc. Imp. Naturalistes Moscou 35(I): 224. 1862 ,Caryophyllaceae,,,
+wfo-1200148130,urn:lsid:ipni.org:names:77512002-1,Alsine verna lusus virescens,Regel,Bull. Soc. Imp. Naturalistes Moscou 35(I): 221. 1862 ,Caryophyllaceae,,,
+wfo-1200148131,urn:lsid:ipni.org:names:77512023-1,Arenaria capillaris lusus vulgaris,Regel,Bull. Soc. Imp. Naturalistes Moscou 35(I): 252. 1862 ,Caryophyllaceae,,,
+wfo-1200148132,urn:lsid:ipni.org:names:77512034-1,Alsine verna lusus rubescens,Regel,Bull. Soc. Imp. Naturalistes Moscou 35(I): 221. 1862 ,Caryophyllaceae,,,
+wfo-1200148133,urn:lsid:ipni.org:names:77512036-1,Alsine verna lusus strictiformis,Regel,Bull. Soc. Imp. Naturalistes Moscou 35(I): 227. 1862 ,Caryophyllaceae,,,
+wfo-1200148134,urn:lsid:ipni.org:names:77512040-1,Arenaria capillaris lusus longifolia,Regel,Bull. Soc. Imp. Naturalistes Moscou 35(I): 251. 1862 ,Caryophyllaceae,,,
+wfo-1200148135,urn:lsid:ipni.org:names:77512041-1,Dianthus alpinus lusus angustifolius,Regel,Bull. Soc. Imp. Naturalistes Moscou 34(II): 530. 1862 ,Caryophyllaceae,,,
+wfo-1200149619,urn:lsid:ipni.org:names:77512324-1,Silene graminifolia lusus tenuis,(Willd.) Regel,Bull. Soc. Imp. Naturalistes Moscou 34(II): 549. 1862 ,Caryophyllaceae,,Caryophyllaceae Silene tenuis Willd.,(Willd.)
+wfo-1200148136,urn:lsid:ipni.org:names:77512049-1,Cerastium alpinum lusus flavescens,Regel,Bull. Soc. Imp. Naturalistes Moscou 35(I): 320. 1862 ,Caryophyllaceae,,,
+wfo-1200148137,urn:lsid:ipni.org:names:77512050-1,Cerastium alpinum lusus taimyrense,Regel,Bull. Soc. Imp. Naturalistes Moscou 35(I): 323. 1862 ,Caryophyllaceae,,,
+wfo-1200149571,urn:lsid:ipni.org:names:77512326-1,Silene graminifolia lusus setifolia,(Turcz.) Regel,Bull. Soc. Imp. Naturalistes Moscou 34(II): 550. 1862 ,Caryophyllaceae,,Caryophyllaceae Silene jenisea Poir. var. setifolia Turcz.,(Turcz.)
+wfo-1200149572,urn:lsid:ipni.org:names:77512354-1,Stellaria longipes lusus laeta,(Richardson) Regel,Bull. Soc. Imp. Naturalistes Moscou 35(I): 297. 1862 ,Caryophyllaceae,,Caryophyllaceae Stellaria laeta Richardson,(Richardson)
+wfo-1200148141,urn:lsid:ipni.org:names:77512062-1,Cerastium alpinum lusus macrocarpum,(Fenzl) Regel,Bull. Soc. Imp. Naturalistes Moscou 35(I): 320. 1862 ,Caryophyllaceae,,Caryophyllaceae Cerastium vulgatum L. var. macrocarpum Fenzl,(Fenzl)
+wfo-1200148142,urn:lsid:ipni.org:names:77512069-1,Dianthus seguieri lusus angustifolius,Regel,Bull. Soc. Imp. Naturalistes Moscou 34(II): 526. 1862 ,Caryophyllaceae,,,
+wfo-1200148143,urn:lsid:ipni.org:names:77512074-1,Cerastium maximum lusus latifolium,Regel,Bull. Soc. Imp. Naturalistes Moscou 35(I): 309. 1862 ,Caryophyllaceae,,,
+wfo-1200149621,urn:lsid:ipni.org:names:77512372-1,Stellaria glauca lusus virens,(Fenzl) Regel,Bull. Soc. Imp. Naturalistes Moscou 35(I): 291. 1862 ,Caryophyllaceae,,Caryophyllaceae Stellaria glauca Salisb. var. virens Fenzl,(Fenzl)
+wfo-1200149573,urn:lsid:ipni.org:names:77512381-1,Stellaria graminea lusus brevifolia,Regel,"Bull. Soc. Imp. Naturalistes Moscou 35(I): 286. 1862 , nom. illeg.",Caryophyllaceae,,,
+wfo-1200148144,urn:lsid:ipni.org:names:77512080-1,Cerastium alpinum lusus pauciflorum,Regel,Bull. Soc. Imp. Naturalistes Moscou 35(I): 318. 1862 ,Caryophyllaceae,,,
+wfo-1200148145,urn:lsid:ipni.org:names:77512085-1,Dianthus alpinus lusus latifolius,Regel,Bull. Soc. Imp. Naturalistes Moscou 34(II): 530. 1862 ,Caryophyllaceae,,,
+wfo-1200148146,urn:lsid:ipni.org:names:77512092-1,Cerastium alpinum lusus ciliatum,Regel,Bull. Soc. Imp. Naturalistes Moscou 35(I): 321. 1862 ,Caryophyllaceae,,,
+wfo-1200148148,urn:lsid:ipni.org:names:77512095-1,Gypsophila acutifolia lusus glomerata,Regel,Bull. Soc. Imp. Naturalistes Moscou 34(II): 537. 1862 ,Caryophyllaceae,,,
+wfo-1200148149,urn:lsid:ipni.org:names:77512097-1,Cerastium alpinum lusus rigidum,Regel,Bull. Soc. Imp. Naturalistes Moscou 35(I): 321. 1862 ,Caryophyllaceae,,,
+wfo-1200148150,urn:lsid:ipni.org:names:77512102-1,Cerastium alpinum lusus arcticum,Regel,Bull. Soc. Imp. Naturalistes Moscou 35(I): 320. 1862 ,Caryophyllaceae,,,
+wfo-1200148152,urn:lsid:ipni.org:names:77512109-1,Cerastium maximum lusus angustifolium,Regel,Bull. Soc. Imp. Naturalistes Moscou 35(I): 309. 1862 ,Caryophyllaceae,,,
+wfo-1200148153,urn:lsid:ipni.org:names:77512112-1,Dianthus seguieri lusus pratensis,(M.Bieb.) Regel,Bull. Soc. Imp. Naturalistes Moscou 34(II): 526. 1862 ,Caryophyllaceae,,Caryophyllaceae Dianthus pratensis M.Bieb.,(M.Bieb.)
+wfo-1200148154,urn:lsid:ipni.org:names:77512118-1,Dianthus seguieri lusus humilis,Regel,Bull. Soc. Imp. Naturalistes Moscou 34(II): 526. 1862 ,Caryophyllaceae,,,
+wfo-1200148155,urn:lsid:ipni.org:names:77512122-1,Cerastium alpinum lusus kamtschaticum,Regel,Bull. Soc. Imp. Naturalistes Moscou 35(I): 323. 1862 ,Caryophyllaceae,,,
+wfo-1200148156,urn:lsid:ipni.org:names:77512123-1,Gypsophila acutifolia lusus caespitosa,(Turcz.) Regel,Bull. Soc. Imp. Naturalistes Moscou 34(II): 536. 1862 ,Caryophyllaceae,,Caryophyllaceae Gypsophila gmelinii (Fisch. ex DC.) Bunge var. caespitosa Turcz.,(Turcz.)
+wfo-1200148157,urn:lsid:ipni.org:names:77512126-1,Cerastium alpinum lusus mertensianum,Regel,Bull. Soc. Imp. Naturalistes Moscou 35(I): 318. 1862 ,Caryophyllaceae,,,
+wfo-1200148158,urn:lsid:ipni.org:names:77512131-1,Cerastium alpinum lusus leiopetalum,(Fenzl) Regel,Bull. Soc. Imp. Naturalistes Moscou 35(I): 319. 1862 ,Caryophyllaceae,,Caryophyllaceae Cerastium vulgatum L. var. leiopetalum Fenzl,(Fenzl)
+wfo-1200148160,urn:lsid:ipni.org:names:77512160-1,Gypsophila acutifolia lusus intermedia,(Turcz.) Regel,Bull. Soc. Imp. Naturalistes Moscou 34(II): 538. 1862 ,Caryophyllaceae,,Caryophyllaceae Gypsophila gmelinii (Fisch. ex DC.) Bunge var. intermedia Turcz.,(Turcz.)
+wfo-1200148162,urn:lsid:ipni.org:names:77512169-1,Gypsophila acutifolia lusus thesiifolia,(Ser.) Regel,Bull. Soc. Imp. Naturalistes Moscou 34(II): 538. 1862 ,Caryophyllaceae,,Caryophyllaceae Gypsophila thesiifolia Ser.,(Ser.)
+wfo-1200148164,urn:lsid:ipni.org:names:77512183-1,Gypsophila acutifolia lusus patrinii,(Ser.) Regel,Bull. Soc. Imp. Naturalistes Moscou 34(II): 537. 1862 ,Caryophyllaceae,,Caryophyllaceae Gypsophila patrinii Ser.,(Ser.)
+wfo-1200148172,urn:lsid:ipni.org:names:77512224-1,Gypsophila acutifolia lusus stevenii,(Fisch. ex Schrank) Regel,Bull. Soc. Imp. Naturalistes Moscou 34(II): 535. 1862 ,Caryophyllaceae,,Caryophyllaceae Gypsophila steveni Fisch. ex Schrank,(Fisch. ex Schrank)
+wfo-1200148174,urn:lsid:ipni.org:names:77512243-1,Silene inflata lusus scabra,Regel,Bull. Soc. Imp. Naturalistes Moscou 34(II): 547. 1862 ,Caryophyllaceae,,,
+wfo-1200148175,urn:lsid:ipni.org:names:77512245-1,Silene graminifolia lusus multiflora,Regel,Bull. Soc. Imp. Naturalistes Moscou 34(II): 551. 1862 ,Caryophyllaceae,,,
+wfo-1200148176,urn:lsid:ipni.org:names:77512246-1,Silene graminifolia lusus odorata,Regel,Bull. Soc. Imp. Naturalistes Moscou 34(II): 550. 1862 ,Caryophyllaceae,,,
+wfo-1200148179,urn:lsid:ipni.org:names:77512255-1,Silene inflata lusus glabra,Regel,Bull. Soc. Imp. Naturalistes Moscou 34(II): 546. 1862 ,Caryophyllaceae,,,
+wfo-1200148180,urn:lsid:ipni.org:names:77512261-1,Stellaria dichotoma lusus angustifolia,Regel,Bull. Soc. Imp. Naturalistes Moscou 35(I): 273. 1862 ,Caryophyllaceae,,,
+wfo-1200148181,urn:lsid:ipni.org:names:77512262-1,Silene keiskei lusus albescens,Takeda,Bot. Mag. (Tokyo) 24: 63. 1910 ,Caryophyllaceae,,,
+wfo-1200148182,urn:lsid:ipni.org:names:77512271-1,Stellaria borealis lusus csachalinensis,Regel,"Index Seminum (LE, Petropolitanus) 1863: 33. ",Caryophyllaceae,,,
+wfo-1200148183,urn:lsid:ipni.org:names:77512278-1,Stellaria borealis lusus glabra,Regel,Bull. Soc. Imp. Naturalistes Moscou 35(I): 277. 1862 ,Caryophyllaceae,,,
+wfo-1200148184,urn:lsid:ipni.org:names:77512281-1,Stellaria borealis lusus ciliata,Regel,Bull. Soc. Imp. Naturalistes Moscou 35(I): 276. 1862 ,Caryophyllaceae,,,
+wfo-1200148186,urn:lsid:ipni.org:names:77512288-1,Silene keiskei lusus leucantha,Takeda,Notes Roy. Bot. Gard. Edinburgh 8: 236. 1915 ,Caryophyllaceae,,,
+wfo-1200148187,urn:lsid:ipni.org:names:77512293-1,Silene graminifolia lusus ambigua,Regel,Bull. Soc. Imp. Naturalistes Moscou 34(II): 555. 1862 ,Caryophyllaceae,,,
+wfo-1200148189,urn:lsid:ipni.org:names:77512306-1,Stellaria borealis lusus dahurica,Regel,Bull. Soc. Imp. Naturalistes Moscou 35(I): 278. 1862 ,Caryophyllaceae,,,
+wfo-1200148190,urn:lsid:ipni.org:names:77512320-1,Silene graminifolia lusus elata,Regel,Bull. Soc. Imp. Naturalistes Moscou 34(II): 549. 1862 ,Caryophyllaceae,,,
+wfo-1200148193,urn:lsid:ipni.org:names:77512346-1,Stellaria glauca lusus melanocarpa,Regel,Bull. Soc. Imp. Naturalistes Moscou 35(I): 291. 1862 ,Caryophyllaceae,,,
+wfo-1200148194,urn:lsid:ipni.org:names:77512348-1,Stellaria glauca lusus virescens,Regel,Bull. Soc. Imp. Naturalistes Moscou 35(I): 293. 1862 ,Caryophyllaceae,,,
+wfo-1200148195,urn:lsid:ipni.org:names:77512351-1,Stellaria glauca lusus communis,Regel,Bull. Soc. Imp. Naturalistes Moscou 35(I): 290. 1862 ,Caryophyllaceae,,,
+wfo-1200148196,urn:lsid:ipni.org:names:77512353-1,Stellaria nemorum lusus amurensis,Regel,Bull. Soc. Imp. Naturalistes Moscou 35(I): 268. 1862 ,Caryophyllaceae,,,
+wfo-1200148197,urn:lsid:ipni.org:names:77512357-1,Stellaria graminea lusus rigidior,Regel,Bull. Soc. Imp. Naturalistes Moscou 35(I): 286. 1862 ,Caryophyllaceae,,,
+wfo-1200148198,urn:lsid:ipni.org:names:77512366-1,Stellaria graminea lusus chinensis,Regel,Bull. Soc. Imp. Naturalistes Moscou 35(I): 286. 1862 ,Caryophyllaceae,,,
+wfo-1200148199,urn:lsid:ipni.org:names:77512375-1,Stellaria graminea lusus procumbens,Regel,Bull. Soc. Imp. Naturalistes Moscou 35(I): 287. 1862 ,Caryophyllaceae,,,
+wfo-1200148200,urn:lsid:ipni.org:names:77512380-1,Stellaria glauca lusus caesia,Regel,Bull. Soc. Imp. Naturalistes Moscou 35(I): 293. 1862 ,Caryophyllaceae,,,
+wfo-1200148201,urn:lsid:ipni.org:names:77512392-1,Stellaria glauca lusus pilosula,Regel,Bull. Soc. Imp. Naturalistes Moscou 35(I): 292. 1862 ,Caryophyllaceae,,,
+wfo-1200148202,urn:lsid:ipni.org:names:77512395-1,Stellaria nemorum lusus subebracteolata,Regel,Bull. Soc. Imp. Naturalistes Moscou 35(I): 269. 1862 ,Caryophyllaceae,,,
+wfo-1200148203,urn:lsid:ipni.org:names:77512399-1,Stellaria glauca lusus subglabra,Regel,Bull. Soc. Imp. Naturalistes Moscou 35(I): 292. 1862 ,Caryophyllaceae,,,
+wfo-1200148204,urn:lsid:ipni.org:names:77512400-1,Stellaria glauca lusus glabra,Regel,Bull. Soc. Imp. Naturalistes Moscou 35(I): 294. 1862 ,Caryophyllaceae,,,
+wfo-1200148205,urn:lsid:ipni.org:names:77512402-1,Stellaria longipes lusus glabra,Regel,Bull. Soc. Imp. Naturalistes Moscou 35(I): 299. 1862 ,Caryophyllaceae,,,
+wfo-1200148206,urn:lsid:ipni.org:names:77512410-1,Stellaria longipes lusus nitida,(Hook.) Regel,Bull. Soc. Imp. Naturalistes Moscou 35(I): 298. 1862 ,Caryophyllaceae,,Caryophyllaceae Stellaria nitida Hook.,(Hook.)
+wfo-1200148207,urn:lsid:ipni.org:names:77512421-1,Stellaria glauca lusus glabrata,Regel,Bull. Soc. Imp. Naturalistes Moscou 35(I): 293. 1862 ,Caryophyllaceae,,,
+wfo-1200148208,urn:lsid:ipni.org:names:77512423-1,Stellaria glauca lusus uniflora,Regel,Bull. Soc. Imp. Naturalistes Moscou 35(I): 294. 1862 ,Caryophyllaceae,,,
+wfo-1200148209,urn:lsid:ipni.org:names:77512426-1,Stellaria longipes lusus boganidensis,Regel,Bull. Soc. Imp. Naturalistes Moscou 35(I): 298. 1862 ,Caryophyllaceae,,,
+wfo-1200148210,urn:lsid:ipni.org:names:77512430-1,Stellaria graminea lusus adscendens,Regel,Bull. Soc. Imp. Naturalistes Moscou 35(I): 285. 1862 ,Caryophyllaceae,,,
+wfo-1200148211,urn:lsid:ipni.org:names:77512439-1,Stellaria longipes lusus rigida,Regel,Bull. Soc. Imp. Naturalistes Moscou 35(I): 296. 1862 ,Caryophyllaceae,,,
+wfo-1200148212,urn:lsid:ipni.org:names:77512440-1,Stellaria longipes lusus pluriflora,Regel,Bull. Soc. Imp. Naturalistes Moscou 35(I): 298. 1862 ,Caryophyllaceae,,,
+wfo-1000096989,urn:lsid:ipni.org:names:77513203-1,Bistorta alopecuroides,(Turcz. ex Kom.) Nakai,J. Jap. Bot. 14: 735. 1938 ,Polygonaceae,,Polygonaceae Polygonum alopecuroides Turcz. ex Kom.,(Turcz. ex Kom.)
+wfo-1000097041,urn:lsid:ipni.org:names:77514101-1,Koenigia filicaulis,(Wall. ex Meisn.) Hedberg,Svensk Bot. Tidskr. 40: 391. 1946 ,Polygonaceae,,Polygonaceae Polygonum filicaule Wall. ex Meisn.,(Wall. ex Meisn.)
+wfo-1000097049,urn:lsid:ipni.org:names:77514182-1,Limonium tschurjukiense,(Klokov) Lavrenko,Descr. Veg. URSS 2: 669. 1956 ,Plumbaginaceae,,Plumbaginaceae Statice tshurjukiensis Klokov,(Klokov)
+wfo-1000097080,urn:lsid:ipni.org:names:77514613-1,Ptilotus spathulatus,(R.Br.) F.Muell.,Monthly Not. Pap. & Proc. Roy. Soc. Tasmania 1874: 77. 1875 ,Amaranthaceae,,Amaranthaceae Trichinium spathulatum R.Br.,(R.Br.)
+wfo-1000097088,urn:lsid:ipni.org:names:77514862-1,Spergularia microsperma,(Kindb.) Asch.,Beitr. Fl. Aethiop. 305. 1867 ,Caryophyllaceae,,Caryophyllaceae Lepigonum microspermum Kindb.,(Kindb.)
+wfo-1200149574,urn:lsid:ipni.org:names:77515100-1,Echinocereus enneacanthus var. carnosus,(Rümpler) J.Neumann,Bluh. Kakteen And. Sukk. Pflanzen 7. 1930 ,Cactaceae,,Cactaceae Echinocereus carnosus Rümpler,(Rümpler)
+wfo-1200149583,urn:lsid:ipni.org:names:77515159-1,Arenaria grandiflora subsp. incrassata,(Lange) C.Vicioso,Anales Jard. Bot. Madrid 6: 29. 1946 ,Caryophyllaceae,,Caryophyllaceae Arenaria incrassata Lange,(Lange)
+wfo-1200149586,urn:lsid:ipni.org:names:77515189-1,Cerastium pumilum var. glutinosum,(Wahlenb.) Beck,Glasn. Zemaljsk. Muz. Bosni Hercegovini 8: 487. 1906 ,Caryophyllaceae,,Caryophyllaceae Cerastium viscosum Pollich var. glutinosum Wahlenb.,(Wahlenb.)
+wfo-1000096856,urn:lsid:ipni.org:names:77515228-1,Pilosocereus heimenii,P.J.Braun & Z.J.G.Miranda,Kakteen And. Sukk. 77(11): 333. 2026 [Nov 2026] ,Cactaceae,,,
+wfo-1200146816,urn:lsid:ipni.org:names:77498383-1,Polygonum hydropiper f. vayredae,Sennen,"Bull. Soc. Bot. France 63: 134. 1916 , nom. nud.",Polygonaceae,,,
+wfo-1200148250,urn:lsid:ipni.org:names:77510531-1,Polygonum hydropiper proles vayredae,Sennen,"Bull. Soc. Bot. France 63: 134. 1916 , nom. nud.",Polygonaceae,,,
+wfo-1200148238,urn:lsid:ipni.org:names:77515640-1,Minuartia lydia var. kotschyana,(Boiss.) Bornm.,"Beih. Bot. Centralbl., Abt. 1. 27: 318. 1910 ",Caryophyllaceae,,Caryophyllaceae Alsine lydia Boiss. var. kotschyana Boiss.,(Boiss.)
+wfo-1200149626,urn:lsid:ipni.org:names:77515693-1,Fagopyrum esculentum var. homotropicum,(Ohnishi) Q.F.Chen,Crop Sci. (Madison) 44: 1511. 2004 [Sep 2004] ,Polygonaceae,nom. inval.    Contrary to Art. 41.5. ICN (2025): no full and direct reference to basionym.,Polygonaceae Fagopyrum homotropicum Ohnishi,(Ohnishi)

@@ -1,0 +1,621 @@
+WFOID,IPNID,scientificName,authorship,namePublishedin,nomenclaturalStatus,originalName,originalNameAuthor
+wfo-1000096750,urn:lsid:ipni.org:names:77484418-1,Achyrocline argentea,Cortés,Fl. Colombia Terap. Industr. Cat. Geol. 258. 1897 ,nom. inval. nom. nud.,,
+wfo-1000096761,urn:lsid:ipni.org:names:77484431-1,Saussurea sejilaensis,Jian Luo & W.Die Liu,Phytotaxa 783(2): 155. 2026 [4 Nov 2026] ,,,
+wfo-1000096769,urn:lsid:ipni.org:names:77484441-1,Aster elatior,Poit. & Vilm.,Bon Jard. 1833: 681. ,,,
+wfo-1000096770,urn:lsid:ipni.org:names:77484443-1,Gnaphalium vargasianum,Sch.Bip.,Linnaea 30(2): 180. 1859 ,nom. inval. nom. nud.,,
+wfo-1200145558,urn:lsid:ipni.org:names:77484970-1,Achillea millefolium f. perrubriflora,C.G.Westerl.,Bot. Not. 1906: 1. ,,,
+wfo-1200145559,urn:lsid:ipni.org:names:77484988-1,Achillea millefolium f. plecicaensis,Nyár. & Prodan,Fl. Republ. Socialist. România 9: ?. 1964 ,,,
+wfo-1200145560,urn:lsid:ipni.org:names:77484992-1,Achillea micrantha f. tenuisecta,Heimerl ex Nábělek,Spisy Přír. Fak. Masarykovy Univ. 52: 13. 1925 ,,,
+wfo-1200148252,urn:lsid:ipni.org:names:77485010-1,Achillea setacea f. dolopica,(Freyn & Sint.) Hayek,Repert. Spec. Nov. Regni Veg. Beih. 30(2): 640. 1931 ,,Asteraceae Achillea setacea Waldst. & Kit. subsp. dolopica Freyn & Sint.,(Freyn & Sint.)
+wfo-1200145562,urn:lsid:ipni.org:names:77485011-1,Achillea millefolium f. neumannii,Montell,Memoranda Soc. Fauna Fl. Fenn. 20: 94. 1945 ,,,
+wfo-1200145564,urn:lsid:ipni.org:names:77485063-1,Achillea ptarmicoides f. lilacina,Nakai,Bot. Mag. (Tokyo) 34: 52. 1920 ,,,
+wfo-1200145700,urn:lsid:ipni.org:names:77486054-1,Andryala canariensis f. sinuatifolia,(H.Lindb.) Maire,Cat. Pl. Maroc 3: 840. 1934 ,,,(H.Lindb.)
+wfo-1200145701,urn:lsid:ipni.org:names:77486059-1,Andryala lyrata f. sordida,Font Quer,Bol. Real Soc. Esp. Hist. Nat. 20: 175. 1920 ,,,
+wfo-1200145702,urn:lsid:ipni.org:names:77486063-1,Andryala mogadorensis f. sinuatifolia,H.Lindb.,"Acta Soc. Sci. Fenn., Ser. B, Opera Biol. 1(2): 152. 1932 ",,,
+wfo-1200148279,urn:lsid:ipni.org:names:77486098-1,Anaphalis contorta f. morrisonicola,Hayata,J. Coll. Agric. Imp. Univ. Tokyo 25(19): 129. 1908 ,,,
+wfo-1200145712,urn:lsid:ipni.org:names:77486131-1,Anthemis tinctoria f. pentelica,Briq. & Cavill.,Fl. Alpes Marit. 6: 162. 1916 ,,,
+wfo-1200145713,urn:lsid:ipni.org:names:77486140-1,Anthemis biebersteiniana f. rudolphiana,(Adams) Boiss.,Fl. Orient. 3: 287. 1875 ,,Asteraceae Anthemis rudolphiana Adams,(Adams)
+wfo-1200145715,urn:lsid:ipni.org:names:77486154-1,Anthemis biebersteiniana f. marschalliana,(Willd.) Boiss.,"Fl. Orient. 3: 287. 1875 , nom. superfl.",,Asteraceae Anthemis marschalliana Willd.,(Willd.)
+wfo-1200145717,urn:lsid:ipni.org:names:77486170-1,Anthemis mucronulata f. elegans,Fiori,Fl. Anal. Italia 3: 256. 1903 ,,,
+wfo-1200145719,urn:lsid:ipni.org:names:77486199-1,Antennaria dioica f. ramosa,Brenner,Meddeland. Soc. Fauna Fl. Fenn. 13: 243. 1886 ,,,
+wfo-1200148285,urn:lsid:ipni.org:names:77486367-1,Arctotis aspera f. undulata,(P.J.Bergius) Voss,"Vilm. Blumengärtn., ed. 3. 1: 541. 1894 ",,Asteraceae Arctotis aspera L. var. undulata P.J.Bergius,(P.J.Bergius)
+wfo-1200145733,urn:lsid:ipni.org:names:77486395-1,Arctotis aspera f. melanocycla,(Willd.) Voss,"Vilm. Blumengärtn., ed. 3. 1: 541. 1894 ",,Asteraceae Arctotis melanocycla Willd.,(Willd.)
+wfo-1200148289,urn:lsid:ipni.org:names:77486492-1,Artemisia campestris f. pubescens,Werner Christ.,"Fl. Kiel 230. 1922 , nom. illeg. homonym. post.",,,
+wfo-1200145736,urn:lsid:ipni.org:names:77486493-1,Artemisia dubia f. communis,Pamp.,"Nuovo Giorn. Bot. Ital. n.s., 33: 448. 1926 ",,,
+wfo-1200145737,urn:lsid:ipni.org:names:77486500-1,Artemisia dracunculus f. thomsonii,Pamp.,"Nuovo Giorn. Bot. Ital. n.s., 36: 379. 1929 ",,,
+wfo-1200145738,urn:lsid:ipni.org:names:77486504-1,Artemisia anethifolia f. gracilis,Pamp.,Contr. Inst. Bot. Natl. Acad. Peiping 2(10): 504. 1934 ,,,
+wfo-1200145739,urn:lsid:ipni.org:names:77486508-1,Arnica unalaschcensis f. semiplena,Nakai,J. Jap. Bot. 14: 743. 1938 ,,,
+wfo-1200148290,urn:lsid:ipni.org:names:77486521-1,Artemisia absinthium f. argentea,(Aspegren ex Svanlund) Neuman,Sver. Fl. 19. 1901 ,,Asteraceae Artemisia absinthium L. var. argentea Aspegren ex Svanlund,(Aspegren ex Svanlund)
+wfo-1200145743,urn:lsid:ipni.org:names:77486526-1,Artemisia laciniata f. stricta,(Besser) Pamp.,"Nuovo Giorn. Bot. Ital. n.s., 34: 673. 1927 ",,Asteraceae Artemisia punctata Besser var. stricta Besser,(Besser)
+wfo-1200145744,urn:lsid:ipni.org:names:77486529-1,Artemisia dubia f. leptostachya,(DC.) Pamp.,"Nuovo Giorn. Bot. Ital. n.s., 33: 450. 1926 ",,Asteraceae Artemisia leptostachya DC.,(DC.)
+wfo-1200148292,urn:lsid:ipni.org:names:77486532-1,Artemisia sacrorum f. vestita,(Wall. &  ex Besser) Kom.,Trudy Imp. S.-Peterburgsk. Bot. Sada 25: 664. 1907 ,,Asteraceae Artemisia vestita Wall. &  ex Besser,(Wall. &  ex Besser)
+wfo-1200145745,urn:lsid:ipni.org:names:77486535-1,Artemisia marschalliana f. abbreviata,Krasch.,Fl. Zapadnoi Sibiri 11: 2773. 1949 ,,,
+wfo-1200145746,urn:lsid:ipni.org:names:77486537-1,Artemisia sacrorum f. discolor,Kom.,Trudy Imp. S.-Peterburgsk. Bot. Sada 25: 664. 1907 ,,,
+wfo-1200145747,urn:lsid:ipni.org:names:77486539-1,Artemisia rubripes f. gracilis,Kitag.,Lin. Fl. Manshur. 430. 1939 ,,,
+wfo-1200145748,urn:lsid:ipni.org:names:77486541-1,Artemisia gigantea f. electa,(Pamp.) H.Hara,Bot. Mag. (Tokyo) 52: 4. 1938 ,,Asteraceae Artemisia nipponica Pamp. var. electa Pamp.,(Pamp.)
+wfo-1200145749,urn:lsid:ipni.org:names:77486544-1,Artemisia keiskeana f. hirtella,Nakai,Bot. Mag. (Tokyo) 26: 101. 1912 ,,,
+wfo-1200145750,urn:lsid:ipni.org:names:77486546-1,Artemisia nilagirica f. lobulata,Pamp.,"Nuovo Giorn. Bot. Ital. n.s., 33: 456. 1926 ",,,
+wfo-1200145751,urn:lsid:ipni.org:names:77486547-1,Artemisia sacrorum f. japonica,Pamp.,"Nuovo Giorn. Bot. Ital. n.s., 34: 695. 1927 ",,,
+wfo-1200145752,urn:lsid:ipni.org:names:77486548-1,Artemisia stolonifera f. dissecta,(Pamp.) Kitam.,"Mem. Coll. Sci. Kyoto Imp. Univ., Ser. B, Biol. 15: 422. 1940 ",,,(Pamp.)
+wfo-1200145753,urn:lsid:ipni.org:names:77486553-1,Artemisia sacrorum f. platryphylla,Pamp.,"Nuovo Giorn. Bot. Ital. n.s., 34: 695. 1927 ",,,
+wfo-1200145754,urn:lsid:ipni.org:names:77486554-1,Artemisia strongylocephala f. virgata,Pamp.,"Nuovo Giorn. Bot. Ital. n.s., 34: 178. 1927 ",,,
+wfo-1200145755,urn:lsid:ipni.org:names:77486559-1,Artemisia montana f. septentrionalis,Pamp.,"Nuovo Giorn. Bot. Ital. n.s., 36: 464. 1930 ",,,
+wfo-1200145756,urn:lsid:ipni.org:names:77486560-1,Artemisia freyniana f. vestita,(Pamp.) Kitag.,J. Jap. Bot. 41: 367. 1966 ,,,(Pamp.)
+wfo-1200145757,urn:lsid:ipni.org:names:77486565-1,Artemisia rupestris f. alpina,Krylov,Fl. Zapadnoi Sibiri 3: 652. 1904 ,,,
+wfo-1200148293,urn:lsid:ipni.org:names:77486568-1,Artemisia japonica f. manshurica,Kom.,Trudy Imp. S.-Peterburgsk. Bot. Sada 25: 656. 1907 ,,,
+wfo-1200148294,urn:lsid:ipni.org:names:77486575-1,Artemisia lagocephala f. triloba,(Ledeb.) Pamp.,"Nuovo Giorn. Bot. Ital. n.s., 34: 45. 1927 ",,Asteraceae Artemisia besseriana Ledeb. var. triloba Ledeb.,(Ledeb.)
+wfo-1200145758,urn:lsid:ipni.org:names:77486578-1,Artemisia vestita f. hololeuca,Kitag.,Lin. Fl. Manshur. 434. 1939 ,,,
+wfo-1200145759,urn:lsid:ipni.org:names:77486579-1,Artemisia sacrorum f. pygmaea,Krylov,Fl. Zapadnoi Sibiri 3: 642. 1904 ,,,
+wfo-1200145760,urn:lsid:ipni.org:names:77486583-1,Artemisia dubia f. congesta,Pamp.,"Nuovo Giorn. Bot. Ital. n.s., 33: 450. 1926 ",,,
+wfo-1200145761,urn:lsid:ipni.org:names:77486585-1,Artemisia rupestris f. salsuginea,Krylov,Fl. Zapadnoi Sibiri 3: 652. 1904 ,,,
+wfo-1200145762,urn:lsid:ipni.org:names:77486586-1,Artemisia vulgaris f. serratifolia,Regel,"Mém. Acad. Imp. Sci. Saint Pétersbourg, Sér. 7. 4(4): 86. 1861 ",,,
+wfo-1200145763,urn:lsid:ipni.org:names:77486588-1,Artemisia freyniana f. discolor,(Kom.) Kitag.,J. Jap. Bot. 41: 367. 1966 ,,,(Kom.)
+wfo-1200145764,urn:lsid:ipni.org:names:77486592-1,Artemisia mongolica f. viscosa,Pamp.,"Nuovo Giorn. Bot. Ital. n.s., 36: 412. 1930 ",,,
+wfo-1200145765,urn:lsid:ipni.org:names:77486595-1,Artemisia japonica f. chinensis,Pamp.,"Nuovo Giorn. Bot. Ital. n.s., 36: 658. 1930 ",,,
+wfo-1200145766,urn:lsid:ipni.org:names:77486596-1,Artemisia glabrata f. vestita,Pamp.,"Nuovo Giorn. Bot. Ital. n.s., 34: 669. 1927 ",,,
+wfo-1200148295,urn:lsid:ipni.org:names:77486600-1,Artemisia japonica f. eriopoda,(Bunge) Pamp.,"Nuovo Giorn. Bot. Ital. n.s., 36: 665. 1930 ",,Asteraceae Artemisia eriopoda Bunge,(Bunge)
+wfo-1200145767,urn:lsid:ipni.org:names:77486605-1,Artemisia laciniata f. paniculata,Krylov,Fl. Altai Gov. Tomsk 3: 646. 1904 ,,,
+wfo-1200148296,urn:lsid:ipni.org:names:77486608-1,Artemisia gigantea f. shikotaensis,(Kitam.) H.Hara,Bot. Mag. (Tokyo) 52: 4. 1938 ,,Asteraceae Artemisia shikotaensis Kitam.,(Kitam.)
+wfo-1200145768,urn:lsid:ipni.org:names:77486609-1,Artemisia maritima f. subereota,Ledeb.,Fl. Ross. 2: 572. 1845 ,,,
+wfo-1200145769,urn:lsid:ipni.org:names:77486612-1,Artemisia dubia f. ovata,Pamp.,"Nuovo Giorn. Bot. Ital. n.s., 33: 452. 1926 ",,,
+wfo-1200145770,urn:lsid:ipni.org:names:77486635-1,Aster ageratoides f. candidus,M.Mizush.,J. Jap. Bot. 34: 159. 1959 ,,,
+wfo-1200145773,urn:lsid:ipni.org:names:77486665-1,Aster ciliosus f. albiflorus,Uyeki,Acta Phytotax. Geobot. 7: 17. 1938 ,,,
+wfo-1200145774,urn:lsid:ipni.org:names:77486669-1,Aster associatus f. brachylobus,Kitag.,Lin. Fl. Manshur. 439. 1939 ,,,
+wfo-1200145778,urn:lsid:ipni.org:names:77486720-1,Aster altaicus f. discoideus,Kitam.,Fl. W. Pakistan 143. 1964 ,,,
+wfo-1200145779,urn:lsid:ipni.org:names:77486722-1,Aster trinervius f. albovariegatus,(Kitam.) Kitam.,Acta Phytotax. Geobot. 21: 127. 1965 ,,Asteraceae Aster ageratoides Turcz. f. albovariegatus Kitam.,(Kitam.)
+wfo-1200145785,urn:lsid:ipni.org:names:77486837-1,Atractylodes chinensis f. erosodentata,(Koidz.) Koidz.,Acta Horti Gothob. 12: 308. 1938 ,,Asteraceae Atractylodes erosodentata Koidz.,(Koidz.)
+wfo-1200148307,urn:lsid:ipni.org:names:77487179-1,Bidens cernua f. radiata,(Roth) Kindb.,Östgöta Fl. 322. 1861 ,,Asteraceae Bidens cernua L. var. radiata Roth,(Roth)
+wfo-1200148311,urn:lsid:ipni.org:names:77487219-1,Bidens pilosa f. bipinnata,Kuntze,"Revis. Gen. Pl. 1: 322. 1891 , nom. illeg. homonym. post.",,,
+wfo-1200148312,urn:lsid:ipni.org:names:77487221-1,Bidens pilosa f. decomposita,Kuntze,"Revis. Gen. Pl. 1: 322. 1891 , nom. illeg. homonym. post.",,,
+wfo-1200145838,urn:lsid:ipni.org:names:77487779-1,Calliopsis bicolor f. speciosa,T.Moore,Proc. Roy. Hort. Soc. London 1: 308. 1860 ,,,
+wfo-1200145839,urn:lsid:ipni.org:names:77487811-1,Calliopsis bicolor f. tubulosa,T.Moore,Proc. Roy. Hort. Soc. London 1: 308. 1860 ,,,
+wfo-1200148356,urn:lsid:ipni.org:names:77488431-1,Carduus crispus f. albus,(Makino) H.Hara,Enum. Spermatophytarum Japon. 2: 153. 1952 ,,,(Makino)
+wfo-1200148358,urn:lsid:ipni.org:names:77489046-1,Carlina acaulis f. simplex,(Waldst. & Kit.) Meusel & Werner,"Wiss. Z. Martin-Luther-Univ. Halle-Wittenberg, Math.-Naturwiss. Reihe 11: 285. 1962 ",,Asteraceae Carlina simplex Waldst. & Kit.,(Waldst. & Kit.)
+wfo-1200145907,urn:lsid:ipni.org:names:77488442-1,Carduus platypus f. major,Pau,Bol. Soc. Aragonesa Ci. Nat. 14: 211. 1915 ,,,
+wfo-1200145908,urn:lsid:ipni.org:names:77488448-1,Carduus ammophilus f. bourgeanus,(Boiss. & Reut.) Font Quer,Exsicc. (Iter Marocc.) 1930: n.° 686. 1931 ,,Asteraceae Carduus bourgeanus Boiss. & Reut.,(Boiss. & Reut.)
+wfo-1200145909,urn:lsid:ipni.org:names:77488468-1,Carduus reuterianus f. baeticus,(Boiss. & Reut.) Pau,Not. Bot. Fl. Españ. 6: 65. 1896 ,,Asteraceae Carduus baeticus Boiss. & Reut.,(Boiss. & Reut.)
+wfo-1200145910,urn:lsid:ipni.org:names:77488500-1,Carduus nutans f. leucanthus,(Willk.) Arènes,"Mém. Mus. Natl. Hist. Nat. n.s., 24: 235. 1949 ",,Asteraceae Carduus chrysacanthus Ten. var. leucanthus Willk.,(Willk.)
+wfo-1200148359,urn:lsid:ipni.org:names:77489124-1,Centaurea aspera f. praetermissa,(Martrin-Donos) C.Arnaud,Bull. Soc. Dauphin. Échange Pl. 14: 580. 1887 ,,Asteraceae Centaurea praetermissa Martrin-Donos,(Martrin-Donos)
+wfo-1200145914,urn:lsid:ipni.org:names:77489065-1,Carlina vulgaris f. humilliana,T.Wulff,Bot. Not. 1896: 60. ,,,
+wfo-1200145915,urn:lsid:ipni.org:names:77489096-1,Carlina vulgaris f. humillima,T.Wulff,Bot. Not. 1896: 60. ,,,
+wfo-1200148361,urn:lsid:ipni.org:names:77489138-1,Centaurea axillaris f. occitanica,Rouy ex M.B.Martin,Bull. Soc. Bot. France 35: 442. 1888 ,,,
+wfo-1200145916,urn:lsid:ipni.org:names:77489125-1,Centaurea barcinonensis f. latisecta,Sennen,Exsicc. (Pl. Espagne) 1925: n.° 5343. 1926 ,,,
+wfo-1200145917,urn:lsid:ipni.org:names:77489129-1,Centaurea gallica f. herminii,(Rouy) Gugler,Ann. Hist.-Nat. Mus. Natl. Hung. 6: 159. 1907 ,,Asteraceae Centaurea herminii Rouy,(Rouy)
+wfo-1200145919,urn:lsid:ipni.org:names:77489149-1,Centaurea gallica f. hanryi,(Jord.) Gugler,Ann. Hist.-Nat. Mus. Natl. Hung. 6: 159. 1907 ,,Asteraceae Centaurea hanrii Jord.,(Jord.)
+wfo-1200145920,urn:lsid:ipni.org:names:77489160-1,Centaurea boissieri f. tenuiloba,Freyn,"Iter III Hispanicum 420. 1891 , nom. nud.",,,
+wfo-1200145921,urn:lsid:ipni.org:names:77489161-1,Centaurea cana f. fulgens,Bornm.,Repert. Spec. Nov. Regni Veg. Beih. 89: 375. 1944 ,,,
+wfo-1200145923,urn:lsid:ipni.org:names:77489172-1,Centaurea aspera f. parcespinulosa,Sennen,Diagn. Nouv. 128. 1936 ,,,
+wfo-1200145924,urn:lsid:ipni.org:names:77489186-1,Centaurea amblensis f. luisieri,(Samp.) Laínz,Anales Inst. Bot. Cavanilles 13: 490. 1956 ,,Asteraceae Centaurea luisieri Samp.,(Samp.)
+wfo-1200145927,urn:lsid:ipni.org:names:77489220-1,Centaurea polyacantha f. pallida,Maire,Bull. Soc. Hist. Nat. Afrique N. 29: 426. 1938 ,,,
+wfo-1200145928,urn:lsid:ipni.org:names:77489224-1,Centaurea scabiosa f. heterophylla,Beck,Fl. Nieder-Österreich 2: 1260. 1890 ,,,
+wfo-1200145929,urn:lsid:ipni.org:names:77489226-1,Centaurea immanuelis-loewii f. spinescens,Rohlena,"Věstn. Ceské Společn. Nauk, Tř. Mat.-Přír. 1935(3): 4. ",,,
+wfo-1200145930,urn:lsid:ipni.org:names:77489229-1,Centaurea jacea f. alvarensis,J.Erikson,Bot. Not. 1901: 202. ,,,
+wfo-1200145931,urn:lsid:ipni.org:names:77489230-1,Centaurea latronum f. virens,Pau,Bol. Soc. Aragonesa Ci. Nat. 6: 27. 1907 ,,,
+wfo-1200145932,urn:lsid:ipni.org:names:77489231-1,Centaurea limbata f. exigua,Merino,"Brotéria, Sér. Bot. 13: 21. 1915 ",,,
+wfo-1200148369,urn:lsid:ipni.org:names:77489277-1,Centaurea tenuifolia f. pinae,(Pau) Gugler,Ann. Hist.-Nat. Mus. Natl. Hung. 6: 173. 1907 ,,Asteraceae Centaurea pinae Pau,(Pau)
+wfo-1200145933,urn:lsid:ipni.org:names:77489237-1,Centaurea ornata f. crocea,Cuatrec.,"Treb. Mus. Ci. Nat. Barcelona, Sèr. Bot. 12: 466. 1929 , nom. nud.",,,
+wfo-1200145934,urn:lsid:ipni.org:names:77489240-1,Centaurea polyacantha f. colorata,Maire,Bull. Soc. Hist. Nat. Afrique N. 29: 426. 1938 ,,,
+wfo-1200145935,urn:lsid:ipni.org:names:77489241-1,Centaurea resupinata f. nana,Merino,"Brotéria, Sér. Bot. 13: 20. 1915 ",,,
+wfo-1200145937,urn:lsid:ipni.org:names:77489250-1,Centaurea jacea f. pinnatifida,Fiori,Fl. Anal. Italia 3: 326. 1904 ,,,
+wfo-1200145938,urn:lsid:ipni.org:names:77489251-1,Centaurea iserniana f. longispinosa,Pau,Bol. Soc. Aragonesa Ci. Nat. 15: 67. 1916 ,,,
+wfo-1200145939,urn:lsid:ipni.org:names:77489252-1,Centaurea spinosa f. glabrata,Heldr.,Exsicc. (Herb. Graec. Norm.) 1889: n.° 1045. ,,,
+wfo-1200145940,urn:lsid:ipni.org:names:77489256-1,Centaurea paniculata f. atra,Merino,"Brotéria, Sér. Bot. 13: 26. 1915 ",,,
+wfo-1200145941,urn:lsid:ipni.org:names:77489257-1,Centaurea jacea f. dumeticola,Sennen,Exsicc. (Pl. Espagne) 1925: n.° 5339. 1926 ,,,
+wfo-1200145942,urn:lsid:ipni.org:names:77489260-1,Centaurea limbata f. elata,Pau,Bol. Soc. Aragonesa Ci. Nat. 1: 49. 1902 ,,,
+wfo-1200145943,urn:lsid:ipni.org:names:77489261-1,Cephalonoplos segetum f. albiflora,(Nakai) Kitam.,Acta Phytotax. Geobot. 3: 8. 1934 ,,,(Nakai)
+wfo-1200145944,urn:lsid:ipni.org:names:77489265-1,Centaurea ornata f. tenuisecta,Cuatrec.,"Treb. Mus. Ci. Nat. Barcelona, Sèr. Bot. 12: 466. 1929 , nom. nud.",,,
+wfo-1200145945,urn:lsid:ipni.org:names:77489267-1,Centaurea paniculata f. straminea,Arènes,Agron. Lusit. 11: 27. 1949 ,,,
+wfo-1200145946,urn:lsid:ipni.org:names:77489275-1,Centaurea limbata f. asperifoliata,Merino,"Brotéria, Sér. Bot. 13: 22. 1915 ",,,
+wfo-1200145947,urn:lsid:ipni.org:names:77489276-1,Centaurea melitensis f. apula,(Lam.) Cout.,Fl. Portugal 658. 1913 ,,Asteraceae Centaurea apula Lam.,(Lam.)
+wfo-1200148371,urn:lsid:ipni.org:names:77489288-1,Centaurea scabiosa f. dumetorum,Beck,Fl. Nieder-Österreich 1259. 1893 ,,,
+wfo-1200145948,urn:lsid:ipni.org:names:77489281-1,Centaurea limbata f. propinqua,Merino,"Brotéria, Sér. Bot. 13: 23. 1915 ",,,
+wfo-1200145949,urn:lsid:ipni.org:names:77489285-1,Centaurea prostrata f. tenuisecta,Pau,Anales Soc. Esp. Hist. Nat. 27: 435. 1898 ,,,
+wfo-1200145950,urn:lsid:ipni.org:names:77489290-1,Centaurea limbata f. mixta,Merino,Contr. Fl. Galicia Supl. 1: 22. 1898 ,,,
+wfo-1200145951,urn:lsid:ipni.org:names:77489292-1,Centaurea hellenica f. intermedia,Heldr.,Exsicc. (Herb. Graec. Norm.) 1889: n.° 1047b. ,,,
+wfo-1200145954,urn:lsid:ipni.org:names:77489302-1,Centaurea maculosa f. rhodopaea,Hayek & H.Wagner,Repert. Spec. Nov. Regni Veg. 12: 125. 1913 ,,,
+wfo-1200145957,urn:lsid:ipni.org:names:77489310-1,Centaurea pungens f. alobyphylla,Pau,Bol. Real Soc. Esp. Hist. Nat. 21: 201. 1921 ,,,
+wfo-1200145958,urn:lsid:ipni.org:names:77489318-1,Centaurea micrantha f. arguta,Merino,"Brotéria, Sér. Bot. 13: 29. 1915 ",,,
+wfo-1200145973,urn:lsid:ipni.org:names:77489529-1,Chrysanthemum fuscatum f. pubescens,Trotter,"Nuovo Giorn. Bot. Ital. n.s., 22: 358. 1915 ",,,
+wfo-1200145974,urn:lsid:ipni.org:names:77489532-1,Chrysanthemum atratum f. pinnatifidum,(Fenzl) Fiori,Nuov. Fl. Italia 2: 627. 1927 ,,Asteraceae Tanacetum monspeliense Sch.Bip. var. pinnatifidum Fenzl,(Fenzl)
+wfo-1200148383,urn:lsid:ipni.org:names:77489572-1,Chrysanthemum leucanthemum f. pallidum,Fiori,Fl. Italia 3: 240. 1903 ,,,
+wfo-1200145975,urn:lsid:ipni.org:names:77489542-1,Chamaemelum tempskyanum f. discoideum,Freyn & Sint.,Bull. Herb. Boissier 5: 781. 1897 ,,,
+wfo-1200145977,urn:lsid:ipni.org:names:77489548-1,Chrysanthemum indicum f. lactiflorum,Hiyama,J. Jap. Bot. 28: 151. 1953 ,,,
+wfo-1200145979,urn:lsid:ipni.org:names:77489554-1,Chrysanthemum myconis f. albidum,(DC.) Fiori,Fl. Anal. Italia 3: 237. 1903 ,,Asteraceae Pyrethrum myconis (L.) Moench var. albidum DC.,(DC.)
+wfo-1200145980,urn:lsid:ipni.org:names:77489559-1,Chrysanthemum parthenium f. flosculosum,(DC.) Beck,Fl. Nieder-Österreich 1204. 1893 ,,,(DC.)
+wfo-1200145981,urn:lsid:ipni.org:names:77489561-1,Chrysanthemum leucanthemum f. vallisumbrosae,Fiori,Fl. Italia 3: 240. 1903 ,,,
+wfo-1200148384,urn:lsid:ipni.org:names:77489598-1,Chrysanthemum zawadzkii f. tenuisectum,(Kitag.) Kitag.,J. Jap. Bot. 41: 191. 1966 ,,Asteraceae Chrysanthemum zawadzkii Herbich var. tenuisectum Kitag.,(Kitag.)
+wfo-1200148385,urn:lsid:ipni.org:names:77489640-1,Cirsium maritimum f. leucanthum,(Nakai ex Honda) Makino,"Ill. Fl. Nippon 22, f. 64. 1940 ",,Asteraceae Cirsium maritimum Makino var. leucanthum Nakai ex Honda,(Nakai ex Honda)
+wfo-1200145984,urn:lsid:ipni.org:names:77489574-1,Cichorium intybus f. fasciatum,Gaudin,Fl. Helv. 5: 149. 1829 ,,,
+wfo-1200145986,urn:lsid:ipni.org:names:77489588-1,Chrysanthemum leucanthemum f. tubiflorum,J.Henriksson,Bot. Not. 1911: 187. ,,,
+wfo-1200145987,urn:lsid:ipni.org:names:77489592-1,Chrysanthemum fuscatum f. subcanescens,Trotter,"Nuovo Giorn. Bot. Ital. n.s., 22: 358. 1915 ",,,
+wfo-1200145990,urn:lsid:ipni.org:names:77489621-1,Cirsium chikushiense f. albiflorum,Sakata,J. Jap. Bot. 33: 28. 1958 ,,,
+wfo-1200145991,urn:lsid:ipni.org:names:77489625-1,Cirsium buergeri f. albiflorum,Honda,"Nom. Pl. Japonic., ed. emend. 375. 1957 ",,,
+wfo-1200145992,urn:lsid:ipni.org:names:77489631-1,Cirsium segetum f. albiflorum,Nakai,Bot. Mag. (Tokyo) 26: 356. 1912 ,,,
+wfo-1200145993,urn:lsid:ipni.org:names:77489642-1,Cirsium corbariense f. glabratum,Sennen,"Exsicc. (Pl. Espagne) 1906: n.° 181. 1907 , nom. illeg. homonym. post.",,,
+wfo-1200145994,urn:lsid:ipni.org:names:77489655-1,Cirsium corbariense f. eriophorum,Sennen,"Exsicc. (Pl. Espagne) 1906: n.° 180. 1907 , nom. illeg. homonym. post.",,,
+wfo-1200145995,urn:lsid:ipni.org:names:77489674-1,Cirsium vlassovianum f. leucanthum,Kitam.,"Mem. Coll. Sci. Kyoto Imp. Univ., Ser. B, Biol. 13: 88. 1937 ",,,
+wfo-1200145996,urn:lsid:ipni.org:names:77489675-1,Cirsium kamtschaticum f. velutinum,Kawano,Acta Phytotax. Geobot. 17: 1. 1957 ,,,
+wfo-1200145997,urn:lsid:ipni.org:names:77489686-1,Cirsium kagamontanum f. albiflorum,Ikegami,J. Jap. Bot. 32: 128. 1957 ,,,
+wfo-1200145998,urn:lsid:ipni.org:names:77489704-1,Cirsium chamaepeuce f. pseudofruticosus,Pamp.,Bull. Soc. Bot. Ital. 1921: 48. ,,,
+wfo-1200145999,urn:lsid:ipni.org:names:77489707-1,Cirsium bitchuense f. non-amplexicaulina,Kitam.,"Mem. Coll. Sci. Kyoto Imp. Univ., Ser. B, Biol. 13: 93. 1937 ",,,
+wfo-1200148407,urn:lsid:ipni.org:names:77490227-1,Crepidiastrum lanceolatum f. batakanense,(Kitam.) Kitam.,"Mem. Coll. Sci. Kyoto Imp. Univ., Ser. B, Biol. 22: 108. 1955 ",,Asteraceae Lactuca lanceolata  var. batakanensis Kitam.,(Kitam.)
+wfo-1200148408,urn:lsid:ipni.org:names:77490245-1,Cremanthodium plantagineum f. maximowiczii,(Franch.) R.D.Good,"J. Linn. Soc., Bot. 48: 293. 1929 ",,Asteraceae Senecio maximowiczii Franch.,(Franch.)
+wfo-1200148409,urn:lsid:ipni.org:names:77490247-1,Crepis foetida f. glandulosa,(Guss.) Babc.,J. Bot. 76: 205. 1938 ,,Asteraceae Crepis glandulosa Guss.,(Guss.)
+wfo-1200146054,urn:lsid:ipni.org:names:77490209-1,Crepidiastrum keiskeanum f. pinnatilobum,Hisauti,J. Jap. Bot. 10: 662. 1934 ,,,
+wfo-1200146057,urn:lsid:ipni.org:names:77490215-1,Cremanthodium hookeri f. anomalum,R.D.Good,"J. Linn. Soc., Bot. 48: 280. 1929 ",,,
+wfo-1200146060,urn:lsid:ipni.org:names:77490218-1,Crepidiastrum lanceolatum f. pinnatiloba,(Maxim.) Nakai,Bot. Mag. (Tokyo) 34: 151. 1920 ,,Asteraceae Crepis integra  var. pinnatiloba Maxim.,(Maxim.)
+wfo-1200146062,urn:lsid:ipni.org:names:77490222-1,Cremanthodium hookeri f. irregulare,R.D.Good,"J. Linn. Soc., Bot. 48: 280. 1929 ",,,
+wfo-1200148410,urn:lsid:ipni.org:names:77490268-1,Crepis neglecta f. graeca,Vierh.,Verh. Zool.-Bot. Ges. Wien 69: 263. 1919 ,,,
+wfo-1200146068,urn:lsid:ipni.org:names:77490239-1,Crepis bulbosa f. willkommii,(Burnat & Barbey) Knoche,Fl. Baléar. 2: 521. 1922 ,,Asteraceae Crepis willkommii Burnat & Barbey,(Burnat & Barbey)
+wfo-1200146069,urn:lsid:ipni.org:names:77490240-1,Cremanthodium hookeri f. angustiligulatum,R.D.Good,"J. Linn. Soc., Bot. 48: 280. 1929 ",,,
+wfo-1200148412,urn:lsid:ipni.org:names:77490299-1,Crepis aurea f. lucida,(Ten.) Fiori,Fl. Anal. Italia 3: 442. 1904 ,,Asteraceae Apargia lucida Ten.,(Ten.)
+wfo-1200146077,urn:lsid:ipni.org:names:77490259-1,Cremanthodium plantaginifolium f. lagotis,(W.W.Sm.) R.D.Good,"J. Linn. Soc., Bot. 48: 291. 1929 ",,Asteraceae Senecio lagotis W.W.Sm.,(W.W.Sm.)
+wfo-1200146079,urn:lsid:ipni.org:names:77490262-1,Cremanthodium plantagineum f. ellisii,(Hook.f.) R.D.Good,"J. Linn. Soc., Bot. 48: 293. 1929 ",,Asteraceae Werneria ellisii Hook.f.,(Hook.f.)
+wfo-1200146080,urn:lsid:ipni.org:names:77490274-1,Crepis paludosa f. pallida,Brenner,Meddeland. Soc. Fauna Fl. Fenn. 21: 7. 1895 ,,,
+wfo-1200146082,urn:lsid:ipni.org:names:77490280-1,Cremanthodium hookeri f. regulare,R.D.Good,"J. Linn. Soc., Bot. 48: 280. 1929 ",,,
+wfo-1200146085,urn:lsid:ipni.org:names:77490290-1,Crepis macrocephala f. brevifolia,C.Vicioso,"Bol. Real Soc. Esp. Hist. Nat. 16: 145. 1916 , nom. illeg. homonym. post.",,,
+wfo-1200146090,urn:lsid:ipni.org:names:77490301-1,Crepis macrocephala f. longifolia,C.Vicioso,"Bol. Real Soc. Esp. Hist. Nat. 16: 145. 1916 , nom. illeg. homonym. post.",,,
+wfo-1200148420,urn:lsid:ipni.org:names:77490462-1,Cynara scolymus f. minor,(Brot.) Mariz,Bol. Soc. Brot. 10: 235. 1892 ,,Asteraceae Cynara scolymus L. var. minor Brot.,(Brot.)
+wfo-1200146096,urn:lsid:ipni.org:names:77490419-1,Cynara algarbiensis f. albiflora,Paiva,Anuário Soc. Brot. 27: 31. 1961 ,,,
+wfo-1200148422,urn:lsid:ipni.org:names:77490470-1,Cynara scolymus f. major,(Brot.) Mariz,Bol. Soc. Brot. 10: 235. 1892 ,,Asteraceae Cynara scolymus L. var. major Brot.,(Brot.)
+wfo-1200148428,urn:lsid:ipni.org:names:77491052-1,Dichrocephala chrysanthemifolia f. abyssinica,Asch.,Beitr. Fl. Aethiop. 145. 1867 ,,,
+wfo-1200146148,urn:lsid:ipni.org:names:77491133-1,Doronicum columnae f. orientalis,Hayek,"Denkschr. Kaiserl. Akad. Wiss., Wien. Math.-Naturwiss. Kl. 94: 196. 1918 ",,,
+wfo-1200148457,urn:lsid:ipni.org:names:77491610-1,Erigeron acris f. glabratus,(Hoppe & Hornsch. ex Bluff & Fingerh.) Moritzi,Pfl. Schweiz 384. 1832 ,,Asteraceae Erigeron glabratus Hoppe & Hornsch. ex Bluff & Fingerh.,(Hoppe & Hornsch. ex Bluff & Fingerh.)
+wfo-1200148458,urn:lsid:ipni.org:names:77491622-1,Erigeron acris f. angustatus,(Hartm.) Fr.,Summa Veg. Scand. 1: 183. 1846 ,,,(Hartm.)
+wfo-1200148459,urn:lsid:ipni.org:names:77491652-1,Erigeron acris f. elongatus,(Herder) Mela,Lyhk. Kasvioppi Kasvio 66. 1877 ,,Asteraceae Erigeron acris L. var. elongatus Herder,(Herder)
+wfo-1200146184,urn:lsid:ipni.org:names:77491605-1,Erigeron acris f. alpinus,(L.) Moritzi,Pfl. Schweiz 384. 1832 ,,Asteraceae Erigeron alpinus L.,(L.)
+wfo-1200146185,urn:lsid:ipni.org:names:77491617-1,Erigeron acris f. uniflorus,(L.) Moritzi,Pfl. Schweiz 384. 1832 ,,Asteraceae Erigeron uniflorus L.,(L.)
+wfo-1200146186,urn:lsid:ipni.org:names:77491629-1,Erigeron thunbergii f. albus,(Nakai) H.Hara,Enum. Spermatophytarum Japon. 2: 199. 1952 ,,Asteraceae Erigeron glabratus Hoppe & Hornsch. ex Bluff & Fingerh. var. albus Nakai,(Nakai)
+wfo-1200146188,urn:lsid:ipni.org:names:77491667-1,Erigeron acris f. schleicheri,Moritzi,Pfl. Schweiz 384. 1832 ,,,
+wfo-1200146189,urn:lsid:ipni.org:names:77491678-1,Erigeron thunbergii f. leucanthus,H.Hara,Enum. Spermatophytarum Japon. 2: 199. 1952 ,,,
+wfo-1200146190,urn:lsid:ipni.org:names:77491698-1,Erigeron acris f. villarsii,Moritzi,Pfl. Schweiz 384. 1832 ,,,
+wfo-1200146199,urn:lsid:ipni.org:names:77491813-1,Eupatorium chinense f. eglandulosum,H.Hara,Enum. Spermatophytarum Japon. 2: 201. 1952 ,,Asteraceae Eupatorium lindleyanum DC. var. eglandulosum,
+wfo-1200148481,urn:lsid:ipni.org:names:77492228-1,Filago spathulata f. desertorum,(Pomel) Pamp.,Atti Reale Ist. Veneto Sci. Lett. Arti 92: 234. 1932 ,,Asteraceae Filago desertorum Pomel,(Pomel)
+wfo-1200146239,urn:lsid:ipni.org:names:77492804-1,Gnaphalium sylvaticum f. rariflorum,Laest.,Bot. Not. 1856: 86. ,,,
+wfo-1200146240,urn:lsid:ipni.org:names:77492809-1,Gnaphalium sylvaticum f. procumbens,Laest.,Bot. Not. 1856: 86. ,,,
+wfo-1200146241,urn:lsid:ipni.org:names:77492814-1,Gnaphalium sylvaticum f. serotinum,Laest.,Bot. Not. 1856: 86. ,,,
+wfo-1200146242,urn:lsid:ipni.org:names:77492823-1,Gnaphalium sylvaticum f. radiciflorum,Laest.,Bot. Not. 1856: 86. ,,,
+wfo-1200148491,urn:lsid:ipni.org:names:77493134-1,Hedypnois cretica f. persica,(Fisch.) Cout.,Fl. Portugal 664. 1913 ,,Asteraceae Hedypnois persica Fisch.,(Fisch.)
+wfo-1200146243,urn:lsid:ipni.org:names:77492845-1,Gnaphalium sylvaticum f. densiflorum,Laest.,Bot. Not. 1856: 85. ,,,
+wfo-1200146244,urn:lsid:ipni.org:names:77492868-1,Gnaphalium sylvaticum f. elongatum,Laest.,Bot. Not. 1856: 85. ,,,
+wfo-1200146246,urn:lsid:ipni.org:names:77492896-1,Gnaphalium sylvaticum f. subsupinum,Laest.,Bot. Not. 1856: 86. ,,,
+wfo-1200148494,urn:lsid:ipni.org:names:77493391-1,Hieracium mougeotii f. falcidens,Lamotte,Mem. Acad. Sci. Clermont-Ferrand 21: 161. 1879 ,,,
+wfo-1200148495,urn:lsid:ipni.org:names:77493395-1,Hieracium murorum f. intermedium,Zahn,Syn. Mitteleur. Fl. 12(2): 481. 1934 ,,,
+wfo-1200146256,urn:lsid:ipni.org:names:77493313-1,Hieracium alpinum f. lagophyton,Notø,Tromsø Mus. Aarsh. 34: 18. 1912 ,,,
+wfo-1200146257,urn:lsid:ipni.org:names:77493314-1,Hieracium alpinum f. tenericeps,Dahlst. ex Notø,"Tromsø Mus. Aarsh. 34: 3, 16. 1912 ",,,
+wfo-1200146258,urn:lsid:ipni.org:names:77493322-1,Hieracium alpinum f. phaeopogon,Dahlst. ex Notø,Tromsø Mus. Aarsh. 34: 17. 1912 ,,,
+wfo-1200146260,urn:lsid:ipni.org:names:77493334-1,Hieracium alpinum f. lamprophylloides,Dahlst. ex Notø,Tromsø Mus. Aarsh. 34: 42. 1912 ,,,
+wfo-1200148496,urn:lsid:ipni.org:names:77493430-1,Hieracium murorum f. intermedium,Bornm. & Zahn,"Mitth. Thüring. Bot. Vereins n.f., 39: 14. 1930 , nom. illeg. homonym. post.",,,
+wfo-1200146261,urn:lsid:ipni.org:names:77493343-1,Hieracium alpinum f. leioglossum,Dahlst. ex Notø,Tromsø Mus. Aarsh. 34: 22. 1912 ,,,
+wfo-1200146262,urn:lsid:ipni.org:names:77493345-1,Hieracium alpicola f. pilosicaule,Zahn,"Pflanzenr. IV, 280(Heft 82): 1237. 1923 ",,,
+wfo-1200146265,urn:lsid:ipni.org:names:77493374-1,Hieracium alpinum f. subcrispum,Dahlst. ex Notø,Unknown Publ. ,,,
+wfo-1200146266,urn:lsid:ipni.org:names:77493390-1,Hieracium murorum f. reductum,Zahn,Syn. Mitteleur. Fl. 12(2): 482. 1934 ,,,
+wfo-1200148497,urn:lsid:ipni.org:names:77493439-1,Hieracium murorum f. sylvaticum,(L.) Gaudin,"Fl. Helv. 5: 104. 1829 , misplaced rank.",,Asteraceae Hieracium murorum L. var. sylvaticum L.,(L.)
+wfo-1200146267,urn:lsid:ipni.org:names:77493392-1,Hieracium laevigatum f. pilosiceps,Zahn,"Mitth. Thüring. Bot. Vereins n.f., 39: 51. 1930 ",,,
+wfo-1200146268,urn:lsid:ipni.org:names:77493394-1,Hieracium murorum f. vulgatum,Gaudin,"Fl. Helv. 5: 102. 1829 , not validly publ.",,,
+wfo-1200148498,urn:lsid:ipni.org:names:77493467-1,Hieracium latifolium f. malyi-caroli,Gus.Schneid.,Deutsche Bot. Monatsschr. 20: 156. 1902 ,,,
+wfo-1200146269,urn:lsid:ipni.org:names:77493396-1,Hieracium murorum f. pseudocinerascens,P.Rossi & Zahn,Syn. Mitteleur. Fl. 12(2): 482. 1934 ,,,
+wfo-1200146270,urn:lsid:ipni.org:names:77493399-1,Hieracium umbellatum f. farinellum,Zahn,"Pflanzenr. IV, 280(Heft 79): 914. 1922 ",,,
+wfo-1200146271,urn:lsid:ipni.org:names:77493402-1,Hieracium laevigatum f. subgothiciforme,Zahn,"Mitth. Thüring. Bot. Vereins n.f., 39: 49. 1930 ",,,
+wfo-1200146272,urn:lsid:ipni.org:names:77493403-1,Hieracium murorum f. pseudodollineriforme,Fenaroli & Zahn,Bot. Jahrb. Syst. 135: 27. 1925 ,,,
+wfo-1200146273,urn:lsid:ipni.org:names:77493405-1,Hieracium murorum f. pseudosilvaticum,P.Rossi & Zahn,Syn. Mitteleur. Fl. 12(2): 482. 1934 ,,,
+wfo-1200146274,urn:lsid:ipni.org:names:77493406-1,Hieracium murorum f. multidentiferum,Zahn,Syn. Mitteleur. Fl. 12(2): 480. 1931 ,,,
+wfo-1200146275,urn:lsid:ipni.org:names:77493407-1,Hieracium murorum f. subdollineriforme,Zahn,Syn. Mitteleur. Fl. 12(2): 481. 1934 ,,,
+wfo-1200146276,urn:lsid:ipni.org:names:77493409-1,Hieracium murorum f. goloense,(Zahn) Zahn,Syn. Mitteleur. Fl. 12(2): 479. 1931 ,,Asteraceae Hieracium murorum L. var. goloense Zahn,(Zahn)
+wfo-1200146277,urn:lsid:ipni.org:names:77493411-1,Hieracium murorum f. subpinnatum,Zahn,Syn. Mitteleur. Fl. 12(2): 480. 1931 ,,,
+wfo-1200146278,urn:lsid:ipni.org:names:77493413-1,Hieracium murorum f. bifidiceps,Furrer & Zahn,Vierteljahrsschr. Naturf. Ges. Zürich 74: 229. 1929 ,,,
+wfo-1200146279,urn:lsid:ipni.org:names:77493415-1,Hieracium austriacum f. microcephalum,Bornm. & Zahn,Feddes Repert. Spec. Nov. Regni Veg. 52: 264. 1943 ,,,
+wfo-1200146280,urn:lsid:ipni.org:names:77493416-1,Hieracium caesium f. aphyllopodum,Zahn,Feddes Repert. Spec. Nov. Regni Veg. 52: 266. 1943 ,,,
+wfo-1200146281,urn:lsid:ipni.org:names:77493419-1,Hieracium murorum f. molinerae,P.Rossi & Zahn,Syn. Mitteleur. Fl. 12(2): 481. 1934 ,,,
+wfo-1200146282,urn:lsid:ipni.org:names:77493420-1,Hieracium subalpestre f. eggedalense,Omang,Nyt Mag. Naturvidensk. 39: 231. 1901 ,,,
+wfo-1200146283,urn:lsid:ipni.org:names:77493421-1,Hieracium murorum f. longistipes,Bornm. & Zahn,"Mitth. Thüring. Bot. Vereins n.f., 41: 109. 1933 ",,,
+wfo-1200146284,urn:lsid:ipni.org:names:77493422-1,Hieracium murorum f. odontocraspedum,Zahn,Syn. Mitteleur. Fl. 12(2): 480. 1931 ,,,
+wfo-1200146285,urn:lsid:ipni.org:names:77493423-1,Hieracium vulgatum f. rufovirens,Zahn,"Mitth. Thüring. Bot. Vereins n.f., 39: 35. 1930 ",,,
+wfo-1200146286,urn:lsid:ipni.org:names:77493424-1,Hieracium murorum f. crucisdomini,Zahn,Syn. Mitteleur. Fl. 12(2): 481. 1931 ,,,
+wfo-1200146287,urn:lsid:ipni.org:names:77493425-1,Hieracium murorum f. supracalvum,Zahn,"Mitth. Thüring. Bot. Vereins n.f., 39: 18. 1930 ",,,
+wfo-1200146288,urn:lsid:ipni.org:names:77493428-1,Hieracium vulgatum f. denticulatum,Zahn,"Mitth. Thüring. Bot. Vereins n.f., 39: 30. 1930 ",,,
+wfo-1200146289,urn:lsid:ipni.org:names:77493431-1,Hieracium laevigatum f. pseudosoproniense,Zahn,"Syn. Mitteleur. Fl. 12(1): 433. 1937 , without a Latin descr.",,,
+wfo-1200146290,urn:lsid:ipni.org:names:77493433-1,Hieracium vulgatum f. atrosanguineum,Zahn,"Mitth. Thüring. Bot. Vereins n.f., 39: 28. 1930 ",,,
+wfo-1200146291,urn:lsid:ipni.org:names:77493434-1,Hieracium murorum f. eriopodum,Zahn,"Mitth. Thüring. Bot. Vereins n.f., 39: 18. 1930 ",,,
+wfo-1200146292,urn:lsid:ipni.org:names:77493435-1,Hieracium pallidum f. acutisquamum,Bornm. & Zahn,"Pflanzenr. IV, 280(Heft 75): 228. 1921 ",,,
+wfo-1200146293,urn:lsid:ipni.org:names:77493436-1,Hieracium praecox f. meerssenense,Soest & Zahn,Ned. Kruidk. Arch. 1929: 106. ,,,
+wfo-1200146294,urn:lsid:ipni.org:names:77493441-1,Hieracium gymnocephalum f. subglandulosum,Zahn,"Denkschr. Kaiserl. Akad. Wiss., Wien. Math.-Naturwiss. Kl. 94: 202. 1918 ",,,
+wfo-1200146295,urn:lsid:ipni.org:names:77493445-1,Hieracium hoppeanum f. glandulosius,Zahn,"Denkschr. Kaiserl. Akad. Wiss., Wien. Math.-Naturwiss. Kl. 94: 200. 1918 ",,,
+wfo-1200146296,urn:lsid:ipni.org:names:77493447-1,Hieracium vulgatum f. silvarum,Zahn,"Mitth. Thüring. Bot. Vereins n.f., 39: 28. 1930 ",,,
+wfo-1200146297,urn:lsid:ipni.org:names:77493448-1,Hieracium murorum f. valderamosum,Zahn,"Mitth. Thüring. Bot. Vereins n.f., 39: 12. 1930 ",,,
+wfo-1200146298,urn:lsid:ipni.org:names:77493449-1,Hieracium murorum f. subaltefurcatum,Zahn,Syn. Mitteleur. Fl. 12(2): 480. 1931 ,,,
+wfo-1200146299,urn:lsid:ipni.org:names:77493453-1,Hieracium sylvaticum f. hypofloccosum,Zahn,Unknown Publ. ,,,
+wfo-1200146300,urn:lsid:ipni.org:names:77493457-1,Hieracium murorum f. subhirsutum,Zahn,Ned. Kruidk. Arch. 1929: 112. ,,,
+wfo-1200146301,urn:lsid:ipni.org:names:77493458-1,Hieracium murorum f. sinuosifrondiforme,Zahn,Syn. Mitteleur. Fl. 12(2): 480. 1931 ,,,
+wfo-1200146302,urn:lsid:ipni.org:names:77493459-1,Hieracium brachiatum f. brachycladum,Zahn,"Mitth. Thüring. Bot. Vereins n.f., 39: 68. 1930 ",,,
+wfo-1200146303,urn:lsid:ipni.org:names:77493461-1,Hieracium murorum f. piovernae,P.Rossi & Zahn,Syn. Mitteleur. Fl. 12(2): 481. 1934 ,,,
+wfo-1200146304,urn:lsid:ipni.org:names:77493462-1,Hieracium murorum f. brevidentatum,Zahn,"Mitth. Thüring. Bot. Vereins n.f., 39: 17. 1930 ",,,
+wfo-1200146305,urn:lsid:ipni.org:names:77493463-1,Hieracium praecox f. subgentile,Zahn,"Mitth. Thüring. Bot. Vereins n.f., 39: 5. 1930 ",,,
+wfo-1200146306,urn:lsid:ipni.org:names:77493464-1,Hieracium laevigatum f. minoriceps,Zahn,"Mitth. Thüring. Bot. Vereins n.f., 39: 48. 1930 ",,,
+wfo-1200146307,urn:lsid:ipni.org:names:77493466-1,Hieracium laevigatum f. jaufenense,Zahn,"Mitth. Thüring. Bot. Vereins n.f., 39: 49. 1930 ",,,
+wfo-1200148501,urn:lsid:ipni.org:names:77493594-1,Hyoseris radiata f. pusilla,(Porta) Knoche,Fl. Baléar. 2: 508. 1922 ,,Asteraceae Hyoseris radiata L. var. pusilla Porta,(Porta)
+wfo-1200146308,urn:lsid:ipni.org:names:77493468-1,Hieracium laevigatum f. latidens,Zahn,"Mitth. Thüring. Bot. Vereins n.f., 41: 97. 1933 ",,,
+wfo-1200146309,urn:lsid:ipni.org:names:77493470-1,Hieracium brachiatum f. glandulosissimum,Zahn,"Denkschr. Kaiserl. Akad. Wiss., Wien. Math.-Naturwiss. Kl. 94: 201. 1918 ",,,
+wfo-1200146310,urn:lsid:ipni.org:names:77493473-1,Hieracium maculatum f. laciniosum,(Jord.) Zahn,"Pflanzenr. IV, 280(Heft 76): 518. 1921 ",,Asteraceae Hieracium laciniosum Jord.,(Jord.)
+wfo-1200146311,urn:lsid:ipni.org:names:77493474-1,Hieracium murorum f. austrohelveticum,(Zahn) Zahn,Syn. Mitteleur. Fl. 12(2): 481. 1931 ,,Asteraceae Hieracium murorum L. var. austrohelveticum Zahn,(Zahn)
+wfo-1200146312,urn:lsid:ipni.org:names:77493479-1,Hieracium rothianum f. francohusiense,Zahn,Syn. Mitteleur. Fl. 12(1): 269. 1929 ,,,
+wfo-1200146313,urn:lsid:ipni.org:names:77493480-1,Hieracium murorum f. longipedunculum,Zahn,"Mitth. Thüring. Bot. Vereins n.f., 39: 22. 1930 ",,,
+wfo-1200146314,urn:lsid:ipni.org:names:77493481-1,Hieracium murorum f. villosipes,Zahn,Syn. Mitteleur. Fl. 12(2): 479. 1931 ,,,
+wfo-1200146315,urn:lsid:ipni.org:names:77493482-1,Hieracium murorum f. glauciniceps,Zahn,"Mitth. Thüring. Bot. Vereins n.f., 39: 14. 1930 ",,,
+wfo-1200146316,urn:lsid:ipni.org:names:77493483-1,Hieracium vulgatum f. melanadenoides,Zahn,"Mitth. Thüring. Bot. Vereins n.f., 39: 28. 1930 ",,,
+wfo-1200146317,urn:lsid:ipni.org:names:77493484-1,Hieracium vulgatum f. tenuifolium,Brenner,Meddeland. Soc. Fauna Fl. Fenn. 18: 95. 1892 ,,,
+wfo-1200146318,urn:lsid:ipni.org:names:77493486-1,Hieracium murorum f. perincisum,(Arv.-Touv. & Briq.) Zahn,Syn. Mitteleur. Fl. 12(2): 479. 1931 ,,Asteraceae Hieracium tenuiflorum Arv.-Touv. var. perincisum Arv.-Touv. & Briq.,(Arv.-Touv. & Briq.)
+wfo-1200146319,urn:lsid:ipni.org:names:77493487-1,Hieracium tenuiflorum f. subsagittatum,Zahn,"Fl. Schweiz Exkurs., ed. 2. 2: 283. 1905 ",,,
+wfo-1200146320,urn:lsid:ipni.org:names:77493488-1,Hieracium murorum f. berkanum,Bornm. & Zahn,"Mitth. Thüring. Bot. Vereins n.f., 39: 24. 1930 ",,,
+wfo-1200146321,urn:lsid:ipni.org:names:77493489-1,Hieracium guentheri-beckii f. glabrescens,Hayek & Zahn,"Pflanzenr. IV, 280(Heft 77): 580. 1921 ",,,
+wfo-1200146356,urn:lsid:ipni.org:names:77493842-1,Inula britannica f. plena,Makino,Bot. Mag. (Tokyo) 23: 21. 1909 ,,,
+wfo-1200146361,urn:lsid:ipni.org:names:77493858-1,Inula britannica f. antiplena,(Honda) H.Hara,Enum. Spermatophytarum Japon. 2: 212. 1952 ,,Asteraceae Inula japonica Thunb. var. antiplena Honda,(Honda)
+wfo-1200148522,urn:lsid:ipni.org:names:77494029-1,Ixeris dentata f. albiflora,(Makino) H.Hara,Enum. Spermatophytarum Japon. 2: 214. 1952 ,,Asteraceae Lactuca thunbergii Maxim. var. albiflora Makino,(Makino)
+wfo-1200148523,urn:lsid:ipni.org:names:77494033-1,Ixeris dentata f. amplifolia,(Kitam.) Hiyama,J. Jap. Bot. 28: 217. 1953 ,,Asteraceae Ixeris dentata (Thunb.) Nakai var. amplifolia Kitam.,(Kitam.)
+wfo-1200146397,urn:lsid:ipni.org:names:77494043-1,Ixeris stolonifera f. albiflora,Sugim.,J. Jap. Bot. 32: 64. 1957 ,,,
+wfo-1200146398,urn:lsid:ipni.org:names:77494063-1,Ixeris dentata f. albescens,Kitam.,Acta Phytotax. Geobot. 6: 237. 1937 ,,,
+wfo-1200146447,urn:lsid:ipni.org:names:77494322-1,Lactuca chinensis f. graminea,Y.Ling,Contr. Inst. Bot. Natl. Acad. Peiping 3: 192. 1935 ,,,
+wfo-1200146454,urn:lsid:ipni.org:names:77494401-1,Lactuca sororia f. albescens,Honda,"Nom. Pl. Japonic., ed. emend. 379. 1957 ",,,
+wfo-1200146456,urn:lsid:ipni.org:names:77494437-1,Lapsana communis f. nigricaulis,Simmons,Bot. Not. 1894: 76. ,,,
+wfo-1200146457,urn:lsid:ipni.org:names:77494447-1,Lactuca dentata f. partita,Makino,Bot. Mag. (Tokyo) 27: 29. 1913 ,,,
+wfo-1200146458,urn:lsid:ipni.org:names:77494477-1,Lapsana communis f. adenoclados,Hayek,Repert. Spec. Nov. Regni Veg. Beih. 30(2): 803. 1931 ,,,
+wfo-1200146460,urn:lsid:ipni.org:names:77494479-1,Lactuca muralis f. integrifolia,Beckh.,Fl. Westfalen 529. 1893 ,,,
+wfo-1200148554,urn:lsid:ipni.org:names:77494596-1,Leontopodium japonicum f. shiroumense,Ohwi,Bull. Natl. Sci. Mus. Tokyo 33: 87. 1953 ,,Asteraceae Leontopodium japonicum Miq. var. shiroumense,
+wfo-1200148556,urn:lsid:ipni.org:names:77494638-1,Leontopodium japonicum f. perniveum,(Honda) Ohwi,Bull. Natl. Sci. Mus. Tokyo 33: 87. 1953 ,,Asteraceae Leontopodium perniveum Honda,(Honda)
+wfo-1200148557,urn:lsid:ipni.org:names:77494649-1,Leontopodium japonicum f. spathulatum,(Kitam.) Ohwi,Bull. Natl. Sci. Mus. Tokyo 33: 87. 1953 ,,Asteraceae Leontopodium spathulatum Kitam.,(Kitam.)
+wfo-1200146465,urn:lsid:ipni.org:names:77494602-1,Leibnitzia anandria f. albiflora,Hiyama,J. Jap. Bot. 33: 189. 1958 ,,,
+wfo-1200146467,urn:lsid:ipni.org:names:77494605-1,Leucheria millefolium f. minor,Dusén & Skottsb.,"Kongl. Svenska Vetensk. Acad. Handl. n.f., 56(5): 333. 1916 ",,,
+wfo-1200146471,urn:lsid:ipni.org:names:77494626-1,Leucanthemum glabrum f. pinnatisectum,Pau,Mem. Real Soc. Esp. Hist. Nat. 12: 344. 1924 ,,,
+wfo-1200146472,urn:lsid:ipni.org:names:77494630-1,Leontodon hispidus f. crispatus,(Gren.) Willk.,Suppl. Prodr. Fl. Hispan. 109. 1893 ,,Asteraceae Leontodon proteiformis Vill. var. crispatus Gren.,(Gren.)
+wfo-1200148559,urn:lsid:ipni.org:names:77494674-1,Leontopodium japonicum f. orogenes,(Hand.-Mazz.) Ohwi,Bull. Natl. Sci. Mus. Tokyo 33: 87. 1953 ,,Asteraceae Leontopodium japonicum Miq. var. orogenes Hand.-Mazz.,(Hand.-Mazz.)
+wfo-1200146473,urn:lsid:ipni.org:names:77494645-1,Leucheria millefolium f. major,Dusén & Skottsb.,"Kongl. Svenska Vetensk. Acad. Handl. n.f., 56(5): 333. 1916 ",,,
+wfo-1200146475,urn:lsid:ipni.org:names:77494654-1,Leontodon taraxacoides f. leiolepis,Pau,Mem. Real Soc. Esp. Hist. Nat. 12: 353. 1924 ,,,
+wfo-1200146477,urn:lsid:ipni.org:names:77494672-1,Ligularia hookeri f. angustiligulata,(R.D.Good) R.Mathur,Fl. India 13: 231. 1995 ,,,(R.D.Good)
+wfo-1200146515,urn:lsid:ipni.org:names:77495502-1,Matricaria inodora f. breviligula,C.H.Blom,Bot. Not. 1933: 302. ,,,
+wfo-1200146516,urn:lsid:ipni.org:names:77495517-1,Mariana eburnea f. hispanica,(Willk.) Pau,Mem. Real Soc. Esp. Hist. Nat. 12: 349. 1924 ,,Asteraceae Silybum eburneum Coss. & Durieu var. hispanicum Willk.,(Willk.)
+wfo-1200146520,urn:lsid:ipni.org:names:77495545-1,Matricaria inodora f. tubulosa,C.H.Blom,Bot. Not. 1933: 302. ,,,
+wfo-1200148600,urn:lsid:ipni.org:names:77496593-1,Onopordum illyricum f. cardunculus,(Boiss.) Rouy,Bull. Soc. Bot. France 43: 594. 1896 ,,Asteraceae Onopordum illyricum L. var. cardunculus Boiss.,(Boiss.)
+wfo-1200148601,urn:lsid:ipni.org:names:77496648-1,Onopordum illyricum f. delortii,(Timb.-Lagr.) Rouy,Bull. Soc. Bot. France 43: 594. 1896 ,,Asteraceae Onopordum delortii Timb.-Lagr.,(Timb.-Lagr.)
+wfo-1200148602,urn:lsid:ipni.org:names:77496652-1,Onopordum acaulon f. uniflorum,(Cav.) Rouy,Bull. Soc. Bot. France 43: 583. 1896 ,,Asteraceae Onopordum uniflorum Cav.,(Cav.)
+wfo-1200146588,urn:lsid:ipni.org:names:77496591-1,Onopordum acaulon f. monocephala,Willk.,Prodr. Fl. Hispan. 2: 179. 1865 ,,,
+wfo-1200146589,urn:lsid:ipni.org:names:77496632-1,Onopordum acanthium f. glabrescente,Cuatrec.,"Treb. Mus. Ci. Nat. Barcelona, Sèr. Bot. 12: 464. 1929 , not validly publ.",,,
+wfo-1200148681,urn:lsid:ipni.org:names:77499246-1,Prenanthes acerifolia f. nipponica,(Franch. & Sav.) Matsum. & Koidz.,Bot. Mag. (Tokyo) 24: 91. 1910 ,,Asteraceae Nabalus nipponicus Franch. & Sav.,(Franch. & Sav.)
+wfo-1200146855,urn:lsid:ipni.org:names:77499241-1,Prenanthes acerifolia f. heterophylla,Matsum. & Koidz.,Bot. Mag. (Tokyo) 24: 91. 1910 ,,,
+wfo-1200146860,urn:lsid:ipni.org:names:77500189-1,Pulicaria undulata f. villosissima,Maire,Bull. Soc. Hist. Nat. Afrique N. 34: 136. 1943 ,,,
+wfo-1200146861,urn:lsid:ipni.org:names:77500194-1,Pulicaria undulata f. angustifolia,Maire,Bull. Soc. Hist. Nat. Afrique N. 34: 136. 1943 ,,,
+wfo-1200146862,urn:lsid:ipni.org:names:77500207-1,Pyrethrum pallidum f. bilbilitanum,Pau,Butl. Inst. Catalana Hist. Nat. 11: 90. 1906 ,,,
+wfo-1200146863,urn:lsid:ipni.org:names:77500217-1,Pyrethrum pallidum f. xanthoglossum,Pau,Butl. Inst. Catalana Hist. Nat. 11: 90. 1906 ,,,
+wfo-1200146865,urn:lsid:ipni.org:names:77500232-1,Pyrethrum webbianum f. herculea,Pau,Exsicc. (Iter Marocc.) 1929: n.° 446. 1930 ,,,
+wfo-1200148718,urn:lsid:ipni.org:names:77500694-1,Rhagadiolus stellatus f. intermedius,(Ten.) Hayek,Repert. Spec. Nov. Regni Veg. Beih. 30(2): 806. 1931 ,,Asteraceae Rhagadiolus intermedius Ten.,(Ten.)
+wfo-1200148719,urn:lsid:ipni.org:names:77500701-1,Rhagadiolus stellatus f. hebelaenus,Murb.,Contr. Fl. Nord-Ouest Afrique 110. 1897 ,,Asteraceae Rhagadiolus stellatus DC. var. hebelaenus,
+wfo-1200148816,urn:lsid:ipni.org:names:77503865-1,Santolina chamaecyparissus f. squarrosa,(Gaudin) Fiori,Fl. Anal. Italia 3: 270. 1903 ,,Asteraceae Santolina chamaecyparissus L. var. squarrosa Gaudin,(Gaudin)
+wfo-1200148819,urn:lsid:ipni.org:names:77503962-1,Saussurea yanagisawae f. nivea,(Koidz.) Toyok.,J. Jap. Bot. 28: 253. 1953 ,,Asteraceae Saussurea tilesii (Ledeb.) Ledeb. var. nivea Koidz.,(Koidz.)
+wfo-1200148820,urn:lsid:ipni.org:names:77503970-1,Saussurea triptera f. minor,(Takeda) Ohwi,Bull. Natl. Sci. Mus. Tokyo 33: 89. 1953 ,,,(Takeda)
+wfo-1200148821,urn:lsid:ipni.org:names:77503974-1,Saussurea triptera f. major,(Takeda) Ohwi,Bull. Natl. Sci. Mus. Tokyo 33: 89. 1953 ,,,(Takeda)
+wfo-1200148822,urn:lsid:ipni.org:names:77503981-1,Saussurea yanagisawae f. angustifolia,(Nakai) Ohwi,Bull. Natl. Sci. Mus. Tokyo 33: 89. 1953 ,,Asteraceae Saussurea yesoensis  var. angustifolia Nakai,(Nakai)
+wfo-1200148823,urn:lsid:ipni.org:names:77503986-1,Saussurea kai-montana f. minor,Takeda,Bot. Mag. (Tokyo) 24: 69. 1910 ,,,
+wfo-1200148824,urn:lsid:ipni.org:names:77503991-1,Saussurea triptera f. kai-alpina,(Nakai) Ohwi,Bull. Natl. Sci. Mus. Tokyo 33: 89. 1953 ,,Asteraceae Saussurea kai-alpina Nakai,(Nakai)
+wfo-1200148825,urn:lsid:ipni.org:names:77503998-1,Saussurea riederi f. insularis,(Kitam.) Ohwi,Bull. Natl. Sci. Mus. Tokyo 33: 89. 1953 ,,Asteraceae Saussurea riederi Herder var. insularis Kitam.,(Kitam.)
+wfo-1200148826,urn:lsid:ipni.org:names:77504003-1,Saussurea riederi f. japonica,(Koidz.) Ohwi,Bull. Natl. Sci. Mus. Tokyo 33: 89. 1953 ,,Asteraceae Saussurea riederi Herder var. japonica Koidz.,(Koidz.)
+wfo-1200148827,urn:lsid:ipni.org:names:77504012-1,Saussurea yanagisawae f. elegans,(Koidz.) Ohwi,Bull. Natl. Sci. Mus. Tokyo 33: 89. 1953 ,,Asteraceae Saussurea tilesii (Ledeb.) Ledeb. var. elegans Koidz.,(Koidz.)
+wfo-1200148828,urn:lsid:ipni.org:names:77504015-1,Saussurea yanagisawae f. imperialis,(Koidz.) Ohwi,Bull. Natl. Sci. Mus. Tokyo 33: 89. 1953 ,,Asteraceae Saussurea imperialis Koidz.,(Koidz.)
+wfo-1200147169,urn:lsid:ipni.org:names:77503934-1,Santolina chamaecyparissus f. semivirescens,Fiori,Fl. Anal. Italia 3: 270. 1903 ,,,
+wfo-1200148829,urn:lsid:ipni.org:names:77504017-1,Saussurea riederi f. daisetsuensis,(Nakai) Ohwi,Bull. Natl. Sci. Mus. Tokyo 33: 89. 1953 ,,Asteraceae Saussurea daisetsuensis Nakai,(Nakai)
+wfo-1200147170,urn:lsid:ipni.org:names:77503953-1,Santolina neapolitana f. semivirescens,(Fiori) Lacaita,"Nuovo Giorn. Bot. Ital. n.s., 32: 219. 1925 ",,,(Fiori)
+wfo-1200148830,urn:lsid:ipni.org:names:77504027-1,Saussurea alpina f. pumila,Pau,Not. Bot. Fl. Españ. 4: 44. 1891 ,,,
+wfo-1200148831,urn:lsid:ipni.org:names:77504041-1,Saussurea kai-montana f. major,Takeda,Bot. Mag. (Tokyo) 24: 69. 1910 ,,,
+wfo-1200148832,urn:lsid:ipni.org:names:77504048-1,Saussurea yanagisawae f. vestita,(Kitam.) Ohwi,Bull. Natl. Sci. Mus. Tokyo 33: 89. 1953 ,,Asteraceae Saussurea yanagisawae Takeda var. vestita Kitam.,(Kitam.)
+wfo-1200147171,urn:lsid:ipni.org:names:77503985-1,Saussurea chionophylla f. albiflora,Sugim.,J. Geobot. 7: 130. 1958 ,,,
+wfo-1200147172,urn:lsid:ipni.org:names:77504002-1,Saussurea sagitta f. alba,Kitam.,"Mem. Coll. Sci. Kyoto Imp. Univ., Ser. B, Biol. 13: 184. 1937 ",,,
+wfo-1200147173,urn:lsid:ipni.org:names:77504014-1,Saussurea riederi f. albiflora,(Koidz.) H.Hara,Enum. Spermatophytarum Japon. 2: 248. 1952 ,,,(Koidz.)
+wfo-1200147174,urn:lsid:ipni.org:names:77504024-1,Saussurea riederi f. elongata,(Kitam.) Ohwi,Bull. Natl. Sci. Mus. Tokyo 33: 89. 1953 ,,Asteraceae Saussurea riederi Herder var. elongatum Kitam.,(Kitam.)
+wfo-1200147175,urn:lsid:ipni.org:names:77504028-1,Saussurea amabilis f. pinnatiloba,Kitam.,"Mem. Coll. Sci. Kyoto Imp. Univ., Ser. B, Biol. 13: 194. 1937 ",,,
+wfo-1200147176,urn:lsid:ipni.org:names:77504055-1,Saussurea crassifolia f. laciniosa,Krylov,Fl. Altai Gov. Tomsk 3: 703. 1904 ,,,
+wfo-1200147199,urn:lsid:ipni.org:names:77504340-1,Scorzonera undulata f. luteola,Pau,Mem. Real Soc. Esp. Hist. Nat. 12: 355. 1924 ,,,
+wfo-1200147202,urn:lsid:ipni.org:names:77504362-1,Senecio brachychaetus f. eradiatus,P.Fourn.,"Quatre Fl. France 993. 1940 , not validly publ.",,,
+wfo-1200148849,urn:lsid:ipni.org:names:77504481-1,Serratula tinctoria f. seoanei,(Willk.) Pau,"Brotéria, Sér. Bot. 21: 48. 1924 ",,Asteraceae Serratula seoanei Willk.,(Willk.)
+wfo-1200148850,urn:lsid:ipni.org:names:77504501-1,Senecio vulgaris f. radiatus,(W.D.J.Koch ex Lange) P.Fourn.,Quatre Fl. France 987. 1939 ,,Asteraceae Senecio vulgaris L. var. radiatus W.D.J.Koch ex Lange,(W.D.J.Koch ex Lange)
+wfo-1200147211,urn:lsid:ipni.org:names:77504398-1,Senecio gnaphalioides f. aprica,Dörfl.,Verh. K. K. Zool.-Bot. Ges. Wien 55: 19. 1905 ,,,
+wfo-1200147228,urn:lsid:ipni.org:names:77504458-1,Senecio erucifolius f. latiloba,Unknown,Fl. Altai Gov. Tomsk 3: 672. 1904 ,,,
+wfo-1200147229,urn:lsid:ipni.org:names:77504479-1,Senecio praealtus f. angustifolius,Kom.,Trudy Imp. S.-Peterburgsk. Bot. Sada 25: 706. 1907 ,,,
+wfo-1200147230,urn:lsid:ipni.org:names:77504482-1,Senecio jacobaea f. tomskensis,Serg.,Fl. Zapadnoi Sibiri 11: 2845. 1949 ,,,
+wfo-1200147231,urn:lsid:ipni.org:names:77504486-1,Senecio umbrosus f. transiens,Nyár.,"Bul. Şti. Acad. Republ. Populare Romîne, Sect. Şti. Biol. Agron. Geol. Geogr. 3(1): 35. 1951 ",,,
+wfo-1200147232,urn:lsid:ipni.org:names:77504504-1,Senecio gnaphalodes f. apricus,Dörfl.,Verh. K. K. Zool.-Bot. Ges. Wien 55: 19. 1905 ,,,
+wfo-1200147233,urn:lsid:ipni.org:names:77504520-1,Senecio helenitis f. pratensis,(Kirschl.) Brunerye,Les Senecon du groupe helenitis 170. 1969 ,,Asteraceae Senecio spathulifolius Turcz. [infrasp.unranked] pratensis Kirschl.,(Kirschl.)
+wfo-1200147234,urn:lsid:ipni.org:names:77504523-1,Senecio sylvaticus f. eradiatus,C.G.Westerl.,Bot. Not. 1904: 1. ,,,
+wfo-1200147235,urn:lsid:ipni.org:names:77504533-1,Senecio praealtus f. latifolius,Kom.,Trudy Imp. S.-Peterburgsk. Bot. Sada 25: 706. 1907 ,,,
+wfo-1200147236,urn:lsid:ipni.org:names:77504535-1,Senecio integrifolius f. gmelinii,Cufod.,Repert. Spec. Nov. Regni Veg. Beih. 70: 26. 1933 ,,,
+wfo-1200147237,urn:lsid:ipni.org:names:77504552-1,Seriola aethnensis f. melanotrycha,Pau,"Mem. Real Soc. Esp. Hist. Nat. 12: 90. 1924 , nom. nud.",,,
+wfo-1200147275,urn:lsid:ipni.org:names:77504661-1,Sonchus pinnatus f. hornemannianus,Sch.Bip.,Hist. Nat. Iles Canaries 3(2; 2): 441. 1849 ,,,
+wfo-1200147277,urn:lsid:ipni.org:names:77504667-1,Solidago virgaurea f. subglabra,Neuman,Bot. Not. 1896: 279. ,,,
+wfo-1200147280,urn:lsid:ipni.org:names:77504706-1,Sonchus pinnatus f. candolleanus,Sch.Bip.,Hist. Nat. Iles Canaries 3(2; 2): 441. 1849 ,,,
+wfo-1200147281,urn:lsid:ipni.org:names:77504721-1,Sonchus pinnatus f. webbianus,Sch.Bip.,Hist. Nat. Iles Canaries 3(2; 2): 441. 1849 ,,,
+wfo-1200147286,urn:lsid:ipni.org:names:77504741-1,Sonchus pinnatus f. banksianus,Sch.Bip.,Hist. Nat. Iles Canaries 3(2; 2): 441. 1849 ,,,
+wfo-1200148887,urn:lsid:ipni.org:names:77505155-1,Taraxacum pseudoalbidum f. lutescens,(Kitag.) Kitag.,J. Jap. Bot. 36: 23. 1961 ,,Asteraceae Taraxacum pseudoalbidum Kitag. var. lutescens Kitag.,(Kitag.)
+wfo-1200148888,urn:lsid:ipni.org:names:77505228-1,Taraxacum officinale f. erythrospermum,(Andrz. ex Besser) Merino,Fl. Galicia 2: 466. 1906 ,,Asteraceae Taraxacum erythrospermum Andrz. ex Besser,(Andrz. ex Besser)
+wfo-1200148889,urn:lsid:ipni.org:names:77505230-1,Taraxacum hondoense f. dissectissimum,(Koidz.) Koidz.,J. Jap. Bot. 12: 715. 1936 ,,Asteraceae Taraxacum hondoense Nakai ex Koidz. subsp. dissectissimum Koidz.,(Koidz.)
+wfo-1200147335,urn:lsid:ipni.org:names:77505159-1,Taraxacum corniculatum f. pusillum,Dvořák,Sborn. Klubu Přír. Brně 10: 27. 1928 ,,,
+wfo-1200147336,urn:lsid:ipni.org:names:77505162-1,Taraxacum platycarpum f. alboflavescens,H.Koidz.,J. Jap. Bot. 12: 817. 1939 ,,,
+wfo-1200147337,urn:lsid:ipni.org:names:77505164-1,Taraxacum laevigatum f. stenolobum,Heldr.,Exsicc. (Herb. Graec. Norm.) n.° 951. ,,,
+wfo-1200147338,urn:lsid:ipni.org:names:77505173-1,Taraxacum taraxacoides f. gymnanthum,(Link) Willk.,Suppl. Prodr. Fl. Hispan. 113. 1893 ,,Asteraceae Leontodon gymnanthus Link,(Link)
+wfo-1200147339,urn:lsid:ipni.org:names:77505183-1,Taraxacum officinale f. commutatum,(Jord.) Merino,Fl. Galicia 2: 465. 1906 ,,Asteraceae Taraxacum commutatum Jord.,(Jord.)
+wfo-1200147340,urn:lsid:ipni.org:names:77505191-1,Taraxacum obovatum f. integratum,H.Lindb.,"Acta Soc. Sci. Fenn., Ser. B, Opera Biol. 1(2): 173. 1932 ",,,
+wfo-1200147341,urn:lsid:ipni.org:names:77505195-1,Taraxacum himalaicum f. kuluense,Soest,Wentia 10: 39. 1963 ,,,
+wfo-1200147342,urn:lsid:ipni.org:names:77505196-1,Synurus deltoides f. collinus,Kitag.,Rep. Inst. Sci. Res. Manchoukuo 1: 324. 1937 ,,,
+wfo-1200147343,urn:lsid:ipni.org:names:77505197-1,Taraxacum obovatum f. laceratum,H.Lindb.,"Acta Soc. Sci. Fenn., Ser. B, Opera Biol. 1(2): 173. 1932 ",,,
+wfo-1200147344,urn:lsid:ipni.org:names:77505205-1,Taraxacum obovatum f. heterophyllum,H.Lindb.,"Acta Soc. Sci. Fenn., Ser. B, Opera Biol. 1(2): 173. 1932 ",,,
+wfo-1200147345,urn:lsid:ipni.org:names:77505218-1,Taraxacum obscurans f. egens,Dahlst.,Bot. Not. 1909: 177. ,,,
+wfo-1200147346,urn:lsid:ipni.org:names:77505227-1,Taraxacum austriacum f. achyrocarpum,Soest,Proc. Kon. Ned. Akad. Wetensch. C 69: 436. 1966 ,,,
+wfo-1200147347,urn:lsid:ipni.org:names:77505246-1,Taraxacum vulpinum f. pallidocarpum,Soest,"Wentia 10: 34. 1963 , not validly publ.",,,
+wfo-1200147354,urn:lsid:ipni.org:names:77505348-1,Thrincia tuberosa f. gracilis,Sennen,"Exsicc. (Pl. Espagne) 1926: n.° 5787. 1927 , nom. nud.",,,
+wfo-1200148952,urn:lsid:ipni.org:names:77506996-1,Artemisia vulgaris subvar. foliosa,(Wallr.) DC.,Prodr. 6: 113. 1838 ,,Asteraceae Artemisia vulgaris L. var. foliosa Wallr.,(Wallr.)
+wfo-1200147462,urn:lsid:ipni.org:names:77506981-1,Andryala cheiranthifolia subvar. runcinata,Lowe,Man. Fl. Madeira 1: 564. 1868 ,,,
+wfo-1200147467,urn:lsid:ipni.org:names:77507026-1,Andryala cheiranthifolia subvar. latifolia,Lowe,Man. Fl. Madeira 1: 561. 1868 ,,,
+wfo-1200147471,urn:lsid:ipni.org:names:77507046-1,Andryala cheiranthifolia subvar. integrifolia,Lowe,Man. Fl. Madeira 1: 563. 1868 ,,,
+wfo-1200147472,urn:lsid:ipni.org:names:77507051-1,Andryala cheiranthifolia subvar. angustifolia,Lowe,Man. Fl. Madeira 1: 562. 1868 ,,,
+wfo-1200148976,urn:lsid:ipni.org:names:77507280-1,Centaurea aspera subvar. subinermis,(DC.) Rouy,Fl. France 9: 168. 1905 ,,Asteraceae Centaurea aspera L. var. subinermis DC.,(DC.)
+wfo-1200148978,urn:lsid:ipni.org:names:77507290-1,Chrysanthemum leucanthemum subvar. hispidum,Briq.,Annuaire Conserv. Jard. Bot. Genève 3: 120. 1899 ,,,
+wfo-1200147495,urn:lsid:ipni.org:names:77507267-1,Centaurea paniculata subvar. eucastellana,Arènes,"Agron. Lusit. 11: 19. 1949 , not validly publ.",,,
+wfo-1200148990,urn:lsid:ipni.org:names:77507401-1,Crepis virens subvar. uniflora,(Thuill.) Gaudin,Fl. Helv. 5: 141. 1829 ,,Asteraceae Crepis uniflora Thuill.,(Thuill.)
+wfo-1200147496,urn:lsid:ipni.org:names:77507275-1,Centaurea phrygia subvar. humilior,Gaudin,Fl. Helv. 5: 393. 1829 ,,,
+wfo-1200147497,urn:lsid:ipni.org:names:77507282-1,Centaurea limbata subvar. intermedia,Merino,"Brotéria, Sér. Bot. 13: 23. 1915 ",,,
+wfo-1200147498,urn:lsid:ipni.org:names:77507287-1,Chrysanthemum leucanthemum subvar. subscaposum,Briq.,Annuaire Conserv. Jard. Bot. Genève 3: 120. 1899 ,,,
+wfo-1200147499,urn:lsid:ipni.org:names:77507292-1,Centaurea paniculata subvar. integrans,Fiori,Fl. Italia 4(1): 188. 1907 ,,,
+wfo-1200147502,urn:lsid:ipni.org:names:77507304-1,Chrysanthemum leucanthemum subvar. trichophorum,Briq.,Annuaire Conserv. Jard. Bot. Genève 3: 121. 1899 ,,,
+wfo-1200147505,urn:lsid:ipni.org:names:77507311-1,Carduus crispus subvar. euvalentinus,Arènes,"Mém. Mus. Natl. Hist. Nat. n.s., 24: 188. 1949 , not validly publ.",,,
+wfo-1200147506,urn:lsid:ipni.org:names:77507314-1,Centaurea paniculata subvar. catalaunica,Sennen ex Arènes,"Mém. Mus. Natl. Hist. Nat., B, Bot. 1: 189, 195. 1951 ",,,
+wfo-1200147507,urn:lsid:ipni.org:names:77507315-1,Centaurea paniculata subvar. occidentalis,Arènes,Agron. Lusit. 11: 20. 1949 ,,,
+wfo-1200147510,urn:lsid:ipni.org:names:77507326-1,Centaurea jacea subvar. canescens,Gaudin,Fl. Helv. 5: 406. 1829 ,,,
+wfo-1200147511,urn:lsid:ipni.org:names:77507331-1,Centaurea phrygia subvar. minor,Gaudin,Fl. Helv. 5: 393. 1829 ,,,
+wfo-1200147514,urn:lsid:ipni.org:names:77507337-1,Centaurea paniculata subvar. escobilla,Coss. ex Arènes,Agron. Lusit. 11: 19. 1949 ,,,
+wfo-1200147516,urn:lsid:ipni.org:names:77507349-1,Centaurea limbata subvar. aggregata,Merino,"Brotéria, Sér. Bot. 13: 22. 1915 ",,,
+wfo-1200149015,urn:lsid:ipni.org:names:77507761-1,Hieracium gymnocephalum subvar. orieni,(A.Kern.) Zahn,Syn. Mitteleur. Fl. 12(3): 54. 1936 ,,Asteraceae Hieracium orieni A.Kern.,(A.Kern.)
+wfo-1200149016,urn:lsid:ipni.org:names:77507763-1,Hieracium fuscum subvar. tilroliense,J.Kern. ex Nägeli & Peter,Hierac. Mitt.-Eur. 1: 368. 1885 ,,,
+wfo-1200149017,urn:lsid:ipni.org:names:77507777-1,Hieracium murorum subvar. glaucovirens,Zahn,"Mitth. Thüring. Bot. Vereins n.f., 39: 20. 1930 ",,,
+wfo-1200149022,urn:lsid:ipni.org:names:77507801-1,Hieracium sabaudum subvar. gallicum,(Jord.) Zahn,"Pflanzenr. IV, 280(Heft 79): 945. 1922 ",,Asteraceae Hieracium gallicum Jord.,(Jord.)
+wfo-1200149024,urn:lsid:ipni.org:names:77507833-1,Hieracium murorum subvar. crucisdomini,Fenaroli & Zahn,Beibl. Bot. Jahrb. Syst. 138: 24. 1927 ,,,
+wfo-1200149025,urn:lsid:ipni.org:names:77507839-1,Hieracium amplexicaule subvar. maderanicum,Zahn,"Pflanzenr. IV, 280(Heft 77): 727. 1921 ",,,
+wfo-1200147576,urn:lsid:ipni.org:names:77507717-1,Gnaphalium sylvaticum subvar. pumilum,Gaudin,Fl. Helv. 5: 244. 1829 ,,,
+wfo-1200147577,urn:lsid:ipni.org:names:77507719-1,Filago spathulata subvar. lancifolia,Bornm.,Repert. Spec. Nov. Regni Veg. 18: 43. 1922 ,,,
+wfo-1200147584,urn:lsid:ipni.org:names:77507758-1,Hieracium acuminatum subvar. fuscescens,Sudre,Hierac. Centr. France 53. 1902 ,,,
+wfo-1200147585,urn:lsid:ipni.org:names:77507759-1,Hieracium waldsteinii subvar. paschtrikanum,Zahn,"Pflanzenr. IV, 280(Heft 76): 574. 1921 ",,,
+wfo-1200147586,urn:lsid:ipni.org:names:77507762-1,Hieracium umbellatum subvar. trachycorium,Zahn,"Pflanzenr. IV, 280(Heft 79): 910. 1922 ",,,
+wfo-1200147587,urn:lsid:ipni.org:names:77507772-1,Hieracium alpinum subvar. pseudotubulosum,Zahn,"Pflanzenr. IV, 280(Heft 77): 633. 1921 ",,,
+wfo-1200147589,urn:lsid:ipni.org:names:77507778-1,Hieracium pringlei subvar. guadalajarense,Zahn,"Pflanzenr. IV, 280(Heft 79): 1114. 1922 ",,,
+wfo-1200147591,urn:lsid:ipni.org:names:77507784-1,Hieracium florentinum subvar. thuringiacum,Zahn,"Pflanzenr. IV, 280(Heft 82): 1397. 1923 ",,,
+wfo-1200147592,urn:lsid:ipni.org:names:77507787-1,Hieracium vulgatum subvar. pseudangustius,Zahn,"Mitth. Thüring. Bot. Vereins n.f., 39: 35. 1930 ",,,
+wfo-1200147593,urn:lsid:ipni.org:names:77507788-1,Hieracium laevigatum subvar. heterophyllum,Schack & Zahn,Repert. Spec. Nov. Regni Veg. 33: 376. 1934 ,,,
+wfo-1200147595,urn:lsid:ipni.org:names:77507791-1,Hieracium pannosum subvar. asiaticum,Zahn,"Pflanzenr. IV, 280(Heft 76): 561. 1921 ",,,
+wfo-1200147596,urn:lsid:ipni.org:names:77507794-1,Helichrysum neoachyrochnoides subvar. macrocephalum,Humbert,"Mém. Inst. Sci. Madagascar, Sér. B, Biol. Vég. 6: 187. 1955 ",,,
+wfo-1200147598,urn:lsid:ipni.org:names:77507800-1,Hieracium florentinum subvar. infrasetosum,Zahn,Hieracioth. Eur. n.° 323. 1909 ,,,
+wfo-1200147601,urn:lsid:ipni.org:names:77507813-1,Hieracium praecox subvar. pseudopinicoliforme,Touton,Jahrb. Nassauischen Vereins Naturk. 75: 43. 1923 ,,,
+wfo-1200147602,urn:lsid:ipni.org:names:77507816-1,Hieracium murorum subvar. subatrum,Zahn,"Mitth. Thüring. Bot. Vereins n.f., 39: 15. 1930 ",,,
+wfo-1200147603,urn:lsid:ipni.org:names:77507819-1,Hieracium vulgatum subvar. virescens,Zahn,"Mitth. Thüring. Bot. Vereins n.f., 39: 28. 1930 ",,,
+wfo-1200147605,urn:lsid:ipni.org:names:77507826-1,Hieracium vulgatum subvar. flavistylum,Touton,Jahrb. Nassauischen Vereins Naturk. 76(2 Abh.): 9. 1924 ,,,
+wfo-1200147606,urn:lsid:ipni.org:names:77507828-1,Hieracium florentinum subvar. hirtellum,Nägeli & Peter,Hierac. Mitt.-Eur. 1: ?. 1885 ,,,
+wfo-1200147609,urn:lsid:ipni.org:names:77507836-1,Hieracium florentinum subvar. pilosiceps,Nägeli & Peter,Hierac. Mitt.-Eur. 1: ?. 1885 ,,,
+wfo-1200147610,urn:lsid:ipni.org:names:77507837-1,Helichrysum neoachyrochnoides subvar. incanum,Humbert,"Mém. Inst. Sci. Madagascar, Sér. B, Biol. Vég. 6: 187. 1955 ",,,
+wfo-1200147614,urn:lsid:ipni.org:names:77507847-1,Hieracium lanatum subvar. eriopsilon,(Jord.) Zahn,"Pflanzenr. IV, 280(Heft 76): 543. 1921 ",,Asteraceae Hieracium eriopsilon Jord.,(Jord.)
+wfo-1200147616,urn:lsid:ipni.org:names:77507856-1,Hieracium waldsteinii subvar. pilosiceps,Zahn,"Pflanzenr. IV, 280(Heft 76): 574. 1921 ",,,
+wfo-1200147617,urn:lsid:ipni.org:names:77507857-1,Hieracium echioides subvar. calvescens,Zahn,"Pflanzenr. IV, 280(Heft 82): 1368. 1923 ",,,
+wfo-1200147625,urn:lsid:ipni.org:names:77507938-1,Leucanthemum coronopifolium subvar. corsicum,(Less.) Nyman,Consp. Fl. Eur. 371. 1879 ,,Asteraceae Phalacrodiscus corsicus Less.,(Less.)
+wfo-1200147631,urn:lsid:ipni.org:names:77508011-1,Olearia furfuracea subvar. dubia,Kirk,Stud. Fl. New Zealand 268. 1899 ,,,
+wfo-1200149076,urn:lsid:ipni.org:names:77508864-1,Santolina chamaecyparissus subvar. brevifolia,(Jord. & Fourr.) Rouy,Fl. France 8: 222. 1903 ,,Asteraceae Santolina brevifolia Jord. & Fourr.,(Jord. & Fourr.)
+wfo-1200149078,urn:lsid:ipni.org:names:77508868-1,Santolina chamaecyparissus subvar. brevicaulis,(Jord.) Rouy,Fl. France 8: 222. 1903 ,,Asteraceae Santolina brevicaulis Jord.,(Jord.)
+wfo-1200149080,urn:lsid:ipni.org:names:77508871-1,Santolina chamaecyparissus subvar. ericoides,(hort. ex Poir.) Rouy,Fl. France 8: 223. 1903 ,,Asteraceae Santolina ericoides hort. ex Poir.,(hort. ex Poir.)
+wfo-1200149082,urn:lsid:ipni.org:names:77508884-1,Santolina chamaecyparissus subvar. valida,(Jord. & Fourr.) Rouy,Fl. France 8: 223. 1903 ,,Asteraceae Santolina valida Jord. & Fourr.,(Jord. & Fourr.)
+wfo-1200149085,urn:lsid:ipni.org:names:77508900-1,Santolina chamaecyparissus subvar. homophylla,(Jord. & Fourr.) Rouy,Fl. France 8: 223. 1903 ,,Asteraceae Santolina homophylla Jord. & Fourr.,(Jord. & Fourr.)
+wfo-1200149086,urn:lsid:ipni.org:names:77508921-1,Santolina chamaecyparissus subvar. corsica,(Jord. & Fourr.) Rouy,Fl. France 8: 223. 1903 ,,Asteraceae Santolina corsica Jord. & Fourr.,(Jord. & Fourr.)
+wfo-1200149087,urn:lsid:ipni.org:names:77508955-1,Santolina chamaecyparissus subvar. diversifolia,(Jord. & Fourr.) Rouy,Fl. France 8: 222. 1903 ,,Asteraceae Santolina diversifolia Jord. & Fourr.,(Jord. & Fourr.)
+wfo-1200149088,urn:lsid:ipni.org:names:77508964-1,Senecio leucopappus subvar. hederifolius,(Humbert) Humbert,Fl. Madagasc. 189: 763. 1963 ,,Asteraceae Senecio leucopappus Bojer ex DC. var. hederifolius Humbert,(Humbert)
+wfo-1200149094,urn:lsid:ipni.org:names:77508994-1,Senecio penicillatus subvar. glabrescens,(Humbert) Humbert,Fl. Madagasc. 189: 768. 1963 ,,Asteraceae Senecio penicillatus Sch.Bip. var. glabrescens Humbert,(Humbert)
+wfo-1200149095,urn:lsid:ipni.org:names:77509012-1,Serratula flavescens subvar. leucantha,(Cav.) Rouy,Bull. Soc. Bot. France 31: 39. 1884 ,,Asteraceae Carduus leucanthus Cav.,(Cav.)
+wfo-1200147694,urn:lsid:ipni.org:names:77508896-1,Santolina chamaecyparissus subvar. heterophylla,Rouy,Fl. France 8: 223. 1903 ,,,
+wfo-1200147703,urn:lsid:ipni.org:names:77508957-1,Santolina chamaecyparissus subvar. laxa,Rouy,Fl. France 8: 223. 1903 ,,,
+wfo-1200147707,urn:lsid:ipni.org:names:77508978-1,Senecio jacobaea subvar. flosculus,Gaudin,Fl. Helv. 5: 286. 1829 ,,,
+wfo-1200147716,urn:lsid:ipni.org:names:77509023-1,Senecio doria subvar. intermedius,Zenari,Lav. Bot. Ist. Bot. Univ. Padova 13: 489. 1947 ,,,
+wfo-1200149116,urn:lsid:ipni.org:names:77509325-1,Achillea millefolium proles setacea,Rouy,"Fl. France 8: 249. 1903 , nom. illeg. homonym. post.",,,
+wfo-1200147722,urn:lsid:ipni.org:names:77509068-1,Vernoniopsis caudata subvar. microcephala,Humbert,Fl. Madagasc. Asterac.: 208. 1960 ,,,
+wfo-1200149125,urn:lsid:ipni.org:names:77509361-1,Achillea millefolium proles monticola,(Martrin-Donos) Rouy,Fl. France 8: 248. 1903 ,,Asteraceae Achillea monticola Martrin-Donos,(Martrin-Donos)
+wfo-1000096800,urn:lsid:ipni.org:names:77509205-1,Pentanema × magyaricum,(J.Wagner) Letz,Malá Fl. Slov. 1010. 2026 [2 Nov 2026] ,,Asteraceae Inula × magyarica J.Wagner,(J.Wagner)
+wfo-1200147740,urn:lsid:ipni.org:names:77509212-1,Hieracium nigrescens subsp. koprovanum,Rech.f. & Zahn,Magyar Bot. Lapok 25: 369. 1927 [1926 publ. 1927] ,,,
+wfo-1000096803,urn:lsid:ipni.org:names:77509213-1,Hieracium koprovanum,(Rech.f. & Zahn) Mráz & Chrtek f.,Malá Fl. Slov. 1092. 2026 [2 Nov 2026] ,,Asteraceae Hieracium nigrescens Willd. subsp. koprovanum Rech.f. & Zahn,(Rech.f. & Zahn)
+wfo-1200147742,urn:lsid:ipni.org:names:77509237-1,Cnicus wallichii var. fasciculatus,Hook.f.,Fl. Brit. India 3(8): 364. 1881 [Mar 1881] (as 'var. fasciculata'),,,
+wfo-1200149140,urn:lsid:ipni.org:names:77509436-1,Artemisia genipi proles eriantha,(Ten.) Rouy,Fl. France 8: 288. 1903 ,,Asteraceae Artemisia eriantha Ten.,(Ten.)
+wfo-1200149146,urn:lsid:ipni.org:names:77509476-1,Artemisia camphorata proles saxatilis,(Rchb.) Rouy,Fl. France 8: 283. 1903 ,,Asteraceae Artemisia saxatilis Rchb.,(Rchb.)
+wfo-1200149147,urn:lsid:ipni.org:names:77509489-1,Artemisia maritima proles gallica,(Willd.) Rouy,Fl. France 8: 300. 1903 ,,Asteraceae Artemisia gallica Willd.,(Willd.)
+wfo-1200149150,urn:lsid:ipni.org:names:77509500-1,Anthemis arvensis proles agrestis,(Wallr.) Rouy,Fl. France 8: 235. 1903 ,,Asteraceae Anthemis agrestis Wallr.,(Wallr.)
+wfo-1200149151,urn:lsid:ipni.org:names:77509501-1,Artemisia campestris proles glutinosa,(J.Gay ex Besser) Rouy,Fl. France 8: 297. 1903 ,,Asteraceae Artemisia glutinosa J.Gay ex Besser,(J.Gay ex Besser)
+wfo-1200149152,urn:lsid:ipni.org:names:77509502-1,Artemisia campestris proles lloydii,Rouy,Fl. France 8: 296. 1903 ,,,
+wfo-1200149159,urn:lsid:ipni.org:names:77509557-1,Barkhausia taraxacifolia proles recognita,(Haller f.) Rouy,Fl. France 9: 214. 1905 ,,Asteraceae Crepis recognita Haller f.,(Haller f.)
+wfo-1200149169,urn:lsid:ipni.org:names:77509593-1,Barkhausia foetida proles gracilis,(Lej.) Rouy,Fl. France 9: 212. 1905 ,,Asteraceae Crepis gracilis Lej.,(Lej.)
+wfo-1200147774,urn:lsid:ipni.org:names:77509515-1,Artemisia camphorata proles suavis,(Jord.) Rouy,Fl. France 8: 283. 1903 ,,Asteraceae Artemisia suavis Jord.,(Jord.)
+wfo-1200149171,urn:lsid:ipni.org:names:77509599-1,Aster acris proles trinervis,(Pers.) Rouy,Fl. France 8: 150. 1903 ,,Asteraceae Aster acris L. var. trinervis Pers.,(Pers.)
+wfo-1200149181,urn:lsid:ipni.org:names:77509640-1,Centaurea calcitrapa proles myacantha,(DC.) Rouy,Fl. France 9: 167. 1905 ,,Asteraceae Centaurea myacantha DC.,(DC.)
+wfo-1200149182,urn:lsid:ipni.org:names:77509645-1,Calendula arvensis proles sublanata,(Rchb.f.) Rouy,Fl. France 8: 355. 1903 ,,Asteraceae Calendula sublanata Rchb.f.,(Rchb.f.)
+wfo-1200149183,urn:lsid:ipni.org:names:77509646-1,Carlina vulgaris proles stricta,Rouy,Fl. France 8: 367. 1903 ,,,
+wfo-1200147785,urn:lsid:ipni.org:names:77509581-1,Bellis rotundifolia proles pumila,(Arv.-Touv. & Dupuy) P.Fourn.,Quatre Fl. France 938. 1939 ,,Asteraceae Bellis pumila Arv.-Touv. & Dupuy,(Arv.-Touv. & Dupuy)
+wfo-1200147787,urn:lsid:ipni.org:names:77509583-1,Barkhausia foetida proles supina,Rouy,Fl. France 9: 212. 1905 ,,,
+wfo-1200149184,urn:lsid:ipni.org:names:77509651-1,Centaurea jacea proles decipiens,(Thuill.) Rouy,Fl. France 9: 119. 1905 ,,Asteraceae Centaurea decipiens Thuill.,(Thuill.)
+wfo-1200149188,urn:lsid:ipni.org:names:77509665-1,Centaurea jacea proles ruscinonensis,(Boiss.) Rouy,Fl. France 9: 120. 1905 ,,Asteraceae Centaurea ruscinonensis Boiss.,(Boiss.)
+wfo-1200147789,urn:lsid:ipni.org:names:77509603-1,Barkhausia bellidifolia proles decumbens,(Gren. & Godr.) Rouy,Fl. France 9: 216. 1905 ,,Asteraceae Crepis decumbens Gren. & Godr.,(Gren. & Godr.)
+wfo-1200149192,urn:lsid:ipni.org:names:77509671-1,Centaurea jacea proles dracunculifolia,(Dufour) Rouy,Fl. France 9: 122. 1905 ,,Asteraceae Centaurea dracunculifolia Dufour,(Dufour)
+wfo-1200149193,urn:lsid:ipni.org:names:77509675-1,Centaurea limbata proles hanryi,(Jord.) Merino,"Brotéria, Sér. Bot. 13: 23. 1915 ",,Asteraceae Centaurea hanrii Jord.,(Jord.)
+wfo-1200149197,urn:lsid:ipni.org:names:77509697-1,Centaurea jacea proles schrankii,Rouy,Fl. France 9: 118. 1905 ,,,
+wfo-1200149201,urn:lsid:ipni.org:names:77509716-1,Carduus defloratus proles medioformis,Rouy,Fl. France 9: 85. 1905 ,,,
+wfo-1200149202,urn:lsid:ipni.org:names:77509719-1,Carlina vulgaris proles orophila,(Lamotte) Rouy,Fl. France 8: 366. 1903 ,,Asteraceae Carlina orophila Lamotte,(Lamotte)
+wfo-1200149204,urn:lsid:ipni.org:names:77509736-1,Centaurea montana proles axillaris,(Willd.) Rouy,Fl. France 9: 143. 1905 ,,Asteraceae Centaurea axillaris Willd.,(Willd.)
+wfo-1200149205,urn:lsid:ipni.org:names:77509737-1,Crupina crupinastrum proles morisii,Rouy,Fl. France 9: 111. 1905 ,,,
+wfo-1200149206,urn:lsid:ipni.org:names:77509743-1,Centaurea nigra proles nemoralis,(Jord.) Rouy,Fl. France 9: 129. 1905 ,,Asteraceae Centaurea nemoralis Jord.,(Jord.)
+wfo-1200149207,urn:lsid:ipni.org:names:77509748-1,Centaurea procumbens proles aemilii,(Briq.) Rouy,Fl. France 9: 131. 1905 ,,Asteraceae Centaurea aemilii Briq.,(Briq.)
+wfo-1200149210,urn:lsid:ipni.org:names:77509754-1,Crupina vulgaris proles morisii,Rouy,"Fl. France 9: 112. 1905 , nom. illeg. homonym. post.",,,
+wfo-1200147806,urn:lsid:ipni.org:names:77509674-1,Carduus carlinifolius proles zetterstedtianus,Rouy,Fl. France 9: 88. 1905 ,,,
+wfo-1200149211,urn:lsid:ipni.org:names:77509755-1,Centaurea pratensis proles carpetana,(Boiss. & Reut.) Rouy,Fl. France 9: 126. 1905 ,,Asteraceae Centaurea carpetana Boiss. & Reut.,(Boiss. & Reut.)
+wfo-1200149212,urn:lsid:ipni.org:names:77509756-1,Centaurea paniculata proles leucophaea,(Jord.) Merino,"Brotéria, Sér. Bot. 13: 27. 1915 ",,Asteraceae Centaurea leucophaea Jord.,(Jord.)
+wfo-1200147808,urn:lsid:ipni.org:names:77509682-1,Carduus carlinifolius proles petrophilus,(Timb.-Lagr.) Rouy,Fl. France 9: 88. 1905 ,,Asteraceae Carduus petrophilus Timb.-Lagr.,(Timb.-Lagr.)
+wfo-1200147811,urn:lsid:ipni.org:names:77509692-1,Centaurea jacea proles approximata,(Rouy) Rouy,Fl. France 9: 123. 1905 ,,Asteraceae Centaurea amara L. proles approximata Rouy,(Rouy)
+wfo-1200149217,urn:lsid:ipni.org:names:77509763-1,Centaurea paniculata proles reuteri,(Rchb.f.) Rouy,Fl. France 9: 157. 1905 ,,Asteraceae Centaurea reuteri Rchb.f.,(Rchb.f.)
+wfo-1200149218,urn:lsid:ipni.org:names:77509764-1,Crepis biennis proles maritima,(Boucher ex Corb.) Rouy,Fl. France 9: 230. 1905 ,,Asteraceae Crepis biennis L. var. maritima Boucher ex Corb.,(Boucher ex Corb.)
+wfo-1200149219,urn:lsid:ipni.org:names:77509765-1,Cirsium tuberosum proles filipendulum,(Lange) Rouy,Fl. France 9: 57. 1905 ,,Asteraceae Cirsium filipendulum Lange,(Lange)
+wfo-1200147814,urn:lsid:ipni.org:names:77509721-1,Carduus pycnocephalus proles mouillefarinei,Rouy,Fl. France 9: 72. 1905 ,,,
+wfo-1200149221,urn:lsid:ipni.org:names:77509770-1,Centaurea pratensis proles debeauxii,(Godr. & Gren.) Rouy,Fl. France 9: 127. 1905 ,,Asteraceae Centaurea debeauxii Godr. & Gren.,(Godr. & Gren.)
+wfo-1200147817,urn:lsid:ipni.org:names:77509735-1,Crupina crupinastrum proles visianus,Rouy,"Fl. France 9: 111. 1905 , not validly publ.",,,
+wfo-1200149222,urn:lsid:ipni.org:names:77509774-1,Centaurea pratensis proles gradata,Rouy,Fl. France 9: 125. 1905 ,,,
+wfo-1200149223,urn:lsid:ipni.org:names:77509776-1,Centaurea nigra proles rivularis,(Brot.) Samp.,"Fl. Port. ed. 2: 596. 1947 , not validly publ.",,Asteraceae Centaurea rivularis Brot.,(Brot.)
+wfo-1200149224,urn:lsid:ipni.org:names:77509778-1,Crepis virens proles diffusa,(Lej.) Rouy,Fl. France 9: 228. 1905 ,,Asteraceae Crepis virens L. var. diffusa Lej.,(Lej.)
+wfo-1200147818,urn:lsid:ipni.org:names:77509745-1,Centaurea salmantica proles microcephala,Rouy,Fl. France 9: 175. 1905 ,,,
+wfo-1200149227,urn:lsid:ipni.org:names:77509785-1,Centaurea uniflora proles ferdinandi,(Gren.) Rouy,Fl. France 9: 133. 1905 ,,Asteraceae Centaurea ferdinandi Gren.,(Gren.)
+wfo-1200149228,urn:lsid:ipni.org:names:77509790-1,Cirsium lanceolatum proles sphaeroidale,(Corb.) Rouy,Fl. France 9: 22. 1905 ,,Asteraceae Cirsium lanceolatum Hill var. sphaeroidale Corb.,(Corb.)
+wfo-1200149229,urn:lsid:ipni.org:names:77509795-1,Cirsium tuberosum proles bulbosum,(Lam.) Rouy,Fl. France 9: 57. 1905 ,,Asteraceae Carduus bulbosus Lam.,(Lam.)
+wfo-1200149230,urn:lsid:ipni.org:names:77509797-1,Cirsium tuberosum proles anglicum,(Lam.) Rouy,Fl. France 9: 59. 1905 ,,Asteraceae Carduus anglicus Lam.,(Lam.)
+wfo-1200149231,urn:lsid:ipni.org:names:77509798-1,Centaurea paniculata proles rigidula,(Jord.) Rouy,Rev. Bot. Syst. Geogr. Bot. 2: 145. 1904 ,,Asteraceae Centaurea rigidula Jord.,(Jord.)
+wfo-1200149232,urn:lsid:ipni.org:names:77509800-1,Crupina vulgaris proles alpestris,(Arv.-Touv.) Rouy,Fl. France 9: 111. 1905 ,,Asteraceae Crupina alpestris Arv.-Touv.,(Arv.-Touv.)
+wfo-1200149234,urn:lsid:ipni.org:names:77509803-1,Centaurea scabiosa proles calcarea,(Jord.) Rouy,Fl. France 9: 147. 1905 ,,Asteraceae Centaurea calcarea Jord.,(Jord.)
+wfo-1200149235,urn:lsid:ipni.org:names:77509804-1,Centaurea paniculata proles polycephala,(Jord.) Rouy,Rev. Bot. Syst. Geogr. Bot. 2: 145. 1904 ,,Asteraceae Centaurea polycephala Jord.,(Jord.)
+wfo-1200149238,urn:lsid:ipni.org:names:77509808-1,Centaurea paniculata proles melanosticta,(Lange) Merino,"Brotéria, Sér. Bot. 13: 21. 1915 , not validly publ.",,Asteraceae Centaurea limbata Hoffmanns. & Link var. melanosticta Lange,(Lange)
+wfo-1200149239,urn:lsid:ipni.org:names:77509815-1,Centaurea pratensis proles serotina,(Boreau) Rouy,Fl. France 9: 125. 1905 ,,Asteraceae Centaurea serotina Boreau,(Boreau)
+wfo-1200149242,urn:lsid:ipni.org:names:77509821-1,Cirsium eriophorum proles oviforme,(Gand.) Rouy,Fl. France 9: 29. 1905 ,,Asteraceae Cirsium oviforme Gand.,(Gand.)
+wfo-1200149244,urn:lsid:ipni.org:names:77509830-1,Cirsium carniolicum proles rufescens,(Ramond ex DC.) Rouy,Fl. France 9: 41. 1905 ,,Asteraceae Cirsium rufescens Ramond ex DC.,(Ramond ex DC.)
+wfo-1200147825,urn:lsid:ipni.org:names:77509783-1,Crupina crupinastrum proles visianii,Rouy,"Fl. France 9: 112. 1905 , not validly publ.",,,
+wfo-1200147826,urn:lsid:ipni.org:names:77509786-1,Centaurea scariosa proles heleniifolia,(Gren. & Godr.) Rouy,Fl. France 9: 115. 1905 ,,Asteraceae Rhaponticum heleniifolium Gren. & Godr.,(Gren. & Godr.)
+wfo-1200147829,urn:lsid:ipni.org:names:77509791-1,Centaurea scabiosa proles albertii,Rouy,Fl. France 9: 149. 1905 ,,,
+wfo-1200147833,urn:lsid:ipni.org:names:77509820-1,Centaurea limbata proles venusta,Merino,"Brotéria, Sér. Bot. 13: 24. 1915 , not validly publ.",,,
+wfo-1200147838,urn:lsid:ipni.org:names:77509834-1,Cynara cardunculus proles corsica,(Viv.) Rouy,Fl. France 9: 3. 1905 ,,Asteraceae Cynara corsica Viv.,(Viv.)
+wfo-1200147841,urn:lsid:ipni.org:names:77509837-1,Doronicum grandiflorum proles approximatum,Rouy,Fl. France 8: 308. 1903 ,,,
+wfo-1200149271,urn:lsid:ipni.org:names:77509924-1,Doronicum grandiflorum proles viscosum,(Freyn & Gaut.) Rouy,Fl. France 8: 308. 1903 ,,Asteraceae Aronicum viscosum Freyn & Gaut.,(Freyn & Gaut.)
+wfo-1200147847,urn:lsid:ipni.org:names:77509858-1,Doronicum plantagineum proles gallicum,Rouy,Fl. France 8: 304. 1903 ,,,
+wfo-1200147850,urn:lsid:ipni.org:names:77509871-1,Doronicum plantagineum proles willdenowii,Rouy,Fl. France 8: 304. 1903 ,,,
+wfo-1200149276,urn:lsid:ipni.org:names:77509933-1,Erigeron acris proles pseudoelongatus,Rouy,Fl. France 8: 153. 1903 ,,,
+wfo-1200147854,urn:lsid:ipni.org:names:77509882-1,Doronicum grandiflorum proles ambiguum,Rouy,Fl. France 8: 308. 1903 ,,,
+wfo-1200149278,urn:lsid:ipni.org:names:77509964-1,Erigeron acris proles angulosus,(Gaudin) Rouy,Fl. France 8: 153. 1903 ,,Asteraceae Erigeron angulosus Gaudin,(Gaudin)
+wfo-1200149280,urn:lsid:ipni.org:names:77509969-1,Erigeron alpinus proles neglectus,Rouy,Fl. France 8: 159. 1903 ,,Asteraceae Erigeron neglectus,
+wfo-1200149281,urn:lsid:ipni.org:names:77509980-1,Eupatorium cannabinum proles corsicum,(Req. ex Loisel.) Rouy,Fl. France 8: 353. 1903 ,,Asteraceae Eupatorium corsicum Req. ex Loisel.,(Req. ex Loisel.)
+wfo-1200149283,urn:lsid:ipni.org:names:77510005-1,Erigeron alpinus proles glabratus,(Hoppe & Hornsch. ex Bluff & Fingerh.) Rouy,Fl. France 8: 157. 1903 ,,Asteraceae Erigeron glabratus Hoppe & Hornsch. ex Bluff & Fingerh.,(Hoppe & Hornsch. ex Bluff & Fingerh.)
+wfo-1200149284,urn:lsid:ipni.org:names:77510018-1,Erigeron alpinus proles pyrenaicus,(Pourr.) Rouy,Fl. France 8: 158. 1903 ,,Asteraceae Aster pyrenaicus Pourr.,(Pourr.)
+wfo-1200149286,urn:lsid:ipni.org:names:77510034-1,Helichrysum angustifolium proles serotinum,(DC.) Rouy,Fl. France 8: 194. 1903 ,,Asteraceae Helichrysum stoechas (L.) Moench var. serotinum DC.,(DC.)
+wfo-1200149287,urn:lsid:ipni.org:names:77510036-1,Hieracium alatum proles barreranum,(Arv.-Touv. & Mailho) Rouy,Fl. France 9: 315. 1905 ,,Asteraceae Hieracium barreranum Arv.-Touv. & Mailho,(Arv.-Touv. & Mailho)
+wfo-1200149290,urn:lsid:ipni.org:names:77510048-1,Hieracium boreale proles virgultorum,(Jord.) Rouy,Fl. France 9: 387. 1905 ,,Asteraceae Hieracium virgultorum Jord.,(Jord.)
+wfo-1200149293,urn:lsid:ipni.org:names:77510087-1,Helminthia echioides proles humifusa,(Willd.) Rouy,Fl. France 10: 20. 1908 ,,Asteraceae Picris humifusa Willd.,(Willd.)
+wfo-1200147863,urn:lsid:ipni.org:names:77509937-1,Erigeron villarsii proles mixtus,(Arv.-Touv.) Rouy,Fl. France 8: 155. 1903 ,,Asteraceae Erigeron × mixtus Arv.-Touv.,(Arv.-Touv.)
+wfo-1200149296,urn:lsid:ipni.org:names:77510113-1,Hieracium amplexicaule proles pseudocerinthe,(Gaudin) Rouy,Fl. France 9: 429. 1905 ,,,(Gaudin)
+wfo-1200149297,urn:lsid:ipni.org:names:77510121-1,Hieracium boreale proles dumosum,(Jord.) Rouy,Fl. France 9: 384. 1905 ,,Asteraceae Hieracium dumosum Jord.,(Jord.)
+wfo-1200149298,urn:lsid:ipni.org:names:77510126-1,Hieracium boreale proles platyphyllum,(Arv.-Touv.) Rouy,Fl. France 9: 384. 1905 ,,Asteraceae Hieracium boreale Fr. var. platyphyllum Arv.-Touv.,(Arv.-Touv.)
+wfo-1200149299,urn:lsid:ipni.org:names:77510130-1,Hieracium boreale proles obliquum,(Jord.) Rouy,Fl. France 9: 385. 1905 ,,Asteraceae Hieracium obliquum Jord.,(Jord.)
+wfo-1200149301,urn:lsid:ipni.org:names:77510133-1,Hieracium pilosella proles peleterianum,(Mérat) Rouy,Fl. France 9: 238. 1905 ,,Asteraceae Hieracium peleterianum Mérat,(Mérat)
+wfo-1200149304,urn:lsid:ipni.org:names:77510140-1,Hieracium murorum proles nemorense,(Jord.) Rouy,Fl. France 9: 344. 1905 ,,Asteraceae Hieracium nemorense Jord.,(Jord.)
+wfo-1200147870,urn:lsid:ipni.org:names:77510038-1,Hieracium candicans proles gougetianum,(Gren. & Godr.) Rouy,Fl. France 9: 321. 1905 ,,Asteraceae Hieracium gougetianum Gren. & Godr.,(Gren. & Godr.)
+wfo-1200147871,urn:lsid:ipni.org:names:77510040-1,Hieracium auricula proles soleirolianum,(Arv.-Touv. & Briq.) Rouy,Fl. France 9: 241. 1905 ,,Asteraceae Hieracium soleirolianum Arv.-Touv. & Briq.,(Arv.-Touv. & Briq.)
+wfo-1200149308,urn:lsid:ipni.org:names:77510147-1,Hieracium stelligerum proles albogilvum,(Jord. ex Sudre) Rouy,Fl. France 9: 352. 1905 ,,Asteraceae Hieracium stelligerum Froel. var. albogilvum Jord. ex Sudre,(Jord. ex Sudre)
+wfo-1200147872,urn:lsid:ipni.org:names:77510063-1,Hieracium auricula proles serpillifolium,(Fr.) Rouy,Fl. France 9: 241. 1905 ,,Asteraceae Hieracium serpyllifolium Fr.,(Fr.)
+wfo-1200149310,urn:lsid:ipni.org:names:77510149-1,Hieracium subnivale proles anadenum,(Burnat & Gremli) Rouy,Fl. France 9: 267. 1905 ,,Asteraceae Hieracium subnivale Gren. & Godr. var. anadenum Burnat & Gremli,(Burnat & Gremli)
+wfo-1200149312,urn:lsid:ipni.org:names:77510156-1,Hieracium dentatum proles pseudoporrectum,"(Christener, Naegeli, Peter, P.D.Sell & C.West) Rouy",Fl. France 9: 277. 1905 ,,Asteraceae Hieracium pseudoporrectum (Christener ex Naegeli & Peter) P.D.Sell & C.West,"(Christener, Naegeli, Peter, P.D.Sell & C.West)"
+wfo-1200149313,urn:lsid:ipni.org:names:77510160-1,Hieracium murorum proles oblongum,(Jord.) Rouy,Fl. France 9: 344. 1905 ,,Asteraceae Hieracium oblongum Jord.,(Jord.)
+wfo-1200149314,urn:lsid:ipni.org:names:77510166-1,Hieracium umbellatum proles eriophorum,(St.-Amans) Rouy,Fl. France 9: 402. 1905 ,,Asteraceae Hieracium eriophorum St.-Amans,(St.-Amans)
+wfo-1200147878,urn:lsid:ipni.org:names:77510129-1,Hieracium boreale proles eminens,Sudre,Hierac. Centr. France 25. 1902 ,,,
+wfo-1200149319,urn:lsid:ipni.org:names:77510192-1,Hieracium divisum proles commixtum,(Jord.) Rouy,Fl. France 9: 346. 1905 ,,Asteraceae Hieracium commixtum Jord.,(Jord.)
+wfo-1200147879,urn:lsid:ipni.org:names:77510134-1,Hieracium piliferum proles ustulatum,Rouy,Fl. France 9: 271. 1905 ,,,
+wfo-1200147880,urn:lsid:ipni.org:names:77510136-1,Hieracium piliferum proles subpiliferum,(Arv.-Touv.) Rouy,Fl. France 9: 270. 1905 ,,Asteraceae Hieracium dasytrichum Arv.-Touv. var. subpiliferum Arv.-Touv.,(Arv.-Touv.)
+wfo-1200149322,urn:lsid:ipni.org:names:77510202-1,Hieracium vulgatum proles diaphanum,(Fr.) Rouy,Fl. France 9: 360. 1905 ,,Asteraceae Hieracium diaphanum Fr.,(Fr.)
+wfo-1200149323,urn:lsid:ipni.org:names:77510203-1,Hieracium divisum proles levicaule,(Jord.) Rouy,Fl. France 9: 347. 1905 ,,Asteraceae Hieracium levicaule Jord.,(Jord.)
+wfo-1200149324,urn:lsid:ipni.org:names:77510207-1,Hieracium glaucinum proles fraternum,Sudre,Hierac. Centr. France 80. 1902 ,,,
+wfo-1200147881,urn:lsid:ipni.org:names:77510145-1,Hieracium pilosella proles saussureoides,(Arv.-Touv.) Rouy,Fl. France 9: 238. 1905 ,,Asteraceae Pilosella saussureoides Arv.-Touv.,(Arv.-Touv.)
+wfo-1200149327,urn:lsid:ipni.org:names:77510219-1,Hieracium piliferum proles glanduliferum,(Hoppe) Rouy,Fl. France 9: 269. 1905 ,,Asteraceae Hieracium glanduliferum Hoppe,(Hoppe)
+wfo-1200147882,urn:lsid:ipni.org:names:77510154-1,Hieracium scorzonerifolium proles chlorifolium,(Arv.-Touv.) Rouy,Fl. France 9: 281. 1905 ,,Asteraceae Hieracium chlorifolium Arv.-Touv.,(Arv.-Touv.)
+wfo-1200149329,urn:lsid:ipni.org:names:77510249-1,Leucanthemum vulgare proles pallens,(J.Gay ex Perreym.) Samp.,Lista Esp. Herb. Port. 132. 1913 ,,Asteraceae Chrysanthemum pallens J.Gay ex Perreym.,(J.Gay ex Perreym.)
+wfo-1200147884,urn:lsid:ipni.org:names:77510159-1,Hieracium subnivale proles leucopsis,(Arv.-Touv.) Rouy,Fl. France 9: 267. 1905 ,,Asteraceae Hieracium leucopsis Arv.-Touv.,(Arv.-Touv.)
+wfo-1200149331,urn:lsid:ipni.org:names:77510266-1,Matricaria inodora proles maritima,(L.) Rouy,"Fl. France 8: 257. 1903 , nom. illeg. homonym. post.",,Asteraceae Matricaria maritima L.,(L.)
+wfo-1200147888,urn:lsid:ipni.org:names:77510167-1,Hieracium murorum proles asperatum,(Boreau) Rouy,Fl. France 9: 345. 1905 ,,Asteraceae Hieracium asperatum Boreau,(Boreau)
+wfo-1200147890,urn:lsid:ipni.org:names:77510169-1,Hieracium rapunculoides proles jaceoides,(Arv.-Touv.) Rouy,Fl. France 9: 367. 1905 ,,Asteraceae Hieracium jaceoides Arv.-Touv.,(Arv.-Touv.)
+wfo-1200147891,urn:lsid:ipni.org:names:77510170-1,Hieracium divisum proles schistogenes,Sudre,Hierac. Centr. France 67. 1902 ,,,
+wfo-1200147893,urn:lsid:ipni.org:names:77510177-1,Hieracium ochroleucum proles neopicris,(Arv.-Touv.) Rouy,Fl. France 9: 422. 1905 ,,Asteraceae Hieracium neopicris,(Arv.-Touv.)
+wfo-1200147895,urn:lsid:ipni.org:names:77510185-1,Hieracium mougeotii proles pogonatum,(Arv.-Touv.) Rouy,Fl. France 9: 311. 1905 ,,Asteraceae Hieracium pogonatum Arv.-Touv.,(Arv.-Touv.)
+wfo-1200147897,urn:lsid:ipni.org:names:77510193-1,Hieracium lycopifolium proles depauperatum,(Jord.) Rouy,Fl. France 9: 412. 1905 ,,Asteraceae Hieracium depauperatum Jord.,(Jord.)
+wfo-1200147898,urn:lsid:ipni.org:names:77510194-1,Hieracium mougeotii proles maestum,(Arv.-Touv. & Gaut.) Rouy,Fl. France 9: 307. 1905 ,,Asteraceae Hieracium maestum Arv.-Touv. & Gaut.,(Arv.-Touv. & Gaut.)
+wfo-1200147899,urn:lsid:ipni.org:names:77510198-1,Hieracium cerinthoides proles longifolium,Rouy,Fl. France 9: 303. 1905 ,,,
+wfo-1200147900,urn:lsid:ipni.org:names:77510204-1,Hieracium fragile proles barbulatum,(Arv.-Touv. & Gaut.) Rouy,Fl. France 9: 335. 1905 ,,Asteraceae Hieracium barbulatum Arv.-Touv. & Gaut.,(Arv.-Touv. & Gaut.)
+wfo-1200147902,urn:lsid:ipni.org:names:77510213-1,Hieracium lycopifolium proles neoprenanthes,(Arv.-Touv.) Rouy,Fl. France 9: 413. 1905 ,,Asteraceae Hieracium neoprenanthes Arv.-Touv.,(Arv.-Touv.)
+wfo-1200147903,urn:lsid:ipni.org:names:77510217-1,Hieracium cymosum proles laggeri,(Sch.Bip. ex Rchb.) Rouy,Fl. France 9: 247. 1905 ,,Asteraceae Hieracium sabinum Sebast. & Mauri var. laggeri Sch.Bip. ex Rchb.,(Sch.Bip. ex Rchb.)
+wfo-1200147904,urn:lsid:ipni.org:names:77510218-1,Hieracium glaucopsis proles inclinatum,(Arv.-Touv.) Rouy,Fl. France 9: 285. 1905 ,,Asteraceae Hieracium inclinatum Arv.-Touv.,(Arv.-Touv.)
+wfo-1200147905,urn:lsid:ipni.org:names:77510220-1,Hieracium fragile proles ovalifolium,(Jord.) Rouy,Fl. France 9: 332. 1905 ,,Asteraceae Hieracium ovalifolium Jord.,(Jord.)
+wfo-1200147906,urn:lsid:ipni.org:names:77510221-1,Hieracium pyrenaicum proles chevallieri,(Marçais & Timb.-Lagr.) Rouy,Fl. France 9: 415. 1905 ,,Asteraceae Hieracium chevallieri Marçais & Timb.-Lagr.,(Marçais & Timb.-Lagr.)
+wfo-1200147909,urn:lsid:ipni.org:names:77510226-1,Hieracium cinerascens proles recensitum,(Boreau) Rouy,Fl. France 9: 331. 1905 ,,Asteraceae Hieracium recensitum Boreau,(Boreau)
+wfo-1200147912,urn:lsid:ipni.org:names:77510259-1,Leucanthemum oppositifolium proles hoffmannseggii,Samp.,Herb. Port. 132. 1913 ,,,
+wfo-1200147913,urn:lsid:ipni.org:names:77510263-1,Jurinea gouanii proles pyrenaica,(Gren. & Godr.) Rouy,Fl. France 9: 102. 1905 ,,Asteraceae Jurinea pyrenaica Gren. & Godr.,(Gren. & Godr.)
+wfo-1200147916,urn:lsid:ipni.org:names:77510283-1,Leontodon nudicaulis proles crassifolius,(Welw. ex Mariz) Samp.,Fl. Port. ed. 2: 612. 1947 ,,Asteraceae Thrincia hirta Roth var. crassifolia Welw. ex Mariz,(Welw. ex Mariz)
+wfo-1200149616,urn:lsid:ipni.org:names:77510497-1,Onopordum illyricum proles delortii,(Timb.-Lagr.) Rouy,Fl. France 9: 8. 1905 ,,Asteraceae Onopordum delortii Timb.-Lagr.,(Timb.-Lagr.)
+wfo-1200149387,urn:lsid:ipni.org:names:77510594-1,Phagnalon saxatile proles telonense,(Jord. & Fourr.) Rouy,Fl. France 8: 164. 1903 ,,Asteraceae Phagnalon telonense Jord. & Fourr.,(Jord. & Fourr.)
+wfo-1200149388,urn:lsid:ipni.org:names:77510600-1,Phagnalon saxatile proles lagascae,(Cass.) Rouy,Fl. France 8: 164. 1903 ,,Asteraceae Phagnalon lagascae Cass.,(Cass.)
+wfo-1200147952,urn:lsid:ipni.org:names:77510568-1,Phagnalon tenorei proles annoticum,(Jord. ex Burnat) Rouy,Fl. France 8: 165. 1903 ,,Asteraceae Phagnalon annoticum Jord. ex Burnat,(Jord. ex Burnat)
+wfo-1200149408,urn:lsid:ipni.org:names:77510929-1,Rhaponticum scariosum proles heleniifolium,(Gren. & Godr.) P.Fourn.,Quatre Fl. France 1014. 1940 ,,Asteraceae Rhaponticum heleniifolium Gren. & Godr.,(Gren. & Godr.)
+wfo-1200147955,urn:lsid:ipni.org:names:77510616-1,Petasites officinalis proles reuterianus,(Jord. ex Nyman) Rouy,Fl. France 8: 347. 1903 ,,Asteraceae Petasites reuterianus Jord. ex Nyman,(Jord. ex Nyman)
+wfo-1200149423,urn:lsid:ipni.org:names:77511139-1,Senecio lividus proles litardierei,Rouy,Fl. France 11: 404. 1909 ,,,
+wfo-1200149425,urn:lsid:ipni.org:names:77511142-1,Senecio doronicum proles gerardi,(Gren. & Godr.) Rouy,Fl. France 8: 328. 1903 ,,Asteraceae Senecio gerardi Gren. & Godr.,(Gren. & Godr.)
+wfo-1200149427,urn:lsid:ipni.org:names:77511148-1,Solidago virgaurea proles minuta,(L.) Rouy,Fl. France 8: 138. 1903 ,,Asteraceae Solidago minuta L.,(L.)
+wfo-1200149428,urn:lsid:ipni.org:names:77511149-1,Scorzonera hispanica proles glastifolia,(Willd.) Rouy,Fl. France 10: 12. 1908 ,,Asteraceae Scorzonera glastifolia Willd.,(Willd.)
+wfo-1200149429,urn:lsid:ipni.org:names:77511154-1,Senecio jacobaea proles erraticus,(Bertol.) Rouy,Fl. France 8: 337. 1903 ,,Asteraceae Senecio erraticus Bertol.,(Bertol.)
+wfo-1200149430,urn:lsid:ipni.org:names:77511155-1,Solidago virgaurea proles nudiflora,(Viv.) Rouy,Fl. France 8: 136. 1903 ,,Asteraceae Solidago nudiflora Viv.,(Viv.)
+wfo-1200149433,urn:lsid:ipni.org:names:77511161-1,Solidago virgaurea proles cambrica,(Huds.) Rouy,Fl. France 8: 137. 1903 ,,Asteraceae Solidago cambrica Huds.,(Huds.)
+wfo-1200149438,urn:lsid:ipni.org:names:77511177-1,Serratula tinctoria proles macrocephala,(Bertol.) Rouy,Fl. France 9: 107. 1905 ,,Asteraceae Serratula macrocephala Bertol.,(Bertol.)
+wfo-1200149443,urn:lsid:ipni.org:names:77511194-1,Scorzonera laciniata proles decumbens,(Guss.) Rouy,Fl. France 10: 17. 1908 ,,Asteraceae Scorzonera calcitrapifolia Vahl var. decumbens Guss.,(Guss.)
+wfo-1200147980,urn:lsid:ipni.org:names:77511141-1,Solidago virgaurea proles hartmanniana,Rouy,Fl. France 8: 138. 1903 ,,,
+wfo-1200149444,urn:lsid:ipni.org:names:77511198-1,Solidago virgaurea proles rupicola,Rouy,Fl. France 8: 137. 1903 ,,,
+wfo-1200147982,urn:lsid:ipni.org:names:77511147-1,Solidago virgaurea proles alpicola,Rouy,Fl. France 8: 138. 1903 ,,,
+wfo-1200149448,urn:lsid:ipni.org:names:77511209-1,Senecio doronicum proles ruthenensis,(Maz. & Timb.-Lagr.) Rouy,Fl. France 8: 328. 1903 ,,Asteraceae Senecio ruthenensis Maz. & Timb.-Lagr.,(Maz. & Timb.-Lagr.)
+wfo-1200147984,urn:lsid:ipni.org:names:77511156-1,Senecio campestris proles aurantiacus,Rouy,Fl. France 8: 318. 1903 ,,,
+wfo-1200147991,urn:lsid:ipni.org:names:77511183-1,Senecio vulgaris proles motelayi,Rouy,Fl. France 8: 343. 1903 ,,,
+wfo-1200149464,urn:lsid:ipni.org:names:77511251-1,Taraxacum officinale proles leptocephalum,(Rchb.) Rouy,Fl. France 9: 191. 1905 ,,Asteraceae Taraxacum leptocephalum Rchb.,(Rchb.)
+wfo-1200149465,urn:lsid:ipni.org:names:77511256-1,Taraxacum officinale proles obovatum,(Willd.) Rouy,Fl. France 9: 187. 1905 ,,Asteraceae Leontodon obovatus Willd.,(Willd.)
+wfo-1200149474,urn:lsid:ipni.org:names:77511296-1,Taraxacum officinale proles palustre,(Lyons) Rouy,Fl. France 9: 190. 1905 ,,Asteraceae Leontodon palustris Lyons,(Lyons)
+wfo-1200148001,urn:lsid:ipni.org:names:77511227-1,Solidago virgaurea proles serratifolia,(Boreau) Rouy,Fl. France 8: 136. 1903 ,,Asteraceae Solidago serratifolia Boreau,(Boreau)
+wfo-1200149477,urn:lsid:ipni.org:names:77511361-1,Tragopogon pratensis proles lamottei,(Rouy) Rouy,Fl. France 10: 2. 1908 ,,Asteraceae Tragopogon lamottei Rouy,(Rouy)
+wfo-1200149480,urn:lsid:ipni.org:names:77511392-1,Thrincia hirta proles crassifolia,(Welw. ex Mariz) Samp.,Lista Esp. Herb. Port. 141. 1913 ,,Asteraceae Thrincia hirta Roth var. crassifolia Welw. ex Mariz,(Welw. ex Mariz)
+wfo-1200149486,urn:lsid:ipni.org:names:77511531-1,Artemisia sacrorum subf. vestita,Pamp.,"Nuovo Giorn. Bot. Ital. n.s., 46: 580. 1927 , nom. illeg. homonym. post.",,,
+wfo-1200149490,urn:lsid:ipni.org:names:77511608-1,Cirsium arvense subf. incanum,Beck,"Fl. Nieder-Österreich 2: 1239. 1893 , nom. illeg. homonym. post.",,,
+wfo-1200149493,urn:lsid:ipni.org:names:77511628-1,Hieracium murorum subf. submaculatum,Zahn,Syn. Mitteleur. Fl. 12(2): 479. 1931 ,,,
+wfo-1200148013,urn:lsid:ipni.org:names:77511313-1,Taraxacum officinale proles lanceolatum,(Poir.) Rouy,Fl. France 9: 190. 1905 ,,Asteraceae Taraxacum lanceolatum Poir.,(Poir.)
+wfo-1200148015,urn:lsid:ipni.org:names:77511315-1,Taraxacum officinale proles serotinum,(Waldst. & Kit.) Rouy,Fl. France 9: 191. 1905 ,,Asteraceae Leontodon serotinus Waldst. & Kit.,(Waldst. & Kit.)
+wfo-1200149494,urn:lsid:ipni.org:names:77511636-1,Centaurea scabiosa subf. variifolia,(Loisel.) Dostál,Spisy Přír. Fak. Karlovy Univ. 160: 18. 1938 ,,Asteraceae Centaurea variifolia Loisel.,(Loisel.)
+wfo-1200149495,urn:lsid:ipni.org:names:77511641-1,Hieracium murorum subf. subbifidum,(Zahn) Zahn,Syn. Mitteleur. Fl. 12(2): 481. 1934 ,,Asteraceae Hieracium murorum L. var. subbifidum Zahn,(Zahn)
+wfo-1200148020,urn:lsid:ipni.org:names:77511469-1,Centaurea variegata subf. matthiolifolia,(Boiss.) Gugler,Ann. Hist.-Nat. Mus. Natl. Hung. 6: 111. 1908 ,,Asteraceae Centaurea matthiolifolia Boiss.,(Boiss.)
+wfo-1200148025,urn:lsid:ipni.org:names:77511491-1,Artemisia dubia subf. intermedia,Pamp.,"Nuovo Giorn. Bot. Ital. n.s., 33: 449. 1926 ",,,
+wfo-1200148026,urn:lsid:ipni.org:names:77511492-1,Artemisia dubia subf. puberula,Pamp.,"Nuovo Giorn. Bot. Ital. n.s., 33: 448. 1926 ",,,
+wfo-1200148028,urn:lsid:ipni.org:names:77511495-1,Artemisia dubia subf. pauciflora,Pamp.,"Nuovo Giorn. Bot. Ital. n.s., 33: 449. 1926 ",,,
+wfo-1200148035,urn:lsid:ipni.org:names:77511518-1,Artemisia integrifolia subf. dissecta,Pamp.,"Nuovo Giorn. Bot. Ital. n.s., 36: 482. 1930 ",,,
+wfo-1200148064,urn:lsid:ipni.org:names:77511599-1,Hieracium murorum subf. inaequalibasis,Zahn,Syn. Mitteleur. Fl. 12(2): 484. 1934 ,,,
+wfo-1200148067,urn:lsid:ipni.org:names:77511622-1,Centaurea scabiosa subf. homoephylla,Dostál,Spisy Přír. Fak. Karlovy Univ. 160: 18. 1938 ,,,
+wfo-1200148069,urn:lsid:ipni.org:names:77511634-1,Hieracium oxyodon subf. gisleri,Lagger ex Zahn,Syn. Mitteleur. Fl. 12(2): 43. 1930 ,,,
+wfo-1200148070,urn:lsid:ipni.org:names:77511640-1,Hieracium murorum subf. calvescens,Zahn,"Mitth. Thüring. Bot. Vereins n.f., 39: 26. 1930 ",,,
+wfo-1200148071,urn:lsid:ipni.org:names:77511643-1,Hieracium murorum subf. glabrescens,Zahn,Syn. Mitteleur. Fl. 12(1): 479. 1931 ,,,
+wfo-1200148072,urn:lsid:ipni.org:names:77511647-1,Hieracium murorum subf. aestivale,Zahn,Syn. Mitteleur. Fl. 12(2): 482. 1934 ,,,
+wfo-1200148096,urn:lsid:ipni.org:names:77511821-1,Scorzonera humilis subf. nana,J.Erikson,Bot. Not. 1901: 202. ,,,
+wfo-1200149560,urn:lsid:ipni.org:names:77512176-1,Lactuca thunbergii lusus alpicola,Takeda,Bot. Mag. (Tokyo) 24: 71. 1910 ,,,
+wfo-1000096984,urn:lsid:ipni.org:names:77513139-1,Anaphalis bicolor,H.Lév.,Cat. Pl. Yun-Nan 37. 1916 ,,,
+wfo-1000096985,urn:lsid:ipni.org:names:77513141-1,Anaphalis delavayi,(Franch.) H.Lév.,Cat. Pl. Yun-Nan 37. 1916 ,,Asteraceae Gnaphalium delavayi Franch.,(Franch.)
+wfo-1000096992,urn:lsid:ipni.org:names:77513215-1,Berkheya insignis,(Harv.) Benth. & Hook.f. ex F.Jaeger,Mitt. Deutsch. Schutzgeb. Ergänzungsh. 4: 90. 1911 ,,Asteraceae Stobaea insignis Harv.,(Harv.)
+wfo-1000096997,urn:lsid:ipni.org:names:77513342-1,Centaurea omphalodes,(Benth. & Hook.f.) Coss.,Ill. Fl. Atlant. 2: 69. 1893 ,,Asteraceae Volutarella omphalodes Benth. & Hook.f.,(Benth. & Hook.f.)
+wfo-1000097008,urn:lsid:ipni.org:names:77513534-1,Cotula rosea,(Less.) Bojer ex B.D.Jacks.,Index Kew. 1: 626. 1893 ,,Asteraceae Leptogyne rosea Less.,(Less.)
+wfo-1000097031,urn:lsid:ipni.org:names:77513843-1,Gymnodiscus capillaris,(L.f.) Less. ex DC.,Prodr. 6: 469. 1837 ,,Asteraceae Othonna capillaris L.f.,(L.f.)
+wfo-1000097033,urn:lsid:ipni.org:names:77513912-1,Geigeria acaulis,Benth. & Hook.f. ex Oliv. & Hiern,Fl. Trop. Afr. 3: 368. 1877 ,,,
+wfo-1000097034,urn:lsid:ipni.org:names:77513942-1,Hieracium burnatii,Arv.-Touv.,Cat. Hierac. Alp. Mar. 2: 57. 1883 ,,,
+wfo-1000097035,urn:lsid:ipni.org:names:77514016-1,Hieracium expallidiforme,(Dahlst. ex Stenstr.) Dahlst.,Exsicc. (Herb. Hierac. Scand.) 1: n.° 93-95. 1892 ,,Asteraceae Hieracium sylvaticum (L.) Gouan subsp. expallidiforme Dahlst. ex Stenstr.,(Dahlst. ex Stenstr.)
+wfo-1000097061,urn:lsid:ipni.org:names:77514349-1,Olearia adenophora,(F.Muell.) F.Muell.,Fl. Austral. 3: 486. 1867 ,,Asteraceae Eurybia adenophora F.Muell.,(F.Muell.)
+wfo-1000096845,urn:lsid:ipni.org:names:77514167-1,Leucheria salinae,(J.Rémy) Hieron.,Bol. Acad. Nac. Ci. 4: 50. 1881 ,,Asteraceae Chabraea salina J.Rémy,(J.Rémy)
+wfo-1000097094,urn:lsid:ipni.org:names:77514954-1,Thespidium basiflorum,(F.Muell.) Benth.,Fl. Austral. 3: 534. 1867 ,,Asteraceae Pluchea basiflora F.Muell.,(F.Muell.)
+wfo-1000097103,urn:lsid:ipni.org:names:77515098-1,Vernonia mastersii,"(B.Bhattacharjee, Lakshmin., S.K.Mukherjee & Av.Bhattacharjee) B.Bhattacharjee, Lakshmin., S.K.Mukherjee & Av.Bhattacharjee",Angiosp. Syst.: Recent Trends Issues Chapt. 6: 116. 2019 ,,"Asteraceae Strobocalyx mastersii B.Bhattacharjee, Lakshmin., S.K.Mukherjee & Av.Bhattacharjee","(B.Bhattacharjee, Lakshmin., S.K.Mukherjee & Av.Bhattacharjee)"
+wfo-1200149575,urn:lsid:ipni.org:names:77515105-1,Carduus crispus subsp. multiflorus,(Gaudin) Gremli,"Excursionsfl. Schweiz, ed. 3. 235. 1878 ",,Asteraceae Carduus multiflorus Gaudin,(Gaudin)
+wfo-1200149576,urn:lsid:ipni.org:names:77515118-1,Centaurea pectinata subsp. supina,(Jord.) Braun-Blanq.,Cat. Fl. Aigoual 321. 1933 ,,Asteraceae Centaurea supina Jord.,(Jord.)
+wfo-1200149578,urn:lsid:ipni.org:names:77515126-1,Centaurea scabiosa subsp. fritschii,(Hayek) Hayek,Exsicc. (Centaur. Crit.) 1: n.° 6. 1913 ,,Asteraceae Centaurea fritschii Hayek,(Hayek)
+wfo-1200149579,urn:lsid:ipni.org:names:77515146-1,Leontodon hispidus subsp. hastilis,(L.) Gremli,"Excursionsfl. Schweiz, ed. 5. 256. 1885 ",,,(L.)
+wfo-1200149581,urn:lsid:ipni.org:names:77515152-1,Adenostemma lavenia var. rugosum,(DC.) Kuntze,Revis. Gen. Pl. 1: 304. 1891 ,,Asteraceae Adenostemma rugosum DC.,(DC.)
+wfo-1000096876,urn:lsid:ipni.org:names:77515402-1,Pterachaenia chitralica,"A.Sultan, E.Hatami, N.Kilian, Amjad Khan & Saqib",Phytotaxa 784(3): 275. 2026 [18 Nov 2026] ,,,
+wfo-1000096898,urn:lsid:ipni.org:names:77515462-1,Helichrysum kintamalandy,Gavaldà & Puig-Surroca,Candollea 81(2): 93. 2026 [9 Sep 2026] ,,,
+wfo-1000096920,urn:lsid:ipni.org:names:77515486-1,Hieracium diablakense,Szeląg,Phytotaxa 785(1): 145. 2026 [20 Nov 2026] ,,,
+wfo-1000096921,urn:lsid:ipni.org:names:77515487-1,Hieracium amphisericum,(Zahn) Szeląg,Phytotaxa 785(1): 148. 2026 [20 Nov 2026] ,,Asteraceae Hieracium × rostanii Nägeli & Peter subsp. amphisericum Zahn,(Zahn)
+wfo-1000096922,urn:lsid:ipni.org:names:77515488-1,Hieracium bedolense,(Zahn) Szeląg,Phytotaxa 785(1): 148. 2026 [20 Nov 2026] ,,Asteraceae Hieracium × rostanii Nägeli & Peter subsp. bedolense Zahn,(Zahn)
+wfo-1000096923,urn:lsid:ipni.org:names:77515489-1,Hieracium centroalpinum,(Gottschl. & Brandst.) Szeląg,Phytotaxa 785(1): 148. 2026 [20 Nov 2026] ,,Asteraceae Hieracium rostanii  subsp. centroalpinum Gottschl. & Brandst.,(Gottschl. & Brandst.)
+wfo-1000096924,urn:lsid:ipni.org:names:77515490-1,Hieracium korongyisense,(Zahn) Szeląg,Phytotaxa 785(1): 148. 2026 [20 Nov 2026] ,,Asteraceae Hieracium × rostanii Nägeli & Peter subsp. korongyisense Zahn,(Zahn)
+wfo-1000096925,urn:lsid:ipni.org:names:77515491-1,Hieracium perdivaricatum,(Gottschl.) Szeląg,Phytotaxa 785(1): 148. 2026 [20 Nov 2026] ,,Asteraceae Hieracium rostanii  subsp. perdivaricatum Gottschl.,(Gottschl.)
+wfo-1200148230,urn:lsid:ipni.org:names:77515492-1,Hieracium × rostanii subsp. wolowiecense,Pawł. & Zahn,"Bull. Int. Acad. Polon. Sci., Cl. Sci. Math., Ser. B, Sci. Nat. 1928: 208. 1929 [1928 publ. 1929] ",,,
+wfo-1000096926,urn:lsid:ipni.org:names:77515493-1,Hieracium wolowiecense,(Pawł. & Zahn) Szeląg,Phytotaxa 785(1): 148. 2026 [20 Nov 2026] ,,Asteraceae Hieracium × rostanii Nägeli & Peter subsp. wolowiecense Pawł. & Zahn,(Pawł. & Zahn)
+wfo-1000096953,urn:lsid:ipni.org:names:77515657-1,Cousinia khoiensis,"Attar, Mirtadz. & Atazadeh",Medit. Bot. 47(1)-e101482: 2. 2026 [24 Feb 2026] ,,,
+wfo-1000096959,urn:lsid:ipni.org:names:77515666-1,Solidago cumberlandensis,Dattilo,Novon 34: 200. 2026 [2 Nov 2026] ,,,
